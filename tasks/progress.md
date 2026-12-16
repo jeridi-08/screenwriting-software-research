@@ -6,16 +6,18 @@ Update after every ~10 sources and at the end of each work session. A fresh sess
 
 | Task | Status | Sources (unique) | Reddit threads | Checklist | Notes |
 |---|---|---|---|---|---|
-| 01 features_fd | **complete** | 245 (T1 192, T2 32, T4 12, T3 9) | 0 (Reddit blocked) | ✓ | 199 feature rows, 210 footnotes | |
-| 02 features_fi | **complete** | 166 (T1 124, T2 21, T3 15, T4 6) | 0 (Reddit blocked) | ✓ | 141 feature rows, 183 footnotes, 11 parity rows | |
-| 03 features_use | drafting | 264 (T3 153, T1 74, T2 37) | 0 Reddit (blocked); 98 non-Reddit threads/sources + 465 reviews | – | |
+| 01 features_fd | **complete** | 245 (T1 192, T2 32, T4 12, T3 9) | 0 (Reddit blocked) | ✓ | 199 feature rows, 210 footnotes |
+| 02 features_fi | **complete** | 166 (T1 124, T2 21, T3 15, T4 6) | 0 (Reddit blocked) | ✓ | 141 feature rows, 183 footnotes, 11 parity rows |
+| 03 features_use | **complete (with logged gap)** | 264 (T3 153, T1 74, T2 37) | 0 Reddit (blocked); 98 non-Reddit threads/sources + 465 reviews | ✓ except Reddit minimum (unmet, site blocked) | 24 useful / 14 useless / 22 bugs; 161 footnotes |
 | 04 standout_features | not started | 0 | – | – | |
 | 05 screenshot_comparison | not started | 0 | – | – | |
 | 06 opportunities | not started | 0 | 0 | – | |
 
 ## Next step
 
-Task 02: writer drafting output/features_fi.md → then mechanical citation check + fresh 10% spot-check → commit on research/02-fade-in-features → merge to main. Task 03: slices J/K/L/M running → merge fragments into research/sources.csv, research/reddit/threads.csv, research/community/reviews.csv, research/reddit/coding.md → writer → verify → branch research/03-community-usefulness-bugs → merge. Then STOP and set Next step to "Start task 04".
+Start task 04
+
+(Context for task 04: tasks 01–03 complete and merged to main; inputs are output/features_fd.md, output/features_fi.md, output/features_use.md and research/notes/for-tasks-4-6.md. Reddit was inaccessible on 2026-12-16 — re-test access first (task 06 depends on it); 8 candidate thread IDs in research/reddit/threads.csv. Create branch research/04-standout-and-edge from main.)
 
 (Older:) Task 01 wave 1 running (official sources A/B/C, see research/notes/task01-plan.md). When they return: merge research/notes/task01/sources_*.csv into research/sources.csv, then launch wave 2 (D: T2/T4 reviews & competitor comparisons, ID fd-300..399; E: Reddit last, fd-400..449) targeted at gaps, then draft output/features_fd.md.
 
@@ -61,6 +63,7 @@ Repo initialised 2026-12-16. `main` = original scaffold (commit 8de701e). One br
 
 (newest first: date/time · task · what was done · counts · next)
 
+- 2026-12-16 ~20:15 · 03 · **Task 03 complete as far as possible. Checklist passed: 03 ✓ except the "≥30 Reddit threads" acceptance criterion, which is unmet because reddit.com is inaccessible (logged in Blocked + deliverable Limitations).** output/features_use.md: 24 most-useful, 14 least-useful, 7 push / 7 pull, 22 bug rows, 161 footnotes; counts computed from threads.csv/reviews.csv and independently re-checked by coordinator. Spot-check: fresh verifier re-opened stratified random 17/161 (≈10.6%): 11 supported, 6 partly, 0 unsupported — all fixed, one push row removed; rate disclosed in Limitations. Merged research/03-community-usefulness-bugs → main. STOPPED before task 04 per user instruction.
 - 2026-12-16 ~19:45 · 03 · All task 03 slices done and committed on research/03-community-usefulness-bugs: M (70 T1 bug/fix sources), L (42 pro/editorial, 25 coded), J (74 sources, 465 reviews; Apple review RSS stopped returning data mid-run → public App Store pages, 10 most-helpful per storefront), K (78 sources, 73 forum threads coded, 64 in full; Done Deal Pro NXDOMAIN; Arc Studio board 403; IndieTalk 403). Merged: sources.csv +264, threads.csv 106 rows (incl. 8 unverified Reddit leads, read_in_full=no), reviews.csv 465, coding.md (J/K/L blocks). Saturation: K stopped forums after 10 consecutive no-new threads; L line saturated on Scriptnotes. Writer drafting output/features_use.md.
 - 2026-12-16 ~19:00 · 02 · **Task 02 complete. Checklist passed: 02 ✓.** Fresh verifier re-requested a stratified random 19/183 footnotes live (10%): 17 supported, 1 partly (fi-149), 1 not checkable (fi-200 count) — fixed, plus 3 precision edits (research/notes/task02/spotcheck.md). Mechanical checks pass; developer/version/platforms/pricing confirmed from T1. Merged research/02-fade-in-features → main (merge commit built with commit-tree so task 03 files being written were not touched).
 - 2026-12-16 18:36 · all · Weekly usage limit hit ~09:40 (reset 18:00). Interrupted: task 02 spot-check verifier (no verdicts saved), task 03 slices J (nothing saved), K (20 sources/threads + coding), L (35 sources), M (32 sources + notes). All five resumed 18:36. Note: log times marked ~09:45–~10:35 above were estimates; file timestamps show that work happened ~09:25–09:40. features_fi.md draft committed (f7cf8ea) on research/02-fade-in-features: 141 rows, 183 footnotes, mechanical checks pass.
