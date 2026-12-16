@@ -1,0 +1,5 @@
+.DS_Store
+# Large vendor files: re-downloadable from URLs logged in research/sources.csv
+research/raw/fd/manuals/
+research/raw/fd/youtube/
+*.pdf
