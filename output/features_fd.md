@@ -3,7 +3,7 @@
 ## Summary
 
 - **Current version:** Final Draft 13.5.1 ("minor bug fixes"), dated 2026-11-16 in Apple's Mac App Store data[^fd-240] (Wikipedia says 2026-11-26[^fd-302]). Current installers are named `finaldraft1351Mac/Win.zip`[^fd-027][^fd-028]. FD13 launched 2024-01-09[^fd-244][^fd-138]. No FD14 was found in the release-note paths checked[^fd-139].
-- **Platforms:** FD13 desktop for macOS and Windows[^fd-011]. Final Draft Cloud is a browser app with two parts, Writer (editor) and Vault (storage and sharing); it has been public since about February 2026[^fd-012][^fd-255]. Reader Mode gives invited reviewers free access[^fd-013]. Final Draft Go is a separate iPhone/iPad app, now v7.5.1 (2026-12-07)[^fd-239]. No Android, Linux or Chromebook version was found[^fd-114][^fd-241].
+- **Platforms:** FD13 desktop for macOS and Windows[^fd-011]. Final Draft Cloud is a browser app with two parts, Writer (editor) and Vault (storage and sharing); it has been public since about February 2026, when the official channel published five Cloud videos on 2026-02-24[^fd-012][^fd-254][^fd-255]. Reader Mode gives invited reviewers free access[^fd-013]. Final Draft Go is a separate iPhone/iPad app, now v7.5.1 (2026-12-07)[^fd-239]. No Android, Linux or Chromebook version was found[^fd-114][^fd-241].
 - **Pricing model:** two paths:
   - perpetual FD13 at $199.99 (list $249.99), with 2 computers signed in at once and no Cloud[^fd-014][^fd-011];
   - the Final Draft Suite subscription (FD13 + Cloud) at $99.99/yr (shown as $8.33/mo billed annually) or $16.99 monthly, with a 5-day trial[^fd-014][^fd-012][^fd-021].
@@ -81,7 +81,7 @@
 | 13.2.0 | 2024-08-14 | Custom Autocorrect; Navigator zoom; JAWS and VoiceOver | [^fd-105][^fd-138] |
 | 13.2.2 / 13.2.4 / 13.2.5 | 2025-03-11 / 2025-06-11 / 2025-08-07 | Writing Streaks and "Keep Colors"; Track Changes performance; Screenplay for Beginners template | [^fd-105][^fd-138] |
 | 13.3.0 | "Jan 29" (2026 inferred) | Templates: Single-/Multi-Cam for Beginners, Short Story, Prose Outline, Micro Drama, ReelShort Vertical Drama | [^fd-106][^fd-138] |
-| Final Draft Cloud, Suite, Reader Mode | about February 2026 (official launch videos 2026-02-24) | Browser Writer + Vault, Suite subscription, free Reader Mode | [^fd-255][^fd-256][^fd-259][^fd-247] |
+| Final Draft Cloud, Suite, Reader Mode | about February 2026 (official launch videos 2026-02-24) | Browser Writer + Vault, Suite subscription, free Reader Mode | [^fd-254][^fd-255][^fd-256][^fd-259][^fd-247] |
 | 13.3.3 | "Jul 8" (2026 inferred) | Auto-hide right scene numbers | [^fd-106][^fd-138] |
 | 13.5.0 | "Oct 21" (2026 inferred) | Netflix-approved Screenplay template; JAWS fixes; shortcut reads the element number aloud | [^fd-139][^fd-138] |
 | 13.5.1 | 2026-11-16 (App Store) vs 2026-11-26 (Wikipedia) | Minor bug fixes | [^fd-240][^fd-139][^fd-302] |
@@ -128,7 +128,7 @@
 | Grammarly integration | The Grammarly desktop client works inside Final Draft; Grammarly also works with Go. | Added 12.0.6; confirmed current | Desktop; Go | High | [^fd-130][^fd-101][^fd-102][^fd-239] |
 | Format Assistant | Flags cues without dialogue, dialogue without a cue, consecutive speeches by one character, leading spaces, empty elements, extra blank lines; Fix/Ignore; optional pre-print scan. | Confirmed current | Desktop | High | [^fd-101][^fd-057][^fd-222] |
 | Reformat tool / Change Element To | Steps through paragraphs to reassign element types by number key; context-menu Change Element To. The KB says keyboard reformat is Mac-only (Cmd+Opt+number), but an older blog gives Ctrl+Shift+number on Windows (conflict). | Confirmed current (Windows shortcut conflict) | Desktop (keyboard reformat Mac only per KB) | High | [^fd-101][^fd-122][^fd-222] |
-| Rename Character | Renames a character in all elements, SmartType, Navigator and reports; cannot be undone. Called "Replace Character" in FD10–12; in FD13, renaming in the Navigator also updates the Beat Board. | Confirmed current | Desktop | High | [^fd-101][^fd-123][^fd-216][^fd-248] |
+| Rename Character | Renames a character in all elements, SmartType, Navigator and reports; cannot be undone. Called "Replace Character" in FD10–12; in FD13, renaming in the Navigator also updates the Beat Board. | Confirmed current | Desktop | High | [^fd-101][^fd-123][^fd-216][^fd-200][^fd-248] |
 | Find/Replace | Match case, whole word, direction, search within chosen elements; Find Selection; faster Replace All (13.2.5). Cloud has Find; Go has no global Replace All. | Confirmed current | Desktop; Cloud (Find); Go (no Replace All) | High | [^fd-101][^fd-105][^fd-112][^fd-116] |
 | Fonts and typography | Default Courier Final Draft 12pt; fonts per element or global (changes pagination); users can add fonts; Smart Quotes option. | Confirmed current | Desktop | High | [^fd-101][^fd-043][^fd-044][^fd-121] |
 | Page layout and paper size | Margins; US Letter or A4 per file; line spacing Very Tight/Tight/Normal/Loose (100 pages → 90/95/100/107); ruler in inches only; portrait only. | Confirmed current | Desktop; Cloud and Go (Letter/A4) | High | [^fd-101][^fd-121][^fd-122][^fd-112][^fd-239] |
@@ -150,7 +150,7 @@
 | Split panels | Split vertically or horizontally, Swap, Unsplit; each pane can show Script, Index Cards, Scene View or Beat Board. | Since FD10; confirmed current | Desktop | High | [^fd-101][^fd-209][^fd-334] |
 | Index Cards view | Cards with Summary and Script sides, up to 9 across, custom font, colour per scene, drag to reorder; print to cards or paper. Fixed grid, one card per scene. | Confirmed current | Desktop | High | [^fd-101][^fd-274] |
 | Scene View | One row per scene (heading, title, first lines of summary and action); drag to reorder; multi-select; insert new scene. | Since FD11; confirmed current | Desktop | High | [^fd-101][^fd-272] |
-| Navigator 2.0 | Configurable multi-tab table (Script, ScriptNotes, Characters, Tags): add/rename/reorder tabs, choose columns, sort, filter, save filtered tabs, export any tab to CSV. | New in 13.0.0 | Desktop | High | [^fd-101][^fd-103][^fd-248][^fd-265][^fd-034] |
+| Navigator 2.0 | Configurable multi-tab table (Script, ScriptNotes, Characters, Tags): add/rename/reorder tabs, choose columns, sort, filter, save filtered tabs, export any tab to CSV. | New in 13.0.0 | Desktop | High | [^fd-101][^fd-103][^fd-200][^fd-248][^fd-265][^fd-034] |
 | Navigator Script tab | Columns for colour, intro, length (⅛ page), location, page, scene #, time, title, summary, tags, per-character presence, Character Arcs; cells edit the page; drag rows to reorder scenes (no undo). | New in 13.0.0 (merged old Scenes and Tags tabs) | Desktop | High | [^fd-101][^fd-248][^fd-034] |
 | Navigator Characters tab | Per character: dialogue count, scenes, speaking/non-speaking scenes, highlight colour, TTS voice, traits; rename from here. | New in 13.0.0 | Desktop | High | [^fd-101][^fd-264] |
 | Cast List panel | Shows the scene cast in Script tabs; add/edit/remove non-speaking characters. | Added 13.1.0 | Desktop | High | [^fd-104] |
@@ -161,7 +161,7 @@
 | Document tabs and window tiling | Tab bar, Show All Tabs, Move Tab to New Window, Merge All Windows, tile left/right. | Confirmed current | Mac only | High | [^fd-101] |
 | Arrange Open Documents | Puts open scripts side by side. | Confirmed current | Win only | High | [^fd-147] |
 | Zoom | Slider, presets, Cmd+scroll without affecting pagination; option to disable trackpad zoom (Mac, 11.0.1); pinch zoom in Go. | Confirmed current | Desktop; Go | High | [^fd-101][^fd-131][^fd-239] |
-| Customisable toolbar (Mac) | Add, remove, reorder items; icon/text display; shared across documents. | Confirmed current | Mac only | High | [^fd-101][^fd-279][^fd-010] |
+| Customisable toolbar (Mac) | Add, remove, reorder items; icon/text display; shared across documents. Windows has its own customisable Quick Access Toolbar instead (next row). | Confirmed current | Mac (Windows equivalent below) | High | [^fd-101][^fd-010] |
 | Ribbon and Classic View (Windows) | Ribbon by default; Classic View with menus and dockable toolbars; customisable Quick Access Toolbar. | Confirmed current | Win only | High | [^fd-102][^fd-147][^fd-279] |
 | Customisable status bar | Page X of Y, scene number, Tab/Enter hint, revision mode, sprint timer, dictation, focus, appearance, zoom; right-click to toggle items. New to Mac in FD13. | FD13 (Mac); earlier on Windows | Desktop | High | [^fd-101][^fd-202] |
 | Help > Search | Searches menus and the web. | Confirmed current | Desktop | High | [^fd-101] |
@@ -196,7 +196,7 @@
 | Tagging for writers | Custom tag categories for story analysis (storyline, function, emotion, clues/payoffs, themes) and character disposition (enemy/friend/neutral), shown as Navigator columns. | Confirmed current (KB 2025) | Desktop | High | [^fd-101][^fd-145][^fd-217][^fd-280] |
 | Cloud project metadata | Projects carry title, genre, logline, synopsis and cover image, and hold drafts, outlines, notes and concept art. | Cloud (2026) | Cloud | High | [^fd-037][^fd-282] |
 
-**Character profiles / bibles and location notes: nothing found.** No dedicated feature exists in any official or third-party source checked. Final Draft's own advice is to keep character bios and actor photos on the Beat Board[^fd-058]. The nearest built-in tools are the Characters-tab traits and the Character Arcs column[^fd-101]. No third-party source checked describes one either[^fd-333][^fd-338]. A Story Map timeline existed in FD10–11; see "Discontinued or changed features".
+**Character profiles / bibles and location notes: nothing found.** No dedicated character-profile or location-notes feature was found in the 245 task-01 sources checked as of 2026-12-16 (site walk, FD10/12/13 manuals, KB, release notes, blog, third-party reviews). Final Draft's own advice is to keep character bios and actor photos on the Beat Board[^fd-058]. The nearest built-in tools are the Characters-tab traits and the Character Arcs column[^fd-101]. No third-party source checked describes one either[^fd-333][^fd-338]. A Story Map timeline existed in FD10–11; see "Discontinued or changed features".
 
 ### 4. Revision and production
 
@@ -264,7 +264,7 @@
 | Feature | What it does (1–2 lines) | Version introduced / last confirmed | Platforms | Confidence | Sources |
 |---|---|---|---|---|---|
 | FDX native format | XML-based .fdx (since FD8) plus .fdxt templates; cross-platform; "WGAW-preferred file format"; read and written by Fade In, Highland and others. | Confirmed current | Desktop; Cloud (FD13-saved FDX); Go (FD8+ FDX) | High | [^fd-015][^fd-101][^fd-033][^fd-343][^fd-344][^fd-116] |
-| Legacy and text import | Opens FD5–7 .fdr/.fdt, FCF, TXT and RTF (as Script or Text Document). | Confirmed current | Desktop | High | [^fd-101][^fd-119][^fd-225] |
+| Legacy and text import | Opens FD5–7 .fdr/.fdt, FCF, TXT and RTF (prompted to open as "Script or Text"). | Confirmed current | Desktop | High | [^fd-101][^fd-119][^fd-225] |
 | PDF Import | Converts text-based PDFs (not scans) into editable scripts, assigning elements and the title page; Word/Pages scripts go via PDF. | Introduced FD12; confirmed current | Desktop; Cloud ("Import to Script") | High | [^fd-101][^fd-119][^fd-275][^fd-046][^fd-112][^fd-203] |
 | Text, HTML and RTF export | Export > Script as HTML, RTF (loses scene numbers, headers, A pages, notes, revisions), Plain Text, Text with Layout; also FDXT and FCF. | Confirmed current | Desktop | High | [^fd-101][^fd-119] |
 | Scheduling Export (.sex) | Export for EP/Movie Magic Scheduling (number scenes first); tags travel only via .sex; MMS 5+ can import FDX directly but without tags; Synopsis tag flows to the stripboard. | FD11–13 | Desktop | High | [^fd-101][^fd-119][^fd-120] |
@@ -317,7 +317,7 @@ The Statistics Report and Character Report under category 4 also give dialogue, 
 | macOS desktop | FD13 needs macOS 12 Monterey+ per the product page and KB; the Mac App Store listing says 10.15+ (conflict). Runs on Apple silicon. | Current (2026) | Mac | High | [^fd-011][^fd-114][^fd-115][^fd-138][^fd-240] |
 | Windows desktop | Intel/AMD. Windows 11+ per product page, FAQ and KB table, but the KB requirements article says Windows 10+ with best-effort support after 2025-10-14 (conflict). No S mode, Chromebook or Linux. | Current (2026) | Win | High | [^fd-011][^fd-015][^fd-115][^fd-114] |
 | Mac App Store edition | FD13 sold in the Mac App Store at $199.99 (seller: Cast & Crew Production Software); reinstall via purchase history. | Listed since 2024-01-09; 13.5.1 | Mac | High | [^fd-240][^fd-138][^fd-114] |
-| Final Draft Cloud (web app) | Browser access to Writer + Vault from desktop, tablet or phone; sold only inside the Suite. | Public since ~Feb 2026 (inferred from official videos) | Cloud | High | [^fd-012][^fd-255][^fd-112][^fd-247] |
+| Final Draft Cloud (web app) | Browser access to Writer + Vault from desktop, tablet or phone; sold only inside the Suite. | Public since ~Feb 2026 (inferred from official videos) | Cloud | High | [^fd-012][^fd-254][^fd-255][^fd-112][^fd-247] |
 | Final Draft Go (iOS app) | Separate subscription app for iPhone/iPad (iOS 16+, English/Spanish), v7.5.1. Its own page shows two prices ($3.99/mo or $19.99/yr, and $1.99/mo or $9.99/yr); third parties give $1.99/$9.99. The features page calls it "iPhone only". | Current (2026-12-07) | Go | High | [^fd-016][^fd-239][^fd-010][^fd-301][^fd-333] |
 | Go limitations | No Mac version; 10 undo levels on iPad (desktop unlimited); no ruler or element settings; no global Replace All; iOS autosave after ~10–12 s idle; periodic online subscription check. | Current (KB) | Go | High | [^fd-117][^fd-118][^fd-116] |
 | Perpetual FD13 licence | $199.99 one-time (list $249.99); Cloud not included; 30-day money-back. | Current pricing | Desktop | High | [^fd-014][^fd-011][^fd-338] |
@@ -360,7 +360,7 @@ Final Draft's non-AI assistive tools are SmartType, Format Assistant, Reformat, 
 | Feature | What it does (1–2 lines) | Version introduced / last confirmed | Platforms | Confidence | Sources |
 |---|---|---|---|---|---|
 | Yamdu production workflow | An educator webinar shows FD scripts flowing into Yamdu (third-party) for breakdown, scheduling, budgeting and call sheets. | 2026 webinar | Desktop + third-party | High | [^fd-041] |
-| Script registration links | File > Register Script opens the WGA registry; partners: WGAW Registry, WGAE online registration, The Script Vault (UK), RightsClick discount. | Confirmed current | Desktop | High | [^fd-101][^fd-033] |
+| Script registration links | File > Register Script opens the WGA registry; partners: WGAW Registry, WGAE online registration, Script Vault (UK), RightsClick discount. | Confirmed current | Desktop | High | [^fd-101][^fd-033] |
 | Get Notes | File-menu link to paid WeScreenplay coverage of a finished script. | FD13 | Desktop | High | [^fd-101][^fd-202] |
 | Official learning resources | Quick Start guides (Cloud guides + 21 FD13 videos), webinars, Learn articles, KB, official YouTube channel (FD13 videos 2024-01-09; Cloud series 2026-02-24; how-to shorts Dec 2025–Jan 2026). | Current | All | High | [^fd-034][^fd-039][^fd-024][^fd-249][^fd-254][^fd-255] |
 | In-app tutorials and sample project | Help > Learn tutorial videos; sample project *Tangle & Moss* in Outline, Script and Shooting Script stages. | FD13 | Desktop | High | [^fd-101] |
