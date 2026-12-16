@@ -1,0 +1,6 @@
+# Task 01 — coordinator verification log
+
+- 2026-12-16 · Suite pricing conflict (A: $99.99/yr or $16.99/mo; C: "as low as $16.99 … annual"). Re-opened in browser: /pricing/ shows "As low as USD $8.33 / month billed annually"; /products/final-draft-cloud shows Annual Plan USD $99.99/year (= $8.33/mo), plus a USD $16.99 option (monthly plan). → Use A's reading; C's "$16.99 annual" is wrong. [fd-011, fd-012]
+- 2026-12-16 · Story Map: FD10 Mac manual has 4 mentions; FD12 Mac manual 0; FD13 Mac manual 0; FD13 Windows manual 1 — a stale line in the Night Mode paragraph ("Night Mode is available for … the Beat Board and the Story Map"), no Story Map chapter. → Treat Story Map as discontinued after FD10/11 (inferred, not announced); note the stale Windows-manual mention as a contradiction.
+- 2026-12-16 · FD13 Mac manual TOC confirms Script Compare (§1.12.10) and Watermark (§1.11.4) — fill gap left by slice A.
+- 2026-12-16 · kb.finaldraft.com HTML returns 403 to WebFetch but loads normally in the built-in browser (categories: Final Draft Cloud, Writer and Vault; Customer Number and Activation Issues; Features and Technical Support; Big Break; Purchasing and Discounts; Enterprise Site Licenses).

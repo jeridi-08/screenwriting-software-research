@@ -6,8 +6,8 @@ Update after every ~10 sources and at the end of each work session. A fresh sess
 
 | Task | Status | Sources (unique) | Reddit threads | Checklist | Notes |
 |---|---|---|---|---|---|
-| 01 features_fd | not started | 0 | – | – | |
-| 02 features_fi | not started | 0 | – | – | |
+| 01 features_fd | **complete** | 245 (T1 192, T2 32, T4 12, T3 9) | 0 (Reddit blocked) | ✓ | 199 feature rows, 210 footnotes | |
+| 02 features_fi | drafting | 166 | – | – | |
 | 03 features_use | not started | 0 | 0 | – | |
 | 04 standout_features | not started | 0 | – | – | |
 | 05 screenshot_comparison | not started | 0 | – | – | |
@@ -15,16 +15,54 @@ Update after every ~10 sources and at the end of each work session. A fresh sess
 
 ## Next step
 
-Start task 01: read CLAUDE.md and the docs, then walk finaldraft.com in the browser.
+Task 01 wave 1 running (official sources A/B/C, see research/notes/task01-plan.md). When they return: merge research/notes/task01/sources_*.csv into research/sources.csv, then launch wave 2 (D: T2/T4 reviews & competitor comparisons, ID fd-300..399; E: Reddit last, fd-400..449) targeted at gaps, then draft output/features_fd.md.
+
+## Session setup (2026-12-16)
+
+- **Project skills found** in `.claude/skills/`: screenwriting-feature-inventory (+ references/feature-taxonomy.md), reddit-user-research, screenwriting-ui-critique (+ references/screenwriter-workflows.md), unmet-needs-discovery. All four present.
+- **deep-research**: available as `anthropic-skills:deep-research` (global plugin skill). Used for planning/fan-out.
+  - Scope decision: the skill's default output folders (`research_notes/`, `reports/`) conflict with CLAUDE.md's layout. Chose: follow its coordinator → parallel researcher subagents → writer method, but save notes in `research/notes/` and deliverables in `output/`. Project rules (citation standard, sources.csv) take precedence over the skill's generic researcher instructions.
+- **Browsing tools**: WebSearch ✓; built-in browser pane (`mcp__Claude_Browser__*`, interactive: click, menus, accordions, JS pages) ✓ — default; Claude in Chrome ✓ available but not used (user's real browser, unnecessary); WebFetch ✓ via subagents / web-fetch agent; curl ✓ (Reddit .json only, per playbook).
+- Session scope: tasks 01–03 only. Tasks 04–06 later; material for them goes to `research/notes/for-tasks-4-6.md`.
+
+## Git workflow (user request, 2026-12-16)
+
+Repo initialised 2026-12-16. `main` = original scaffold (commit 8de701e). One branch per task: `research/01-final-draft-features`, `research/02-fade-in-features`, `research/03-community-usefulness-bugs` (later `research/04-…` etc.). Commit at research milestones; merge to `main` with --no-ff when the deliverable is done. Overlapping tasks: stage only that task's files; `research/sources.csv` staged as a filtered copy containing only that task's ID prefix. Manual PDFs and cached YouTube pages are gitignored (URLs in sources.csv). No remote; nothing pushed.
 
 ## Blocked or inaccessible sources
 
 (url · tool tried · what happened · date)
 
+- **reddit.com (all of it) — BLOCKED for this session** · 2026-12-16
+  - old.reddit.com .json (search/thread/top) · curl · HTTP 302 → /login/?reason=lor2 (login now required) (fd-400..405)
+  - www.reddit.com search .json · curl · 403; thread HTML 200 but JS bot-challenge page (not bypassed — prohibited)
+  - api.reddit.com · curl · 403
+  - WebFetch · refuses reddit.com and old.reddit.com
+  - WebSearch with allowed_domains reddit.com · API error (reddit not accessible to search); unfiltered results only surface third-party Reddit mirrors (redlib-style) — not opened (mirrors banned by playbook)
+  - Built-in browser · www.reddit.com/r/Screenwriting/comments/192ex2m/ · "Claude cannot access this site. Don't retry it or try this site another way." → not retried; Claude in Chrome NOT used as a workaround.
+  - 8 candidate thread IDs from search-result URLs kept (unverified) in research/notes/task01/threads_E.csv for a future session if access changes.
+
+- kb.finaldraft.com/hc/... HTML · WebFetch · HTTP 403 (fd-107, fd-108) · Zendesk Help Center JSON API on same host worked; also loads fine in the built-in browser · 2026-12-16
+- apps.apple.com listing pages · WebFetch · HTTP 429 every attempt (fd-242) · used Apple iTunes lookup API instead · 2026-12-16
+
 ## Suspicious content seen (possible prompt injection)
 
 (url · what it said · ignored)
 
+- None with AI-directed instructions so far. Spam/scraper domains copying FD content seen in search results (old.fbpe.org, irc.pcper.com, backup.hollywoodcamerawork.com, web.kartcsainz.com) — not opened or cited (slice C).
+
 ## Log
 
 (newest first: date/time · task · what was done · counts · next)
+
+- 2026-12-16 ~10:20 · 01 · **Task 01 complete. Checklist passed: 01 ✓.** Spot-check: fresh verifier re-opened stratified random 21/210 footnotes (10%) — 17 supported, 3 partly, 1 partly re-opened, 0 unsupported, no wrong numbers/versions/quotes; all 4 issues fixed (research/notes/task01/spotcheck.md → Coordinator resolution). Absence claims phrased as 'not found in N sources'. Mechanical checks: 210 defs = 210 uses, all IDs in sources.csv task 01, URLs match, quotes ≤25 words, no usernames. Merged research/01-final-draft-features → main.
+- 2026-12-16 ~10:00 · 02/03 · Slice H done (fi-200..240, 41: 21 T2, 14 T3, 6 T4; review aggregators blocked). Task 02 research complete: 166 sources (T1 124, T2 21, T3 15, T4 6). Writer drafting output/features_fi.md. Task 03 plan written (research/notes/task03-plan.md) for non-Reddit community sources. Git: task 02 files stay uncommitted until task 01 merges to main (branch switch would remove features_fd.md mid-read).
+- 2026-12-16 ~09:45 · 01/02 · features_fd.md drafted (199 rows, 210 footnotes; mechanical citation checks pass) and committed on research/01-final-draft-features; fresh verifier re-opening a stratified random 21/210 sample (research/notes/task01/spotcheck.md). Slice G done (fi-100..199, 99 T1; mobile apps retired; v5 Access subscription; no beat board/timeline/relationship features in change log or 97 KB articles). H still running.
+- 2026-12-16 09:20 · all · Session hit usage limit ~06:00 (writer for features_fd.md, slice G, slice H interrupted; partial work saved: research/notes/task01/_draft_body.md, task02/G notes, task02/sources_H.csv). Limit reset; all three resumed. Git repo initialised (see Git workflow); research/01-final-draft-features has 2 commits.
+- 2026-12-16 ~05:40 · 01 · Slice D done (fd-300..344, 45: 31 T2, 12 T4, 2 T1). Task 01 research complete: 245 sources (T1 192, T2 32, T4 12, T3 9). Report writer drafting output/features_fd.md and research/notes/for-tasks-4-6.md. Task 03 access test: Apple customer-review RSS feed works (itunes.apple.com/us/rss/customerreviews/...json); Stage 32 reachable (200); messageboard.done-deal-pro.com unreachable. Next: verify features_fd.md (spot-check ≥10% citations), checklist, then task 02 wave 2.
+- 2026-12-16 ~05:20 · 01/03 · Slice E (Reddit) blocked — see Blocked. **Scope decision (affects task 03 and 06):** Reddit cannot be read by any permitted tool. Chosen path: task 01 lists 0 Reddit-only features (tier unavailable, documented). Task 03 proceeds with the other T3 community sources the protocol allows as secondary (Done Deal Pro forums, Stage 32, vendor/community forums, App Store / Mac App Store customer reviews via Apple's public RSS feed, review sites such as G2/Capterra/Trustpilot, podcasts/blogs by working writers), corroborated by T1 bug/fix sources (FD KB troubleshooting + release notes, Fade In version notes). Deliverable will state clearly that r/Screenwriting could not be accessed and the 30-thread Reddit minimum is unmet. User informed.
+- 2026-12-16 ~05:10 · 02 · Scope/sequence decision: started task 02 official-source research (slices F browser walk fi-010..099, G version notes/KB/app stores fi-100..199) while task 01's D and E slices finish, to use idle time. Task 01 deliverable still completed and reported before task 02's. fadeinpro.com Crawl-delay 10 respected. Logged fi-001..004 (coordinator link discovery). Plan: research/notes/task02-plan.md
+- 2026-12-16 ~05:00 · 01 · Slice B done (fd-100..148, 49 T1; KB HTML 403 for WebFetch → used Zendesk JSON API; manuals FD10/12/13 PDFs read). Merged A+B+C into sources.csv: 194 rows (190 T1). Coordinator checks in research/notes/task01/verification.md (Suite price conflict resolved; Story Map discontinued after FD10/11, inferred). Launched slice E (Reddit last, fd-400..449). D (T2/T4) still running.
+- 2026-12-16 ~04:30 · 01 · Slice A done (fd-010..068, 59 T1 pages; corrected fd-001 counter values). Slice C done (fd-200..282, 83 sources; App Store web pages HTTP 429 → used Apple lookup API; blog display dates unreliable — re-platformed 2025-09-05). Launched slice D (T2/T4, fd-300..399). Waiting on B, D; Reddit (E) last.
+- 2026-12-16 03:55 · 01 · Browser walk of finaldraft.com homepage + full nav menus (Products, Big Break, Learn, Support) + robots.txt + sitemaps (fd-001..003). robots.txt notice: no automated scraping except search/AI retrieval → pages read one at a time, no crawling. Launched wave 1 subagents: A official site walk (browser, fd-010..099), B KB/manual/release notes (fd-100..199), C blog/app stores/YouTube/press (fd-200..299). Shared brief: research/notes/subagent-brief.md · 3 sources · next: merge wave 1
+- 2026-12-16 03:40 · setup · Read CLAUDE.md, brief, protocol, citation standard, playbook, task specs 01–03, checklist, skills. Logged tools/skills. · 0 sources · next: task 01 browser walk of finaldraft.com
