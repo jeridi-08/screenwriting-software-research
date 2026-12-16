@@ -272,3 +272,196 @@ Apps: FD (FD6, FD11, FD12), WriterDuet, WriterSolo, Celtx, Arc Studio, Fade In, 
 ## use-128 — Hacker News "Lessons Learned from Trying to Break into Professional Screenwriting" (2017; https://news.ycombinator.com/item?id=14014962) — nothing on software beyond "use some software to help you get the hang of the format". No codes.
 ## use-129 — Hacker News "Courier Prime: It's Courier, Just Better" (2019; 444 pts, 94 comments; https://news.ycombinator.com/item?id=18802628) — typography only; Trelby dev recommends Courier 10pt (18804823). No app-feature codes.
 ## use-130 — Hacker News "The Tools I Use to Write Books (2018)" (2022; https://news.ycombinator.com/item?id=31394719) — Highland "good, but quirky, especially for non-screenplay applications" (31428484); Fountain low barrier. Minor: USEFUL:Fountain support.
+
+## use-132 — Literature & Latte forum "Scrivener as the main screenwriting program" (2025-08-27 → 2026-05; 38 posts, 1,415 views; https://forum.literatureandlatte.com/t/scrivener-as-the-main-screenwriting-program/150039) — posts read truncated at ~700 chars each
+- USEFUL:Index cards/corkboard + Outline (Scrivener) — professional US screenwriter (PRO): "Scrivener's organizational tools are so good that I use it AND Final Draft at the same time" (#5).
+- WORKAROUND:two-app round trip — write pages in FD → Paste Text to Screenplay in Scrivener → export FDX → FD for formatting/PDF (#5); ideation chain Notes→Scapple→Scrivener (#15); Curio for ideation/index cards/mind maps, embedding a Scrivener doc (#24, PRO).
+- USEFUL:Formatting/pagination (FD) — "One of the benefits of pasting pages into Final Draft is that you get correct pagination… essential when you're looking at the overall length" (#7).
+- Vendor (L&L staff) disclaims Scrivener as full screenwriting tool: can only output "proofing level copies" (#3); cross-app pagination drift explained by font metrics/kerning (#31) → BUG:interop pagination.
+- USEFUL:Locked pages/Revision mode/Scene numbering (production) — "you need something like Final Draft for the production features… colored pages, A/B versions and keeping all the numbers straight" (#22, PRO).
+- USEFUL:Mobile app (FD Mobile) — "Final Draft Mobile to be the best screenwriting experience on that tablet… I dislike the Fountain-based apps like (beat) and Highland" (#9).
+- WISH — "I would also buy this in an instant — even if it was priced at Final Draft levels. The Scriv paradigm… more suitable to screenwriting" (#17) (i.e. Scrivener-style organisation in a dedicated screenwriting app).
+- WISH:Scapple (freeform brainstorm canvas) on iPad (#26).
+- Font: Courier Final Draft/Courier Prime/Fade In Courier Screenplay preferences (#38–41).
+
+## use-133 — L&L "Will Scrivener substitute for Final Draft?" (2015-11-23; 6 posts, 4,355 views; https://forum.literatureandlatte.com/t/will-scrivener-substitute-for-final-draft/31985)
+- BUG:interop pagination — Scrivener approximates pages; lines wrap differently in FD (#3).
+- USELESS:FD UI — "clunky and cludgy, like it was written 30 years ago" (#5); BUG:Final Draft:crashes (reputation) + PRICE — "inferior, old technology that crashes… overpriced" (#6).
+- SWITCH-TO:Fade In / WriterDuet — free WriterDuet, Fade In $50; afterwriting syncs to Google Docs/Dropbox (#6).
+- WORKAROUND:Scrivener for outlining/planning in Fountain, Fade In for "heavy lifting" (#6).
+
+## use-134 — L&L "Screenplay writing" (2023-12-04; 10 posts, 1,449 views; https://forum.literatureandlatte.com/t/screenplay-writing/137977)
+- WISH:Scene numbering in Scrivener — added scene numbers manually (#7) (WORKAROUND).
+- BUG:Scrivener:dialogue continuation across page breaks; UK stage-play export to WriterDuet/Fade In "a mess (via pdf, fdx, fountain)" → SWITCH-TO:WriterDuet (free) for stage plays (#9). Templates (UK stage play).
+- USEFUL:Word/other import (Fade In imports Scrivener; FD does not) (#3).
+- Aspiring writer; Windows; Fade In recommended (#4–5).
+
+## use-135 — L&L "Scrivener 1 script settings, FDX format" (2026-01-29; 12 posts; https://forum.literatureandlatte.com/t/scrivener-1-script-settings-fdx-format/152950)
+- BUG:interop — Scrivener compile to FDX imported into Fade In shows "268 blank pages (for a 60 page script)" (#3); fixed by Export (not compile) to FDX + WriterSolo (#4–6) (WORKAROUND).
+- USEFUL:Formatting/pagination (MORE)/(CONT'D) — needed only FD for those (#1).
+- Mobile: FD Mobile/FD Go "best mobile screenwriting app"; Fade In iOS "modal input boxes… Intolerable" (#7, #9) → USELESS:Mobile app (Fade In iOS UI); counter: other user had no issues (#8). FD Go moved "$10 all-in to $10/yr" subscription (#9) PRICE.
+- PRO-adjacent: always output final FDX from FD "because there are less problems downstream… more compatible with production software" (#7) → FDX import/export, Tagging/breakdown.
+- Fade In: on Linux, cheaper, "significant features that Final Draft doesn't have" (#10); FD advantages in production (#10).
+- Licensing: Fade In demo full-featured, nags every 10 pages, watermark (#2).
+
+## use-136 — L&L "A-list Screenwriters call out Scrivener flaws at AFF 2017 event" (2017-11-24; 3 posts, 5,612 views; https://forum.literatureandlatte.com/t/a-list-screenwriters-call-out-scrivener-flaws-at-aff-2017-event/38486)
+- BUG:Scrivener:screenplay formatting (spacing, page headers wrong) in a script critiqued on Scriptnotes ep. 326 (secondhand) (#1); WISH: "make standard screenplay output simpler and easier" (#1).
+- Notes Scriptnotes spent "an entire episode criticizing… Final Draft" (#2) (secondhand; slice L).
+
+## Beat (lmparppei/Beat) GitHub issues — note: issue trackers over-represent bugs by design; developer = OWNER replies. Selected by comment count (top of 100 most-commented) + user-facing relevance.
+### use-137 — #40 "[Feature Request] Character Mapping Report Based on Appearances" (2021-01-13 → closed 2021-01-25; 6 comments; https://github.com/lmparppei/Beat/issues/40)
+- WISH:Character tools — "a map of the script showing where characters come in and out of the story… whether a character 'disappears'"; cites Trelby's character-appearance graph; wants colour. Owner implemented as plugin ("Map Character Appearances"). → task 06 (character tracking/visualisation demand; existing in Trelby + Beat plugin).
+### use-138 — #39 "[Feature Request] Name Database" (2021-01-12; 5 comments; https://github.com/lmparppei/Beat/issues/39)
+- USEFUL/WISH:Character tools (name database) — Trelby name DB "used to use it almost every day"; WORKAROUND: BehindTheName website; implemented as Beat plugin same week.
+### use-139 — #107 "Two small suggestions re: revisions" (2022-02-14; 16 comments; https://github.com/lmparppei/Beat/issues/107)
+- WISH→implemented: Revision mode/colours — jump to next/previous revision (for updating a translated script), clear all revision marks (took "almost a minute"); owner adds "Screenplay" menu grouping revisions, scene-number locking, title page; "Commit Changes". USEFUL:Locked pages/Scene numbering (production menu). Fixed in 1.931f.
+### use-140 — #104 "Suggestion: Add different number of asterisks to different revision generations" (2022-01-28; 12 comments; https://github.com/lmparppei/Beat/issues/104)
+- WISH→implemented: Revision mode/colours — per-generation asterisks; revisions renamed First/Second/Third/Fourth; hide/show revisions; revision colours exported to FDX.
+### use-141 — #93 "Suggestion to allow notes to print with script" (2021-12-29 → 2023-09-25; 7 comments; https://github.com/lmparppei/Beat/issues/93)
+- WISH→implemented (1.99.69): Notes/ScriptNotes/comments — print notes, section headings, synopses with script. (Scene summaries/synopses.)
+### use-142 — #138 "Bug: Text in editor is constantly moving" (2023-10-31 → 2024-04-02; 30 comments; https://github.com/lmparppei/Beat/issues/138)
+- BUG:Beat:text wiggle/anti-aliasing with caret blink, Beat 1.997.0, macOS Sonoma, M1 Pro; owner attributes to TextKit 1/2 change in Sonoma; closed 2024-04. Mac.
+### use-143 — #127 "Bug: Export to PDF and print crashing app since updating to 1.97.4" (2022-11-15 → 11-17; 28 comments; https://github.com/lmparppei/Beat/issues/127)
+- BUG:Beat:PDF export/print crash after auto-update (1.974, ARM Mac); WORKAROUND: export on another machine; closed in 2 days. PDF export.
+### use-144 — #163 "Bug: Crashing when typing after latest update" (2025-01-19 → 2025-10-24; 16 comments; https://github.com/lmparppei/Beat/issues/163)
+- BUG:Beat:iPad crashes while typing/backspacing, work not saved; iOS 17/18 text-view change suspected; patches did not fix for reporter for weeks. Mobile app. Performance/stability.
+### use-145 — #180 "Bug: Crashes whenever I try to save project" (2025-10-01 → 12-22; 13 comments; https://github.com/lmparppei/Beat/issues/180)
+- BUG:Beat:crash on save (Beat 2.0.x, macOS); WORKAROUND: deleting backup/autosave files stopped crashes; owner reopened as unsolved. Version history/backups.
+### use-146 — #209 "Bug: Files gone after update" (2026-09-27; 4 comments; https://github.com/lmparppei/Beat/issues/209)
+- BUG(perceived):Beat iPad — scripts missing from library after update; found in "On my iPad" folder (file location confusion; no data loss). Cloud sync/backup (iCloud vs local) confusion. Owner: "latest version has some unfortunate bugs".
+### use-147 — #162 "So many problems now" (2024-08-31 → 12-03; 7 comments; https://github.com/lmparppei/Beat/issues/162)
+- BUG:Beat:transitions left-justified, cursor jumps, characters replaced/garbled near scene headings → SWITCH-FROM:Beat:bugs → bought Fade In ("This problem became so bad I had to use a different editor. I bought Fade In"); owner could not reproduce; closed without fix confirmation.
+### use-148 — #178 "It's not free!" (2025-08-30; 4 comments; https://github.com/lmparppei/Beat/issues/178)
+- PRICE — iOS Beat costs €12.99 one-time despite "free and open source"; owner explains funding.
+### use-149 — #134 "Bug: Index Card view error" (2023-08-10 → 08-29; 9 comments; https://github.com/lmparppei/Beat/issues/134)
+- BUG:Beat:Index cards view error on macOS 10.14 (JS replaceAll unsupported); fixed in 1.996.4. Index cards/corkboard.
+
+## Trelby (trelby/trelby) GitHub issues — open-source revival era (2022–2026)
+### use-150 — #32 "How should scene/page locking and revision marks be implemented." (2024-09-19, open; 18 comments; https://github.com/trelby/trelby/issues/32)
+- WISH:Locked pages/A-pages + Revision mode/colours — user request for page/scene locking and revision marks for production; maintainers: "it's 1% feature and adds 90% complexity" (2025-01-02) — production features seen as niche by free-tool devs; Fade In cited as model (toggle locking on/off).
+### use-151 — #36 "Meta thread for any potential future for trelby" (2024-09-23; 21 comments; https://github.com/trelby/trelby/issues/36)
+- USEFUL:Fountain support / plain-text file format — long-time user (12 years, ~400 shorts) values simplicity; "screenwriting deserves a libre equiv to fade in pro or final draft"; maintainer: keep format human-readable so you can open it without Trelby (Version history/backups; data longevity). Bought Fade In "mostly because they supported Linux" (Linux = pull factor).
+### use-152 — #51 "A few issues with 2.4" (2024-12-27 → 2025-01-03; 24 comments; https://github.com/trelby/trelby/issues/51)
+- BUG:Trelby:2.4 import of >2000-page document truncated at 705 pages; scrollbar/mouse-wheel scrolling broken (fixed 2.4.12); Alt-key crash (not reproduced). Linux/GTK. Word/other import.
+### use-153 — #19 "Strange freezing up every 5-10 minutes." (2024-01-23, open; 11 comments; https://github.com/trelby/trelby/issues/19)
+- BUG:Trelby:keyboard input freezes every 5–10 min on Linux (GTK); persists in flatpak (2025-03), possibly Windows pip build (2025-10); WORKAROUND: old Python-2 v2.2 via Wine. Unfixed.
+
+## KIT Scenarist (dimkanovikov/KITScenarist) GitHub issues
+### use-154 — #957 "Cards / Acts issues" (2021-11-16, open; 9 comments; https://github.com/dimkanovikov/KITScenarist/issues/957)
+- BUG:KIT Scenarist:cards view loses cards after ~40, acts turn into cards, act markers tangle when moving scenes between acts; WORKAROUND: recreate act via "Convert to Folder"; vendor: can't reproduce, KIT discontinued in favour of Story Architect (Starc) "much more stable cards module" (2023-05). Index cards/corkboard; Outline Editor/structure lanes. User otherwise "really happy… great piece of software" once keyboard shortcuts learned (Keyboard flow USEFUL); USELESS: "SCENE CHARACTER button… I ever used it once".
+### use-155 — #880 "collaborating Problems" (2020-04-26; 7 comments; https://github.com/dimkanovikov/KITScenarist/issues/880)
+- BUG:KIT Scenarist:real-time collaboration — just-written text disappears, changes not propagated, cursors visible but text not, character colours reset (0.7.2 rc9h; Android client involved); vendor says fixed later (2021-04). Real-time collaboration.
+### use-156 — #926 "Idea - add a feature to add reference photos and videos to scene in the script" (2020-09-05; 5 comments; https://github.com/dimkanovikov/KITScenarist/issues/926)
+- WISH:Images — link reference photos/videos to scenes, icon beside scene opens floating window; vendor: "Nice idea!… Will be implemented in the Starc". Aspiring writer.
+### use-157 — #931 "Add a option to save all characters 'Characters Speaking Parts' by one click…" (2020-09-12; 6 comments; https://github.com/dimkanovikov/KITScenarist/issues/931)
+- WISH:Character tools — export every character's dialogue in one click to study a character "a little deeper" and improve dialogue in Google Docs (WORKAROUND: per-character export one by one). Vendor: "very specific case". → task 06 (character-focused review).
+
+## L&L threads read via WebFetch (HTML page, model summary of each post; raw JSON API rate-limited from 2026-12-16 ~mid-session)
+### use-158 — L&L "World building and character building tools" (2020-09-07 → 2021-10; 22 posts, page 1 = 20 posts read; https://forum.literatureandlatte.com/t/world-building-and-character-building-tools/51328)
+- WISH:Character tools — social-media-style character profiles, map pins linked to locations, notes tab; uses Campfire/World Anvil externally (#1) → WORKAROUND:external apps.
+- WISH:Character tools (dynamic) — ex-StoryMill user wants character maps and location maps "that update automatically from manuscript mentions, plus a dynamic timeline"; Scrivener metadata "does not dynamically tie in to the mentions of the characters in the story" (#8) → task 06 strong signal.
+- USEFUL:Character tools/Outline (FD) — "Final Draft handles plotting and characters but has a weak prose editor"; Plottr covers all but world-building (#9); leans to FD for "the planning features" (#11).
+- WORKAROUND:templates — custom character/world templates filled in after drafting "to document the novel, not to plan it" (#7); vendor suggests keywords to assign characters to scenes + corkboard (#2, staff).
+- Screenwriter: FD "best screenwriting app", WriterSolo free ~80% of features; Wiki Links / Obsidian / Hypernotes for two-way world-building links (#20) → WORKAROUND:linked-notes apps.
+- (Mostly novelists; screenwriting relevance moderate.)
+### use-159 — L&L "Potential Scrivener buyer/user - moving text between Scrivener and Movie Magic" (2021-03-20; 7 posts; https://forum.literatureandlatte.com/t/potential-scrivener-buyer-user-moving-text-between-scrivener-and-movie/95027)
+- WISH (two-sided) — "Scrivener's screenplay formatting were industry standard and that Screenwriter or Final Draft had Scrivener's organizational features" (#3) → gap: outlining/organisation + production-grade formatting in one app.
+- BUG:Final Draft:pasted all-caps action lines misread as character names (#2, pro screenwriter).
+- BUG/limitation:MMS Windows cannot import/export FDX (Mac-only) (#3, #6) → Mac vs Windows parity; WORKAROUND: Word/RTF as conduit "too cumbersome for whole screenplays" (#3).
+- USEFUL:FDX import/export; WriterSolo recommended free no-cloud.
+### use-160 — L&L "Slugline screenwriting app" (2013-04-19; 11 posts; https://forum.literatureandlatte.com/t/slugline-screenwriting-app/22100)
+- USEFUL:Fountain support + Cloud sync (Slugline Dropbox; "Dropbox integration is easy"), SmartType/autocomplete (#2); outlining/commenting in Markdown mode (#6).
+- BUG:Slugline:Dropbox autosave false permissions error (2013, reportedly being fixed) (#2); hidden settings note appears on import into Scrivener (#2, #4).
+- USELESS: Preferences menu "a joke" (#2); Slugline lacks reference-material support, "a step back from index cards" (#7, competitor dev).
+- WORKAROUND:co-writing — moved to Fountain + Markdown notes because co-writer on iPad and sharing .fdx difficult; final formatting in Highland/FD (#10); Fountain first drafts free you from formatting worries (#11).
+- PRICE — $40 app without demo too risky (#5–6).
+### use-161 — L&L "Scrivener, the iPad & a lost screenwriter" (2012-03-15; 28 posts, page 1 = 20 posts read; https://forum.literatureandlatte.com/t/scrivener-the-ipad-a-lost-screenwriter/17266)
+- WISH:Mobile app — no easy way to exchange screenplays between Scrivener and iPad (2012) (#1); WORKAROUND chains: TXT→Celtx (scenes import as Shots, garbled non-ASCII) (#2), FDX via Scripts Pro (#7), Fountain in Scrivener → Fade In → FD (#11).
+- BUG:Scrivener:sync moves .fountain files to trash; rename to .txt (#16); Scripts Pro sync unreliable; Storyist recommended (#16).
+### use-162 — L&L "Screenwriting elements change on their own" (2020-03-19; 23 posts, page 1 = 20 posts read; https://forum.literatureandlatte.com/t/screenwriting-elements-change-on-their-own/49283)
+- BUG:Scrivener:script elements (Dialogue→Character/Stage Direction) change on their own, macOS, 2020; reproducible case logged by staff; no fix confirmed on page 1. WORKAROUND: write in WriterSolo or FD and Paste Plain Text As Screenplay; outline in MindNode/Dynalist (#3, #5, #8).
+
+## use-163 — Stage 32 "Celtx took a dump: can you recommend a free scriptwriting software?" (~2016; 22 likes; raw s32_20)
+- BUG:Celtx:not saving all text + PDF formatting "way off" (~2016) → SWITCH-FROM:Celtx; latest Celtx release "sorely lacking".
+- USEFUL:Word/other import (WriterDuet) — format plain text on tablet, upload, WD reformats: "Even FD can't do that"; Celtx issues with speech-to-text (Dictation).
+- USEFUL:Fountain support — notes/sequence/beat headings "great for structure".
+- PRICE / anti-subscription — WD free version online-only ("if their servers go offline, you're SOL"); Adobe Story "ransomware" subscription; Fade In one-off.
+- WORKAROUND:Fade In → delimited RTF → Scrivener for novelisation; Word "incapable of keeping track of scenes, locations and characters".
+- USEFUL:Formatting/pagination (FD) — "software I am not constantly messing with".
+- Proofreader exported a client's Fade In script to FDX to work in FD (preference/interop).
+
+## use-164 — Stage 32 "Screenwriting Programs" (~2021, replies ~2022; 40 likes; raw s32_21)
+- BUG:Movie Writer Pro (Steam): auto "Fix" removes words/sections.
+- USEFUL:Index cards/corkboard + Story Map (Causality) — "lets me create whiteboards and index cards for scenes" for multiple episodes ($7.99/mo).
+- USEFUL:Outline (Arc Studio) — "great if you are creating whole series with beat sheets for different episodes" (TV).
+- USELESS:StudioBinder scene numbers in headings by default (spec vs shooting script).
+- PRICE — FD sales ($149 Memorial Day), 50% edu discount; subscription unaffordable on disability income; FD/Fade In trials watermark PDFs; WriterDuet 3 free scripts then $9.99/mo.
+- USEFUL:Mobile app (WriterDuet iOS); FD12 "does have some quirks".
+- SWITCH-TO:Final Draft — started on WD, "changed to Final Draft. So much better" (mentoring producers used it).
+- FDX import "almost accurate on page… if you're going into production, buy the same platform for scheduling" (interop; Tagging/breakdown).
+
+## use-165 — Stage 32 "Scriptwriting Software" (~2020; 21 likes; raw s32_22)
+- USEFUL:Revision mode/colours + Tagging/breakdown + PRO advice — "If you want to be an Asst/television Script Coordinator, master FD… revision mode, breakdown, printing"; FD WGA registration portal; PRICE: "you got to pay extra $$ for updates".
+- USEFUL:Real-time collaboration (WriterDuet).
+- USEFUL:Beat Board + Story Map/timeline (FD11) — "settled on Final Draft 11 because of its story ribbon and beat board tools"; USEFUL:Dictation (FD11 Mac speech-to-text; "windows version, not yet") → Mac vs Windows parity gap.
+- USEFUL:Character tools (FD) — "sets up Beats, and allows you to create character backgrounds".
+- PRO — writer drafts in Scrivener, "begrudgingly fire up Final Draft 11 and travel back in time to… mid-nineties" for collaboration; FD iPad app for on-set rewriting "actually quite nice" (WORKAROUND:two-app pipeline; USEFUL:Mobile app).
+- SWITCH-FROM:Celtx:cloud subscription (solo writer).
+- Language support — Indian-language scripts in Word via Google Input Tools; Scrite supports Indian languages (Unicode/multilingual WISH).
+- Mentions linked thread "Anyone use digital index cards" (followed up separately if reachable).
+
+## use-166 — British Comedy Guide forum "Script writing software" (2011-01-19 → 2016-03; 3 pages; https://www.comedy.co.uk/forums/thread/19893/ ; /2/ ; /3/) — UK comedy/radio/sitcom writers
+- USEFUL:Templates — UK formats (radio sitcom, sketch, play) matter; Celtx "more geared towards US movie format"; a member's free Word "Scriptwriters' Toolkit" offers 14 formats (self-promotion by its author); one Play format broken.
+- USELESS/BUG:BBC Script Smart (Word macros) — "a nightmare… we can't edit it"; "Enable Macros?" box; co-writers "could *never* properly edit the scripts he sent me"; unmaintained → Word/other import, Real-time collaboration (co-writing friction).
+- USEFUL:Formatting/pagination — auto-formatting gives "a sense of how long your scenes and speeches are"; FD8 (£30 used) "sorting out the formatting for you as you type".
+- WORKAROUND:plain-text drafting (Notepad++/Vim), format at the end; Fountain + afterwriting free for sketches but "wouldn't use it for long form".
+- SWITCH-TO:Fade In — after Windows→Mac (Script Smart unusable) and not getting on with Celtx; Fade In £30 "really happy".
+- Cloud worry — Celtx web-only: "I worry that the scripts on there could be lost" (Cloud sync/backup USELESS/trust).
+- USEFUL:Mobile app — "Final Draft Writer on an iPad… It's marvellous" (2016).
+- Lock-in by habit — FD user: "can't be arsed to change horses midstream".
+
+## use-167 — British Comedy Guide "Fade In Pro" (2014-06-05; 6 posts; https://www.comedy.co.uk/forums/thread/30349/)
+- SWITCH-TO:Fade In:performance — "my little laptop not up to running Final Draft" (Performance/stability, FD).
+- USELESS:Templates (Fade In 2014) — "limited templates" (UK formats).
+- USEFUL:Cloud sync + Mobile app (Fade In) — "syncing stuff from my phone to my Mac… work while commuting".
+- USEFUL:Customer support + Updates (Fade In) — dev "replies to any queries insanely fast… always updating the software to reflect feedback".
+- USEFUL:Keyboard flow (Fade In) — "instinctively know the shortcuts… jump from dialog to action to transition without breaking stride"; SWITCH-FROM:Celtx.
+
+## use-168 — British Comedy Guide "Writing software or manual?" (2014-07-16 → 08-07; 2 pages; https://www.comedy.co.uk/forums/thread/30554/ and /2/)
+- USEFUL:Index cards/corkboard + research (Scrivener) — "virtual pin-board for blocking out your screenplay"; keeps notes, pictures, audio, web pages; owner of FD "just don't use it anymore - unless I have to work on someone else's SP already in FD".
+- USELESS:feature bloat (FD) — "there are still great chunks of it I've never used".
+- USEFUL:Formatting/pagination — (MORE)/(CONT'D) on page breaks a pain by hand; ScriptThing better than FD but FD "went down well with producers".
+- PRO-adjacent: "As soon as… my work [was] seeing the light of recording day I was forced to buy final draft".
+- USEFUL:Templates (Fade In BBC radio play template, Courier Screenplay font); MMS6 templates confusing; FD demo access code not found (Licensing/activation friction, 2014).
+- USEFUL:Customer support (Fade In) — emailed dev Saturday, reply Sunday; "free of all the clutter" (Focus/distraction-free).
+- Offline/cloud question — can Fade In save locally/offline (2014).
+
+## use-169 — British Comedy Guide "Final Draft on offer" (2019-12-08; 7 posts; https://www.comedy.co.uk/forums/thread/35399/)
+- USEFUL:Mobile app (FD iPad "pared down version really cheaply").
+- USEFUL:Word/other import (FD) — import then assign elements block by block; "you shouldn't have to re-type anything".
+- WISH/accessibility — writer needs 14–16pt font for drafting (low vision) then 12pt for submission; FD allows but "flashes up some stupid warning… about not being acceptable for Hollywood".
+- PRICE — £70 off sale; Scrivener cheaper.
+
+## use-170 — British Comedy Guide "What is the best software for writing Sitcoms?" (2007-11-17; 2 pages; https://www.comedy.co.uk/forums/thread/3838/)
+- USEFUL:Text-to-speech/table read (FD, 2007) — "voice allocation option, so you can hear your script read out… helps you to spot errors".
+- WISH:Templates (FD 2007) — "despite Final Draft having tons of templates none of them are for radio! So I still have to use ScriptSmart"; MMS vendor produced BBC Radio template on request.
+- USEFUL:SmartType/autocomplete — "Having the character name pop up intuitivly"; writing same name repeatedly "a real bind".
+- BUG:Final Draft:crash lost an entire rewrite (2007; "should have kept saving"); "final draft is ok but messes up alot".
+- ScriptSmart (BBC Word template) free, "throws wobblies"; some write manually in Word.
+
+## use-171 — British Comedy Guide "Final Draft etc." (2008-10-04; 3 pages; https://www.comedy.co.uk/forums/thread/9564/)
+- BUG/PRICE:Final Draft "too buggy and overpriced" vs "Has the odd bug, but nothing that's made me want to bin it"; "less buggy than it used to be" with updates.
+- USEFUL:Formatting/pagination + SmartType — "using proper scriptwriting software doubles my speed… you don't have to… even type the characters' names".
+- USEFUL:Word/other import (FD) — start in text doc, import into FD, formats automatically.
+- WISH:Templates — UK spec sitcom template where a page ≈ a minute (ScriptSmart/FD copy wastes paper).
+- PRO-ish: UK TV writers reportedly use plain Word; others asked for FD files by email.
+- Mac vs Windows: Word toolkit never ported to Mac (demand too low).
+
+## use-173 — DVinfo.net forum "Final Draft - FADE IN:" (2003-02-16, reply 2009; 4 posts; https://www.dvinfo.net/forum/totem-poll-totally-off-topic-everything-media/6979-final-draft-fade.html)
+- USELESS:Templates (FD6 Mac, 2003) — every FD template right-aligns "FADE IN:" like a transition; WORKAROUND (2009): change element to General. Minor; nothing new (counts toward stop rule).
+
+## use-177 — Stage 32 "'Note Card' Apps" (~2023; 10 likes; https://www.stage32.com/lounge/screenwriting/Note-Card-Apps ; raw s32_24)
+- WORKAROUND:Index cards/corkboard (free-form) — outlining a two-lead feature that crosses over in act three; "I don't want to do scene-header notecards like Final Draft or Writer Duet offer. Something more free form."; uses Padlet web app to "make scene cards, color code them by character, and move them around", then exports back to a text doc; Card Buddy ($20) considered → USELESS/WISH:Index cards tied to scene headings; WISH:free-form cards colour-coded by character (task 06 + task 05 Beat Board relevance).
+- Paper/Google Docs back-and-forth; Amazon Storywriter cards dead; Save the Cat software "strangely expensive".
+- USEFUL:Index cards/corkboard (Scrivener) — notecards "that can expand into outlines, then into full scenes", split screen with notes/alternate drafts/pictures; Scapple for free-form cards; One Stop for Writers for characters/worldbuilding; physical cards still used; Notion suggested.
+- PRICE — Scrivener separate Mac/Windows licences.
