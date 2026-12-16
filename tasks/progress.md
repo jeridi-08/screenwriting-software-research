@@ -8,7 +8,7 @@ Update after every ~10 sources and at the end of each work session. A fresh sess
 |---|---|---|---|---|---|
 | 01 features_fd | **complete** | 245 (T1 192, T2 32, T4 12, T3 9) | 0 (Reddit blocked) | ✓ | 199 feature rows, 210 footnotes | |
 | 02 features_fi | **complete** | 166 (T1 124, T2 21, T3 15, T4 6) | 0 (Reddit blocked) | ✓ | 141 feature rows, 183 footnotes, 11 parity rows | |
-| 03 features_use | research in progress | 0 | 0 (Reddit blocked) | – | |
+| 03 features_use | drafting | 264 (T3 153, T1 74, T2 37) | 0 Reddit (blocked); 98 non-Reddit threads/sources + 465 reviews | – | |
 | 04 standout_features | not started | 0 | – | – | |
 | 05 screenshot_comparison | not started | 0 | – | – | |
 | 06 opportunities | not started | 0 | 0 | – | |
@@ -45,6 +45,10 @@ Repo initialised 2026-12-16. `main` = original scaffold (commit 8de701e). One br
   - 8 candidate thread IDs from search-result URLs kept (unverified) in research/notes/task01/threads_E.csv for a future session if access changes.
 
 - kb.finaldraft.com/hc/... HTML · WebFetch · HTTP 403 (fd-107, fd-108) · Zendesk Help Center JSON API on same host worked; also loads fine in the built-in browser · 2026-12-16
+- Done Deal Pro forums · WebSearch/curl · all domains NXDOMAIN (use-131) · 2026-12-16
+- itunes.apple.com customer-review RSS · curl · returned empty feeds for every app after ~09:30 (use-003) · used public apps.apple.com review pages · 2026-12-16
+- Capterra / G2 / GetApp / Software Advice · WebFetch · 403 · 2026-12-16
+- Arc Studio feedback board (Cloudflare 403, use-172), IndieTalk (403, use-176), Shooting People Q&A (404) · 2026-12-16
 - apps.apple.com listing pages · WebFetch · HTTP 429 every attempt (fd-242) · used Apple iTunes lookup API instead · 2026-12-16
 
 ## Suspicious content seen (possible prompt injection)
@@ -57,6 +61,7 @@ Repo initialised 2026-12-16. `main` = original scaffold (commit 8de701e). One br
 
 (newest first: date/time · task · what was done · counts · next)
 
+- 2026-12-16 ~19:45 · 03 · All task 03 slices done and committed on research/03-community-usefulness-bugs: M (70 T1 bug/fix sources), L (42 pro/editorial, 25 coded), J (74 sources, 465 reviews; Apple review RSS stopped returning data mid-run → public App Store pages, 10 most-helpful per storefront), K (78 sources, 73 forum threads coded, 64 in full; Done Deal Pro NXDOMAIN; Arc Studio board 403; IndieTalk 403). Merged: sources.csv +264, threads.csv 106 rows (incl. 8 unverified Reddit leads, read_in_full=no), reviews.csv 465, coding.md (J/K/L blocks). Saturation: K stopped forums after 10 consecutive no-new threads; L line saturated on Scriptnotes. Writer drafting output/features_use.md.
 - 2026-12-16 ~19:00 · 02 · **Task 02 complete. Checklist passed: 02 ✓.** Fresh verifier re-requested a stratified random 19/183 footnotes live (10%): 17 supported, 1 partly (fi-149), 1 not checkable (fi-200 count) — fixed, plus 3 precision edits (research/notes/task02/spotcheck.md). Mechanical checks pass; developer/version/platforms/pricing confirmed from T1. Merged research/02-fade-in-features → main (merge commit built with commit-tree so task 03 files being written were not touched).
 - 2026-12-16 18:36 · all · Weekly usage limit hit ~09:40 (reset 18:00). Interrupted: task 02 spot-check verifier (no verdicts saved), task 03 slices J (nothing saved), K (20 sources/threads + coding), L (35 sources), M (32 sources + notes). All five resumed 18:36. Note: log times marked ~09:45–~10:35 above were estimates; file timestamps show that work happened ~09:25–09:40. features_fi.md draft committed (f7cf8ea) on research/02-fade-in-features: 141 rows, 183 footnotes, mechanical checks pass.
 - 2026-12-16 ~10:35 · 02/03 · research/02-fade-in-features branch created from main (2 research commits). Status check-in sent to user. Task 03 launched per research/notes/task03-plan.md + research/notes/task03/brief-addendum.md: J app-store/review sites (use-001..099), K forums incl. Done Deal Pro/Stage 32/HN/vendor forums (use-100..199), L working-writer voices/Scriptnotes (use-200..279), M T1 bug/fix record FD KB + release notes + Fade In version notes (use-280..349, owns browser). Logs created: research/community/reviews.csv, research/reddit/coding.md.
