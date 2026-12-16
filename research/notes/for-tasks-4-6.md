@@ -151,3 +151,65 @@ Implied missing first-class features: a scene status field, a cut-scene bin, and
   - Geena Davis Institute partnership (2019) [fd-331]
   - Free licences for mentorship programmes (2021) [fd-314]
 - **Ownership.** Cast & Crew acquired FD on 2016-02-02. [fd-243][fd-321] EQT has been the majority owner of Cast & Crew since 2019. [fd-064]
+
+## From task 02 (Fade In)
+
+Merged on 2026-12-16 from the "For tasks 4–6" sections of `research/notes/task02/F-official-site.md`, `G-versions-kb-stores.md` and `H-third-party.md`. Source IDs refer to `research/sources.csv` (task 02). The deliverable is `output/features_fi.md`. Vendor and competitor claims are marked as such.
+
+### Standout and differentiation claims (task 04)
+- **Price and free upgrades vs FD paid upgrades.** $79.95 one-time (struck-through $99.95); "does everything Final Draft does and more"; 4-year cost $79.95 vs FD $509.97 (undated vendor page); all updates and upgrades free since launch. [fi-013][fi-014][fi-137][fi-017] Third parties highlight this repeatedly. [fi-212][fi-220][fi-216]
+- **Linux plus one cross-platform licence.** One key covers Mac, Windows and Linux. [fi-012][fi-017][fi-159] Boords calls it the only cross-platform native app with Linux among those it reviewed (T4). [fi-212]
+- **Open native format.** Open Screenplay Format (XML) vs "proprietary binary storage format", with an OSF SDK. [fi-011][fi-016][fi-112] An independent Go library reads and writes OSF, so the open format enables third-party tools. [fi-239]
+- **Vendor comparison "FD: No" rows** (stale, vs FD 11; several are now outdated per task 01, see `output/features_fi.md` parity section): Dialogue Tuner, Scene versions, Alt elements for any element, Extract/join pages, Multiple columns/AV scripts, Scene timing, Session statistics, Batch watermarking, CSV reports, custom shortcuts. [fi-012]
+- **Anti-subscription stance.** The desktop remains a one-time purchase; Access is a subscription justified by ongoing cloud costs. [fi-019]
+- **User content ownership.** Access Terms: "We claim no intellectual property rights" over user material. [fi-024]
+- **Named users.** Rian Johnson, Craig Mazin and others on the vendor list. [fi-010] Only Mazin's use is independently corroborated (2012, 2014, 2026). [fi-207][fi-232][fi-213]
+- **Formatting framed as "modern" vs FD.** 1.25"/1.25" margins for centred PDFs vs FD's 1.5"/1.0" [fi-176]; lowercase "(cont'd)" called more discreet than FD's (CONT'D) [fi-175]. Fade In also accommodates FD users: a Final Draft template, FD-style shortcuts and FDX round-tripping. [fi-167][fi-101]
+- **Competitor attack lines (T4).** Celtx: desktop-first, "treats writing as a solitary act", "stops at the script". [fi-211] → An edge could come from bridging script and production while keeping offline file ownership.
+- **Pagination as FD's moat.** FD's founder (2014): "What it comes down to is pagination. Period." Fade In's pagination fidelity was disputed; Mazin said it worked for him. [fi-232] Any competitor handling FDX must match FD pagination.
+- **Stale third-party coverage.** Many pages misstate Fade In's mobile and collaboration status. [fi-212][fi-213][fi-233] Clear, current public feature documentation is itself a competitive lever.
+
+### Visual planning (tasks 05–06)
+- **No beat board, timeline, story map or canvas.** None was found on the 21 site pages walked, in the change log, in 97 KB articles, in the Mac App Store description, or in 41 third-party sources. [fi-011][fi-100][fi-101][fi-103][fi-112] The one Celtx "timeline" phrase is unsupported boilerplate (Low). [fi-237]
+- **What exists instead:**
+  - Navigator: reorder scenes, nested sequences and folders [fi-011][fi-101];
+  - colour-coded synopses [fi-011][fi-023];
+  - index cards: colour from synopsis, folders/acts shown as cards, several recoloured at once (5.0.12) [fi-101][fi-100];
+  - free-form colour marking of "plot points, themes, characters". [fi-011][fi-112]
+- **Pre-writing complaint (2013).** Cards were auto-generated from sluglines, so you could not build a card board before writing, and they were monochrome compared with FD's. [fi-215] No current T1 source says whether this has changed.
+- **Gap a competitor could exploit:** no structure templates and no visual outline lanes, against FD's Beat Board, Outline Editor and Structure Lines (task 01).
+
+### Character tracking and relationship mapping (task 06 novelty check)
+- **Character-focused tools:**
+  - Dialogue Tuner, one character's dialogue in one place (Parentheticals removed in 5.0.12) [fi-011][fi-101][fi-100]; praised by reviewers [fi-236][fi-220];
+  - Character Report with speaking and non-speaking appearances (4.0.8) [fi-101];
+  - Gender Inclusivity Report (4.0.11) [fi-101];
+  - Cast report with words and lines [fi-101];
+  - character sides printing [fi-101][fi-201];
+  - smart character renaming and autocomplete character lists [fi-011];
+  - "CHARACTER (9 YEARS OLD)" full-name matching (5.0.14) [fi-100];
+  - "highlight characters" (single T2 roundup, Low). [fi-233]
+- **No character profiles, bibles or relationship mapping/graph** were found in any T1 page checked (site, change log, 97 KB articles) or in any third-party source. [fi-011][fi-101][fi-103]
+
+### User workarounds and wishes (hints at unmet needs)
+- **Pains the vendor itself acknowledges:**
+  - third-party cloud services caused user issues and were hard to support, which is why Access exists [fi-019];
+  - the mobile apps were retired over "compatibility issues with third-party cloud storage" [fi-026][fi-190];
+  - "Read_This_One_FINAL-LATEST-v2.pdf" versioning pain is used in Access marketing, evidence that sharing updated drafts with readers is a recognised pain. [fi-019]
+- **Publishing to readers.** Access publishes an always-current PDF link with copy/print permissions, relevant to "send the script to producers" workflows. [fi-019][fi-023][fi-146]
+- **Gaps and discontinuations competitors could exploit:**
+  - native mobile apps retired, so phones get a web app only [fi-190][fi-198];
+  - Access cannot paginate or show title pages [fi-193][fi-194];
+  - the desktop and Access sync gap and layout differences [fi-023];
+  - legacy real-time collaboration deprecated [fi-139];
+  - no right-to-left support (2014 KB) [fi-168];
+  - no grammar checker [fi-133];
+  - no .mmsw import or Movie Magic Scheduling export [fi-124][fi-131];
+  - Safari issues in Access [fi-196].
+- **Interoperability pain.** Fade In's FDX "can be janky" when imported into Scrivener; the workaround is re-exporting through WriterSolo (2020 forum, T3). [fi-231]
+- **Context (not Fade In).** Highland Pro's per-document "shelf" for cut material was praised on Scriptnotes (2025). [fi-230] It is logged as `used_in_deliverable=no` for task 02 and is context only.
+- **UNVERIFIED (snippets from blocked pages, not used):** G2 and Software Advice snippets mention occasional crashes, hard-to-find backups and Chromebook shutdowns. [fi-225][fi-226]
+
+### Other
+- **Pricing contrast.** The Mac App Store build costs US$89.99 one-time [fi-112]; Access costs $9.95/month or $99.95/year with a 7-day trial and does not include the desktop app. [fi-019][fi-128]
+- **AI.** None in any T1 source. Grammarly integration was removed in 5.0.11. [fi-100] An AI-generated page invents a "Fade In 5 AI Assistant" (misinformation, not used). [fi-222]
