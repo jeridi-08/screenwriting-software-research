@@ -1,0 +1,114 @@
+ 
+ Final Draft - FADE IN: at DVinfo.net 
+ DV Info Net 
+ > And Now, For Something Completely Different... 
+ > The TOTEM Poll: Totally Off Topic, Everything Media 
+ Final Draft - FADE IN:
+ Your Name 
+ Remember Me? 
+ Password 
+ Register 
+ FAQ 
+ Calendar -->
+ Search 
+ Today's Posts 
+ Mark Forums Read 
+ Buyer's Guides 
+ The TOTEM Poll: Totally Off Topic, Everything Media 
+ Let's talk about anything media related. 
+ Thread Tools 
+ Search this Thread 
+ February 16th, 2003, 04:27 PM
+ # 1 
+ John Locke 
+Retired DV Info Net Almunus 
+Join Date: Sep 2001 
+Location: Austin, TX USA 
+ Posts: 2,882
+ Final Draft - FADE IN: 
+ Has anyone noticed that every single screenplay style template for Final Draft aligns FADE IN: on the right? Yet every book on screenwriting aligns it on the left?
+Anyone know why FD does that? Is that considered more current?
+ __________________
+ John Locke
+ SursumFilms.com 
+ February 16th, 2003, 09:22 PM
+ # 2 
+ Richard Alvarez 
+Inner Circle 
+Join Date: Sep 2002 
+Location: San Mateo, CA 
+ Posts: 3,840
+ I have no idea, I use Scriptware. It aligns it on the left, where every script I've ever seen puts it. FADE OUT goes on the right though... 
+ Bill
+ February 17th, 2003, 10:55 AM
+ # 3 
+ Rob Lohman 
+RED Code Chef 
+Join Date: Oct 2001 
+Location: Holland 
+ Posts: 12,514
+ Which version are you using, John? Because I cannot seem to
+remember it being on the right in version 5.
+ __________________
+Rob Lohman, visuar@iname.com 
+DV Info Wrangler & RED Code Chef 
+ Join the DV Challenge | Lady X 
+ Search DVinfo.net for quick answers | Buy from the best: DVinfo.net sponsors 
+ February 17th, 2003, 05:18 PM
+ # 4 
+ John Locke 
+Retired DV Info Net Almunus 
+Join Date: Sep 2001 
+Location: Austin, TX USA 
+ Posts: 2,882
+ Rob, 
+I'm using the newest version for Mac OSX...6.0.4.1.
+I went through and created a new blank screenplay from each of the templates provided, Cole & Haag, Warner Bros, etc...and every single one puts "FADE IN:" aligned right. It doesn't seem to distinguish between FADE IN: and the formatting for other transitions such as CUT TO:
+ __________________
+ John Locke
+ SursumFilms.com 
+ May 19th, 2009, 03:15 PM
+ # 5 
+ John Locke 
+Retired DV Info Net Almunus 
+Join Date: Sep 2001 
+Location: Austin, TX USA 
+ Posts: 2,882
+ Just in case... 
+ Anyone comes across this post and still wants to know the answer...
+With Final Draft, you need to change "FADE IN:" from a "Transition" to a "General" entry to align it left.
+ __________________
+ John Locke
+ SursumFilms.com 
+ DV Info Net refers all where-to-buy and where-to-rent questions exclusively to these trusted full line dealers and rental houses... 
+ B&H Photo Video 
+(866) 521-7381
+New York, NY USA 
+ Scan Computers Int. Ltd. 
++44 0871-472-4747
+Bolton, Lancashire UK  
+ DV Info Net also encourages you to support local businesses and buy from an authorized dealer in your neighborhood. 
+ You are here: DV Info Net
+ > And Now, For Something Completely Different... 
+ > The TOTEM Poll: Totally Off Topic, Everything Media 
+ « 
+ insults from a local news guy... 
+ |
+ New Posts 
+ |
+ NTSC color - 60's era 
+ » 
+ Thread Tools 
+ Search this Thread 
+ Show Printable Version 
+ Email this Page 
+ Search this Thread :
+ Advanced Search 
+All times are GMT -6. The time now is 12:47 PM . 
+ Contact Us -
+ The Digital Video Information Network -
+ Archive -
+ Top 
+ DV Info Net -- Real Names, Real People, Real Info!
+ 1998-2026 The Digital Video Information Network
+ 

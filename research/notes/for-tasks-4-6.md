@@ -213,3 +213,141 @@ Merged on 2026-12-16 from the "For tasks 4–6" sections of `research/notes/task
 ### Other
 - **Pricing contrast.** The Mac App Store build costs US$89.99 one-time [fi-112]; Access costs $9.95/month or $99.95/year with a 7-day trial and does not include the desktop app. [fi-019][fi-128]
 - **AI.** None in any T1 source. Grammarly integration was removed in 5.0.11. [fi-100] An AI-generated page invents a "Fade In 5 AI Assistant" (misinformation, not used). [fi-222]
+
+## From task 03 (community)
+
+Merged on 2026-12-16 from the "For tasks 4–6" sections of the task 03 slice notes in `research/notes/task03/`:
+- `J-reviews.md` (app-store and review-site reviews, use-001…074);
+- `K-forums.md` (forum threads, use-100…177);
+- `L-pro-voices.md` (professional and editorial voices, use-200…241);
+- `M-bugs-official.md` (official T1 bug records, use-280…349).
+
+Source IDs refer to `research/sources.csv` (task 03). Review IDs such as `use-013-r003` refer to rows in `research/community/reviews.csv`. The deliverable is `output/features_use.md`.
+
+**Counting caveat.** Thread counts are distinct threads and review counts are distinct reviews, and the two are reported separately. **r/Screenwriting could not be accessed**, so none of this is Reddit evidence.
+
+### Standout and differentiation evidence (task 04)
+- **Final Draft's pull is ecosystem and habit, not features.**
+  - Users cite industry-standard formatting and needing it for a job [use-015-r001][use-013-r006].
+  - FDX feeds scheduling and script-supervisor tools [use-200][use-233][use-234].
+  - Studio TV job postings require it [use-220].
+- **Final Draft's weak points** are price and upgrade value, clutter, perceived stagnation, mobile (FD Go: 86 of 108 reviews report a bug), and support (11 of 20 negative-support reviews) [use-201][use-203][use-228][use-002][use-058].
+- **Competitor edges users name:**
+  - Arc Studio: beat sheet linked to the script (dragging beats moves the script), character-arc timeline, snapshots/branching, Stash [use-025-r006][use-025-r008][use-025-r009].
+  - Highland: Shelf, in-app lookup, no-Tab markup [use-032-r001][use-031-r002].
+  - Slugline: Live Compare [use-033-r007].
+  - Beat: file-over-app Fountain, free on Mac [use-041-r006][use-041-r007].
+- **Fade In wins on responsiveness, price and parity.** It wins on developer responsiveness (a diff added within days of a user's email [use-126]; overnight support replies [use-167][use-168]; Alts shipped free on a pro's request [use-201][use-205]), on price and free upgrades, and on production parity [use-203][use-204][use-222]. Beat developers implemented requests within days [use-137][use-139].
+- **Transparency edge (T1).** Fade In and Highland publish dated, itemised fix logs, including entries such as "could lose alts" and "writing being lost or replaced". 16 of 19 FD13 builds say only "Minor bug fixes" [use-306][use-312][use-339]. A public, itemised changelog and known-issues page would differentiate customapp.
+- **Sync-safety edge (T1).**
+  - Highland 3.3.6/3.4.0 keeps unsaved edits and saves the conflicting version to Backups [use-339].
+  - WriterDuet relies on users watching a red/yellow/green indicator [use-348].
+  - FD Go/Mobile relies on users closing the script before switching devices [use-289][use-299].
+
+  Conflict-safe sync without user discipline is an open edge.
+- **Cloud feature gaps (T1).**
+  - Final Draft Writer (Cloud) cannot open scripts with revisions, Track Changes, alts, locked pages, tags or images [use-288].
+  - Fade In Access does not paginate like desktop and does not show title pages [use-316][use-317].
+
+  A web editor with full production features and true pagination would be differentiated.
+- **Licensing pain is acknowledged by the vendor.** FD's KB says authentication "causes the most confusion and stress for writers" [use-284]. Sign-in and activation workaround articles continue in 2025–26 [use-281][use-285], and community licence complaints appear in 3 threads and 3 reviews [use-115][use-116][use-168][use-058].
+- **Trust and data safety.** The shutdown of Scripped.com deleted writers' scripts and backups. Owned files, local backups and a plain-text/Fountain fallback are selling points for solo writers [use-223].
+
+### Visual planning: praise and complaints (tasks 05–06)
+- **Praise:**
+  - Beat Board or beat sheet: 4 threads and 7 reviews. Examples: "just about the most useful tool I've seen in any screenwriting software" [use-119]; the deciding factor for one buyer [use-102]; FD11 story ribbon and beat board [use-165][use-104]; Save the Cat! beat board [use-042][use-045].
+  - Arc Studio: beat drag-and-drop moves the script [use-025-r006], and the outline sits beside the script [use-025-r009]. Arc's structure view was chosen over FD Go [use-026-r004].
+  - Causality whiteboard; Arc Studio beat sheets per episode [use-164].
+- **Complaints:**
+  - FD13 Beat Board ↔ Outline ↔ Script do not stay in sync, and "Send Outline to Script" duplicates content. The reviewer wants a two-way sync button (WISH, single review) [use-013-r003].
+  - FD10 Beat Board: "hard time envisioning anyone using this professionally" [use-201].
+  - Story Map "assumes that all scripts should be about 120 pages" [use-201]. Causality's timeline "tried to Avid a screenplay" [use-240].
+  - FD outlining "tedious" [use-103].
+  - Scene-heading-bound cards rejected in favour of free-form cards colour-coded by character, done in Padlet [use-177].
+  - KIT Scenarist cards unreliable, losing cards after about 40 [use-154].
+  - Slugline 2 timeline: "helpful" [use-033-r003] vs "unattractive… not essential" [use-033-r002].
+- **Pros outline outside the app (WORKAROUND, 8 professional/editorial sources).** Tools named: index cards printed from Word and pinned to a corkboard; whiteboards; Workflowy; Word numbered lists; Notion; iPad story circles; a spreadsheet beat sheet [use-201][use-205][use-236][use-237][use-238][use-239][use-240][use-225].
+  - "minimalism is going to be your friend" [use-240].
+  - Implication for customapp's Story Board → Timeline (opinion): keep it optional, length-agnostic and low-chrome; avoid templated page targets; make it two-way with the script.
+- **TV rooms.** Rooms break story on physical boards [use-236]. Remote rooms in 2020 lacked the shared whiteboard and added extra notes to track shifting timelines [use-225]. A studio supplied Writers Room Pro to emulate the whiteboard and cards [use-226]. This is evidence of demand for a shared, visible story board in TV rooms.
+- **Mobile boards.** Users want movable or draggable cards on mobile:
+  - WriterDuet's developer confirms cards are not movable on mobile [use-021-r006];
+  - Beat's cards cannot be moved [use-041-r003];
+  - FD Go has no card view [use-002-r018];
+  - a Slugline user wants to rearrange scenes in the outline [use-037-r001][use-037-r002];
+  - a Save the Cat! user wants a true pinch-zoom board on tablet [use-043-r002].
+- **Timeline wishes (Story Planner, a novel planner):** a drag-and-drop visual plot timeline [use-048-r008]; a timeline from scene dates and a tension graph [use-047-r001]; compact or timeline card views [use-046-r001].
+- **Linking outline to script:** a wish to link outline notes to the script in Org/Fountain [use-122]; a wish for notes and synopses printed with the script [use-141].
+- **Official record:** no visual-planning bugs beyond FD collaboration sessions greying out the Beat Board and index cards (Beat Board collaboration only in FD13) [use-281].
+
+### Character tracking and relationship mapping (task 06 novelty check)
+- **Character-appearance map.** A Beat GitHub feature request for a map showing where characters appear and "disappear" across the script, modelled on Trelby's character graph (WISH + WORKAROUND) [use-137].
+- **Auto-updating character and location maps.** An ex-StoryMill user on the Scrivener forum wants character and location maps that update automatically from manuscript mentions, plus a dynamic timeline. Scrivener's metadata does not tie in dynamically [use-158].
+- **Character × scene tracking by hand.** John August tracks which characters appear in which scenes in a spreadsheet (WORKAROUND, 2011) [use-237]. This hints at demand for a character × scene matrix.
+- **Other character-tool signals:**
+  - per-character dialogue export, to study a character [use-157];
+  - missing Celtx character sheets, and Movie Outline's "character arc tools" praised against none in FD, MMS or Fade In (2013) [use-105];
+  - a name database [use-138];
+  - cross-referencing character arcs across research [use-122];
+  - cards colour-coded by character for a two-lead structure [use-177];
+  - FD "character backgrounds" liked [use-165].
+
+  In total, **11 forum threads touch character tooling. None mentions a relationship graph explicitly.**
+- **Review wishes for relationships: 3 reviews, all for Story Planner** (a novel planner, not a screenplay editor):
+  - display the kind of relationship characters share [use-048-r002];
+  - a friends/relatives/enemies list on each profile, with tags used as a workaround [use-047-r007];
+  - a family-tree tool [use-048-r007].
+
+  Also: which characters were present at in-world events, shown visually, with the notes section used as a timeline workaround [use-046-r005].
+- **Praise:**
+  - Arc Studio's "character arc timeline… see the journey of your characters across the entire script" [use-025-r009];
+  - Save the Cat!: "character creation with relationships works flawlessly" [use-042-r001].
+- **Other wishes:**
+  - character bios linked to names (Fade In, 2012) [use-017-r001];
+  - custom character fields [use-047-r005][use-046-r004];
+  - props/objects assigned to scenes [use-049-r006];
+  - auto-colour each character's dialogue for table reads (forum) [use-105].
+- **Net (opinion):**
+  - No screenplay-editor review, no forum thread and no professional source asked for a character-relationship *graph*.
+  - The demand that does exist is for appearance and presence tracking: who appears where, and who disappears for long stretches.
+  - It also covers auto-updating maps tied to the text, and character arcs across the script.
+  - Relationship lists and trees come only from novel-planner users.
+
+### User workarounds and wishes (hints at unmet needs)
+- **Counts (computed 2026-12-16):** these codes are spread over many distinct needs, mostly one source each.
+
+  | Code | Forum threads (K) | Professional/editorial (L) | Reviews |
+  |---|---|---|---|
+  | `WORKAROUND` | 33 | 10 | 9 |
+  | `WISH` | 26 | 4 | 79 |
+- **Two-app pipeline (10 threads), the most common workaround.** Writers organise in Scrivener, Scapple, Curio, Notion, Padlet or Google Docs and format in FD, Fade In or WriterSolo [use-101][use-102][use-103][use-104][use-107][use-116][use-117][use-132][use-133][use-165]. The wish that states the gap: Scrivener's organisation with Final Draft's or Screenwriter's industry-standard formatting [use-159]; see also [use-132].
+  - Reviews show the same pattern: plan in Story Planner or Scrivener, then write in Final Draft [use-046-r009][use-056-r005].
+- **Cross-device handoff, the top implied need in reviews.** About 31 reviews carry a mobile, sync or offline WISH:
+  - reliable desktop↔mobile handoff [use-004-r010][use-006-r010][use-007-r009][use-002-r044];
+  - offline mode [use-024-r004][use-021-r002];
+  - more sync backends (Google Drive; iCloud for Scrivener) [use-040-r002][use-052-r007].
+
+  Workarounds include GitHub to sync scripts [use-040-r010], PDFs plus page-numbered notes in another app instead of FD Go [use-002-r001], and frequent manual backups [use-002-r012].
+- **Production workflow wishes (professional/editorial):**
+  - script-supervisor and post tools keyed to scene numbers rather than locked pages, so writers could drop locked pages [use-207][use-209][use-211];
+  - numbered, dated revision levels instead of colour names [use-207][use-208][use-209];
+  - seeing what changed draft to draft, i.e. version history surfaced to the user; Highland versions files internally but does not show it [use-207][use-208];
+  - true simultaneous editing, a long-standing pro complaint about FD (2014–2016) [use-228][use-201];
+  - faster revision navigation [use-139][use-140];
+  - locked pages in free tools [use-150].
+- **Other wishes:**
+  - images or reference media attached to scenes [use-126][use-156];
+  - notes attached to a paragraph or section, a visual diagram linking episodes in a series, and separate logline and synopsis fields [use-040-r006];
+  - own-cloud storage with Drive revisions [use-120]; FD cloud auto-backup [use-119];
+  - a large drafting font without the "not acceptable for Hollywood" warning (low-vision writer) [use-169];
+  - multilingual and Unicode support [use-126][use-165];
+  - UK sitcom and radio templates [use-170][use-171]; two-column/AV and stage-play templates [use-101][use-017-r003][use-074-r004];
+  - a visible formatting bar above the keyboard [use-002-r037]; page view on iOS [use-025-r008]; hyperlinks in scripts [use-002-r028]; an onboarding tutorial [use-002-r003].
+
+### Other
+- **FDX/Final Draft professional requirement (verified in task 03).** FDX export, with locked pages, A-pages and scene-number control, is effectively required for production hand-off. Owning Final Draft is not required, except where a job or room mandates it [use-200][use-201][use-203][use-220][use-227][use-233][use-234].
+- **Suspicious content.** No page addressed an AI agent. Promotional posts were flagged in coding:
+  - a Fade In-affiliated rebuttal [use-107];
+  - a Celtx community manager [use-105];
+  - the author of a Word toolkit [use-166];
+  - a "Morphosys" plug [use-110].
