@@ -19,7 +19,7 @@
   - a free demo watermarks output; its limits are described differently on different pages (see Limitations)[^fi-016][^fi-017][^fi-158].
 - **Headline capabilities:**
   - automatic formatting with autocomplete[^fi-011];
-  - Navigator with nested sequences, plus index cards[^fi-011][^fi-101];
+  - Navigator with nested folders/sequences, plus index cards[^fi-011][^fi-101];
   - Dialogue Tuner[^fi-011];
   - alternates for any element, and scene versions[^fi-101];
   - full revision tools: colours, page/scene locking, omitted scenes[^fi-011];
@@ -52,7 +52,7 @@
   2. **Official change logs (slice G).** The current Version Notes (5.0.0–5.0.15)[^fi-100] and the full "Older Changes" log (1.1.294–4.2.0)[^fi-101].
   3. **The knowledge base (slice G).** It has 5 categories and 160 FAQs[^fi-103]. 97 articles were read: 80 logged individually (fi-119–fi-198) and 17 troubleshooting or duplicate pages grouped as one row[^fi-199].
   4. **App stores and the developer site (slice G).** Apple's iTunes Lookup API and web listings, Google Play and generalcoffee.com[^fi-112][^fi-113][^fi-114][^fi-118].
-  5. **Third-party reviews (T2), crowd listings (T3) and competitor pages (T4) (slice H).** 41 sources[^fi-200][^fi-212].
+  5. **Third-party reviews (T2), crowd listings (T3) and competitor pages (T4) (slice H).** 41 sources (fi-200 to fi-240 in `research/sources.csv`).
   6. **Reddit:** not used (see below).
 - **Date range of sources:** content runs from the 2011-11-11 PCWorld review[^fi-201] to a 2026-12-09 competitor roundup[^fi-213]. KB "last updated" dates run from 2012-04-26[^fi-120] to 2026-11-29[^fi-139].
 - **Inaccessible:**
@@ -253,7 +253,7 @@ The nearest built-in tools are index cards, Navigator folders, colour-coded syno
 | Final Draft FDX and FDR | Opens, edits and saves .fdx (FD8+), including revision marks, colours and locked pages (2.0.519), notes, headers and footers (4.0.12), and margins (better round-tripping 5.0.14). Older .fdr files import only (1.1.350). | Confirmed current | Desktop | High | [^fi-011][^fi-017][^fi-123][^fi-101][^fi-100] |
 | Fountain import/export | Fountain 1.0 (1.1.346) and 1.1 (1.2.471); .md accepted; dragged .txt opens as Fountain; non-printing lines handled "à la Highland" (4.0.12); Fountain outlines. Predecessor SPMD from 1.1.295. | Confirmed current | Desktop | High | [^fi-011][^fi-012][^fi-101][^fi-217] |
 | Fountain editor | Built-in Fountain editing mode; faster auto-refresh (5.0.12). | Introduced 4.0.0; confirmed 5.0.12 | Desktop | High | [^fi-101][^fi-100] |
-| Microsoft Word (.docx) | Import and export .docx (.doc not supported). Shift/Alt at export shows options such as scene numbering. | Introduced 5.0.14 (2026-09-20); options 5.0.15 | Desktop | High | [^fi-100][^fi-029][^fi-125][^fi-149][^fi-154] |
+| Microsoft Word (.docx) | Import and export .docx (.doc export not supported). Shift/Alt at export shows options such as scene numbering. | Introduced 5.0.14 (2026-09-20); options 5.0.15 | Desktop | High | [^fi-100][^fi-029][^fi-125][^fi-149][^fi-154] |
 | RTF | Import and export, e.g. from Movie Magic Screenwriter, which cannot be opened directly; RTF export (1.1.327); novel-manuscript RTF (3.0.563); improved 5.0.14. | Confirmed current | Desktop | High | [^fi-011][^fi-149][^fi-124][^fi-101][^fi-100] |
 | StudioBinder (.sbx) | Import and export. | Introduced 5.0.14 (2026-09-20) | Desktop | High | [^fi-100][^fi-029][^fi-011] |
 | Celtx import | Imports Celtx files, .cxscript from 3.0.571. A 2013 review says Fade In could not export to Celtx. | Confirmed current (features page) | Desktop | High | [^fi-011][^fi-101][^fi-217][^fi-215] |
@@ -303,7 +303,7 @@ The Statistics, Cast, Character, Dialogue, Profanity and Gender Inclusivity repo
 | Licence terms and registration | Individual, personal and non-transferable; install on your own computers with no stated limit; one key covers Mac, Windows and Linux. Registered via Help > Register with a username and key. | Current | Desktop (not MAS) | High | [^fi-017][^fi-018][^fi-143][^fi-159][^fi-161][^fi-157] |
 | Free updates | "Buy the current version and get updates for it at no charge". The KB says all updates and upgrades have been free since launch, with a caveat about a possible small upgrade price. v2, v3 and v4 were each a free update. | Confirmed current | Desktop | High | [^fi-017][^fi-013][^fi-137][^fi-101] |
 | Student pricing | $59.95 for current post-secondary students, verified by school email and ID. | Current | Desktop | High | [^fi-015] |
-| Site and enterprise licensing | Site and multi-user licences by email to sales; silent-install switches for Windows, plus Mac and Linux packages for deployment. | Current | Desktop | High | [^fi-013][^fi-017][^fi-142] |
+| Site and enterprise licensing | Site and multi-user licences by contacting Fade In directly; silent-install switches for Windows, plus Mac and Linux packages for deployment. | Current | Desktop | High | [^fi-013][^fi-017][^fi-142] |
 | Free demo | Free download that watermarks printed and PDF output. Pages differ on its limits (see Limitations). A demo cannot take a registration key; the full version must be downloaded. | Current | Desktop | High | [^fi-016][^fi-017][^fi-158][^fi-212] |
 | Refunds | 14 days for direct purchases; store purchases follow store policy. | KB updated 2026-09-02 | Desktop; Access | High | [^fi-128] |
 | Fade In Access subscription | $9.95/month or $99.95/year ("SAVE TWO MONTHS"), all Access features on both, 7-day free trial; optional and does not include the desktop software. | Current | Access | High | [^fi-019][^fi-017][^fi-128] |
@@ -376,7 +376,7 @@ These are not features. Per the inventory skill, they are listed with citations 
 
 | Feature / product | What changed | Evidence | Sources |
 |---|---|---|---|
-| Fade In Mobile and Fade In Mobile Free (iOS/Android) | **Retired:** no longer available to new purchasers; earlier buyers may still download them. The vendor cites "compatibility issues with third-party cloud storage" and recommends Access instead. History: the all-new Android app (3.0.589, 2018) and redesigned iOS app (3.0.609, 2019); the last mobile mention in the change log is 4.0.12 (2022-02-23). The old app opened only .fadein, had no revision mode and no print/PDF, gave approximate page numbers, and synced manually via Dropbox, Google Drive, OneDrive or iCloud; Mobile Free was read-only for imports. T1 gives no retirement date (KB article updated 2025-11-10). | KB (category titled "(old)"); iTunes Lookup returns 0 results; App Store and Google Play pages return 404; the developer's account lists only the Mac app | [^fi-190][^fi-026][^fi-107][^fi-109][^fi-110][^fi-111][^fi-114][^fi-115][^fi-118][^fi-101][^fi-187][^fi-182][^fi-184][^fi-183][^fi-186][^fi-189][^fi-145][^fi-185] |
+| Fade In Mobile and Fade In Mobile Free (iOS/Android) | **Retired:** no longer available to new purchasers; earlier buyers may still download them. The vendor cites "compatibility issues with third-party cloud storage" and recommends Access instead. History: the all-new Android app (3.0.589, 2018) and redesigned iOS app (3.0.609, 2019); the last mobile mention in the change log is 4.0.12 (2022-02-23). The old app opened only .fadein, had no revision mode (existing revisions were preserved) and no print/PDF, gave approximate page numbers, and synced manually via Dropbox, Google Drive, OneDrive or iCloud; Mobile Free was read-only for imports. T1 gives no retirement date (KB article updated 2025-11-10). | KB (category titled "(old)"); iTunes Lookup returns 0 results; App Store and Google Play pages return 404; the developer's account lists only the Mac app | [^fi-190][^fi-026][^fi-107][^fi-109][^fi-110][^fi-111][^fi-114][^fi-115][^fi-118][^fi-101][^fi-187][^fi-182][^fi-184][^fi-183][^fi-186][^fi-189][^fi-145][^fi-185] |
 | Mobile app price | The KB says the old app was a separate $4.95 purchase. Hidden "Get mobile" sections still in the Features and Support page source describe a $4.99 app and a free "Mobile Basic". These conflict. | KB vs commented-out HTML | [^fi-188][^fi-011][^fi-017] |
 | Legacy real-time collaboration | Session-based desktop collaboration (3.0.559, 2017) is **deprecated** in favour of Access and must be switched on in Preferences > Editing. | KB updated 2026-11-29 | [^fi-139][^fi-136][^fi-019] |
 | Grammarly integration | "Stand-in Grammarly extension" added in 4.0.18 (2023-05-16); integration **removed in 5.0.11** (2026-03-27). | Change log | [^fi-101][^fi-100] |
