@@ -1,0 +1,2266 @@
+
+
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" > <!--<![endif]-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge"><script type="text/javascript">(window.NREUM||(NREUM={})).init={"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"ecfac4e12e","applicationID":"646099287","browserID":"646099475"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+    <title>Screenwriting : Celtx took a dump: can you recommend a fr…</title>
+    
+	
+    <meta name="description" content="Cherelynn Baker: Producer posted an entry in Screenwriting lounge titled: &amp;amp;quot;Celtx took a dump: can you recommend a free scriptwriting software?&amp;amp;quot; * industry and jobs * the in industry network">
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+
+    <!-- EV560E02TT4orL_0k_L4oroo5VE -->
+    <meta property="fb:app_id" content="173011222761481">
+
+    <meta name="author" content="Stage 32, LLC">
+    <meta name="apple-itunes-app" content="app-id=1587236183">
+    <meta name="google-play-app" content="app-id=com.stage32.stage32app">
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta property="og:image" content="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/modules/s32/images/og_square.png">
+<link href="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/modules/s32/images/og_square.png" rel="image_src">
+<meta property="og:title" content="Now Trending! Stage 32 Screenwriting Lounge: Celtx took a dump: can you recommend a free scriptwriting software?">
+<meta property="og:url" content="https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software">
+<meta property="og:site_name" content="Stage 32">
+<meta property="og:description" content="Join over 100,000 discussions trending NOW in our Stage 32 Lounge! Stage 32 is the largest online platform connecting &amp; educating the global entertainment industry.">
+
+    <link rel="apple-touch-icon" href="https://d2kp0hh3raq554.cloudfront.net/touch-icon-iphone.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="https://d2kp0hh3raq554.cloudfront.net/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="https://d2kp0hh3raq554.cloudfront.net/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="https://d2kp0hh3raq554.cloudfront.net/touch-icon-ipad.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="https://d2kp0hh3raq554.cloudfront.net/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="https://d2kp0hh3raq554.cloudfront.net/touch-icon-iphone-retina.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="https://d2kp0hh3raq554.cloudfront.net/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="https://d2kp0hh3raq554.cloudfront.net/touch-icon-ipad-retina.png">
+
+    <link rel="canonical" href="https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software">			    <link rel="icon" type="image/png" href="/sites/stage32.com/themes/two/images/favicon/favicon_live.png">
+           	
+
+    <link href='https://fonts.googleapis.com/css?family=Arvo:400,700,400italic,700italic|Roboto:300,300italic,400,400italic,500,700,700italic|Roboto+Condensed:400,700,300|PT+Serif:400,700' rel='stylesheet' type='text/css'>
+	<link href="/sites/stage32.com/themes/two/vendor/fontawesome/css/all.min.css" rel="stylesheet" type="text/css">
+
+    <link type="text/css" rel="stylesheet" media="all" href="/sites/all/modules/cck/theme/content-module.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/all/modules/date/date.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/all/modules/filefield/filefield.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/all/modules/cck/modules/fieldgroup/fieldgroup.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/all/modules/views/css/views.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/vendor/jquery-ui/jquery-ui-1.8.14.custom.min.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/vendor/jGrowl/jquery.jgrowl.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/css/introjs.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/vendor/select2/select2.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/vendor/select2-bootstrap/select2-bootstrap.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/css/fonts.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/vendor/bootstrap/css/bootstrap.min.css?0" />
+<link type="text/css" rel="stylesheet" media="all" href="/sites/stage32.com/themes/two/css/global.css?0" />
+
+
+    
+    <!--[if gt IE 8]>
+        <link rel="stylesheet" href="/sites/stage32.com/themes/two/css/gtie8.css">
+    <![endif]-->
+
+    <script src="//d2wy8f7a9ursnm.cloudfront.net/bugsnag-2.min.js" data-apikey="cb382adc5d35d929f29dc13c42ba25da" pagespeed_no_defer=""></script>
+
+    <script>
+    if (window.Bugsnag) {
+                        Bugsnag.releaseStage = 'production';
+            }
+    </script>
+
+    <script src="/sites/stage32.com/themes/two/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js" pagespeed_no_defer=""></script>
+
+    <!--[if lt IE 9]>
+        <link href="https://d1we5yax8fyln6.cloudfront.net/welcome/common/vendor/respond/respond-proxy.html" id="respond-proxy" rel="respond-proxy" />
+        <link href="https://www.stage32.com/welcome/common/vendor/respond/respond.proxy.gif" id="respond-redirect" rel="respond-redirect" />
+        <script src="https://www.stage32.com/welcome/common/vendor/respond/respond.proxy.js"></script>
+	<![endif]-->
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+    <script>window.jQuery || document.write('<script src="/misc/jquery.js"><\/script>')</script>
+
+    <script src="https://code.jquery.com/jquery-migrate-1.3.0.min.js"></script>
+    <script>window.jQuery.ui || document.write('<script src="/sites/stage32.com/modules/s32/vendor/jquery-migrate/jquery-migrate-1.3.0.min.js"><\/script>')</script>
+
+    
+
+    <!-- Hotjar Tracking Code for https://www.stage32.com -->
+    <script>
+        (function(h,o,t,j,a,r){
+            h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+            h._hjSettings={hjid:2396063,hjsv:6};
+            a=o.getElementsByTagName('head')[0];
+            r=o.createElement('script');r.async=1;
+            r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+            a.appendChild(r);
+        })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+    </script>
+
+    <!-- Getambassador Tracking Code for https://www.stage32.com -->
+    <script>(function (u, n, i, v, e, r, s, a, l) { u[r] = {}; u[r].uid = '4f95cc70-f710-4401-b9c7-c30d804297b3'; u[r].m = ['getReferrerInfo', 'identify', 'integrationsReady', 'on', 'ready', 'track']; u[r].queue = []; u[r].f = function(t) { return function() { var l = Array.prototype.slice.call(arguments); l.unshift(t); u[r].queue.push(l); return u[r].queue; }; }; for (var t = 0; t < u[r].m.length; t++) { l = u[r].m[t]; u[r][l] = u[r].f(l); } a = n.createElement(v); a.src = e + '/us-' + u[r].uid + '.js'; a.async = s; n.getElementsByTagName(i)[0].appendChild(a); })(window, document, 'head', 'script', 'https://cdn.getambassador.com', 'mbsy', true);</script>
+
+
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-N22C8DK');</script>
+    <!-- End Google Tag Manager -->
+
+	<!-- Google Analytics 4 (gtag.js) - Direct implementation for custom events -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XLNHJMK8VC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XLNHJMK8VC');
+    </script>
+
+<!--    <script-->
+<!--        src="https://js.sentry-cdn.com/bb35cb11d445a93281f7b966f68a3d40.min.js"-->
+<!--        crossorigin="anonymous"-->
+<!--    ></script>-->
+
+	<!-- Google Site Verification for Mitch Lusas -->
+	<meta name="google-site-verification" content="QHvXt6PNZHRu3mqlyhy8ByGK6Te3-fp1RZghBqXb9zE" />
+
+</head>
+
+<body class="not-front not-logged-in page-post no-sidebars page-post page-post-1605101345046539672 user-0 " id="body">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N22C8DK" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+</noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+    <div id="fb-root"></div>
+    <script>(function(d, s, id) {
+        var js, fjs = d.getElementsByTagName(s)[0];
+        if (d.getElementById(id)) return;
+        js = d.createElement(s); js.id = id;
+        js.src = "//connect.facebook.net/en_US/all.js#xfbml=1&appId=173011222761481";
+        fjs.parentNode.insertBefore(js, fjs);
+    }(document, 'script', 'facebook-jssdk'));</script>
+
+    <!--[if lt IE 7]>
+        <p class="chromeframe">You are using an <strong>outdated</strong> browser. Please <a href="http://browsehappy.com/">upgrade your browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">activate Google Chrome Frame</a> to improve your experience.</p>
+    <![endif]-->
+
+    <div id="outer-wrap">
+        <div id="wrap">
+
+			
+
+<!-- TOP BAR -->
+<nav class="navbar navbar-new nav-down">
+	<div class="container-top">
+    	<div class="container">
+        	<div class="row">
+
+           		<!-- slide out menu on sm -->
+            	<div class="navbar-header navbar-logo  col-sm-5 col-md-4">
+                	                    	
+                            <div class="navbar-header hidden-sm">
+                                <a href="#mobile-menu" class="navbar-toggle">
+                                    <span class="sr-only">Toggle navigation</span>
+                                    <span class="far fa-bars"></span>
+                                </a>
+                            </div>
+                            <nav id="mobile-menu" style="display:none;">
+                            <ul>
+
+																
+                                <li class="active"><a href="/lounge">Lounge</a>
+                                     <ul>
+                                        <li><a href="/lounge">All Lounges</a></li>
+                                        <li><a href="/lounge/list">Topic Descriptions</a></li>
+                                        <li><a href="/lounge/trending">Trending Lounge Discussions</a></li>
+                                        <li><a href="/lounge/introduce_yourself">Introduce Yourself</a></li>
+                                        <li><a href="/lounge/stage_32_success_stories">Stage 32 Success Stories</a></li>
+                                    </ul>
+                                 </li>
+                                <li class=""><a href="/blog">Blog</a></li>
+                                <li class="dropdown ">
+                                	<a href="/find-jobs">Jobs</a>
+
+                                    
+                                </li>
+
+                                <li class="">
+                                	<a href="/education">
+                                        Education
+                                    </a>
+                                    <ul>
+                                    <li><a href="/webinars">Next Level Webinars</a></li>
+                                    <li><a href="/classes">Next Level Classes</a></li>
+                                    <li><a href="https://certification.stage32.com/">Certification</a></li>
+                                    <li><a href="/bundles">Education Bundles</a></li>
+                                    <li><a href="/webinars/on-stage-with-rb">On Stage with RB</a></li>
+                                    <li><a href="/education/podcasts">Podcasts</a></li>
+										                                <li><a href="/contests">Contests</a></li>
+                                    <li><a href="/education/about">About Stage 32 Education</a></li>
+                                 </ul>
+                                </li>
+
+                                <li class="">
+                                    <a href="https://certification.stage32.com/">
+                                        Certification
+                                    </a>
+                                </li>
+
+                                <li class="">
+
+                                	<a href="/scriptservices">
+                                        Script Services
+                                    </a>
+
+                                    <ul>
+                                        <li><a href="/writers-room">The Writers' Room</a></li>
+                                        <li><a href="/scriptservices/pitch-sessions">Pitch Sessions</a></li>
+                                        <!--
+                                        //hardcoding no pitchfests
+                                        <li><a href="/scriptservices/online-pitchfests">Online Pitchfests</a></li>
+                                        -->
+                                        <li><a href="/scriptservices/coverage/buy?id=22">Logline Review</a></li>
+                                        <li><a href="/scriptservices/proofreading">Proofreading</a></li>
+                                        <li><a href="/scriptservices/coverage">Script Coverage</a></li>
+                                        <li><a href="/scriptservices/consulting">Script Consulting</a></li>
+                                        <li><a href="/scriptservices/coverage/buy?id=6">Career Development Call</a></li>
+
+                                        <li><a href="/scriptservices/coverage/buy?id=71">Reel Review</a></li>
+                                        <li><a href="/webinars/tag/screenwriting">Screenwriting Webinars</a></li>
+                                        <li><a href="/classes/tag/screenwriting">Screenwriting Classes</a></li>
+                                        <li><a href="/scriptservices/contests">Contests</a></li>
+
+<!--	                                	<li><a href="/conferences">Conferences</a></li>-->
+                                        <li><a href="/scriptservices/success-stories">Success Stories / Testimonials</a></li>
+                                        <li><a href="/scriptservices/faq">Frequently Asked Questions</a></li>
+                                        <!-- <li><a href="/scriptservices/about">About Screenwriting Services</a></li> -->
+                                    </ul>
+                                </li>
+								<li style="position:relative;">
+									<a href="/meetups">
+                                        Meetups
+                                    </a>
+                                </li>
+                                <li style="position:relative;">
+                                    <a href="/invite">
+                                        <span>Invite</span>
+                                                                            </a>
+                                </li>
+
+                                
+                                
+                    		</ul>
+                		</nav>
+            		            	
+                <a class="navbar-brand hidden-xxs" href="/">
+                <!--
+                    <img src="/welcome/img/stage32_logo.svg" class="hidden-xxs" alt="Stage 32 Logo" height="36"/>
+				-->
+					<img src="/sites/stage32.com/themes/two/images/stage32_logo.svg" class="hidden-xxs" alt="Stage 32 Logo" height="36"/>
+                </a>
+
+            </div>
+
+            	<div class="hidden-xs find-search col-sm-10 col-md-12"></div>
+
+				<!-- Toolbox area (top right) -->
+				<div class="navbar-right col-sm-9 col-md-7">
+
+					<!-- ACTIONS MENU -->
+					<ul class="nav navbar-nav pull-right">
+
+
+
+                        <!-- Shopping Cart -->
+                        
+
+						                                <li class="">
+                                    <a href="/welcome/login?destination=post%2F1605101345046539672">Sign in</a>
+                                </li>
+
+                                <li class="">
+                                    <a href="/welcome/signup?destination=post%2F1605101345046539672">Join Stage 32</a>
+                                </li>
+                            					</ul>
+
+				</div>
+			</div>
+		</div>
+	</div>
+
+    <!-- MAIN MENU BAR -->
+    					<div class="container-bottom">
+						<div class="container">
+							<div class="collapse navbar-collapse" id="bs-navbar-secondary-collapse">
+
+								<ul class="nav navbar-nav">
+
+									
+									
+									<li class="active">
+										<a href="/lounge">Lounge</a>
+										<ul class="dropdown-menu" role="menu">
+											<li role="presentation" class="presentation nav-header"><a role="menuitem" tabindex="-1" href="/lounge">All Lounges <i class="far fa-caret-right fa-fw" aria-hidden="true"></i></a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/list">Topic Descriptions</a></li>
+
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/trending">Trending Lounge Discussions</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/introduce_yourself">Introduce Yourself</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/stage_32_success_stories">Stage 32 Success Stories</a></li>
+										</ul>
+										<ul class="dropdown-menu sub-menu">
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/acting">Acting</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/animation">Animation</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/playwriting">Authoring & Playwriting</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/cinematography">Cinematography</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/composing">Composing</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/distribution">Distribution</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/directing">Filmmaking / Directing</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/fundraising">Financing / Crowdfunding</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/post_production">Post-Production</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/producing">Producing</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/screenwriting">Screenwriting</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/lounge/transmedia">Transmedia</a></li>
+										</ul>
+									</li>
+
+									<li class="">
+										<a href="/blog">Blog</a>
+									</li>
+									<li class="">
+										<a href="/find-jobs">Jobs</a>
+																			</li>
+
+									<li class="">
+
+										<a href="/education">
+                                            Education
+                                        </a>
+										 <ul class="dropdown-menu dropdown-education" role="menu">
+                                                                                            <li role="presentation"><a role="menuitem" tabindex="-1" href="/webinars">Webinars</a></li>
+                                                <li role="presentation"><a role="menuitem" tabindex="-1" href="/classes">Classes</a></li>
+                                                <li role="presentation"><a role="menuitem" tabindex="-1" href="/education/c/education-labs">Labs</a></li>
+                                                <li role="presentation"><a role="menuitem" tabindex="-1" href="https://certification.stage32.com/">Certification</a></li>
+                                                <li role="presentation"><a role="menuitem" tabindex="-1" href="/contests">Contests</a></li>
+
+                                                                                            
+										 </ul>
+									</li>
+
+
+                                    <li class="">
+                                        <a href="https://certification.stage32.com/">
+                                            Certification
+                                        </a>
+                                    </li>
+
+									<li class=" " data-original-title="NEW" style="position:relative;">
+
+										<a href="/scriptservices">
+                                            Script Services
+                                        </a>
+
+                                        										<ul class="dropdown-menu dropdown-hw" role="menu">
+                                            <li role="presentation"><a role="menuitem" tabindex="-1" href="/plan">The Writers' Room</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/pitch-sessions">Pitch Sessions</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/coverage">Script Coverage</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/consulting">Script Consulting</a></li>
+                                            <li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/coverage/buy?id=6">Career Development Call</a></li>
+
+                                            <li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/coverage/buy?id=71">Reel Review</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/coverage/buy?id=22">Logline Review</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/proofreading">Proofreading</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/webinars/tag/screenwriting">Screenwriting Webinars</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/classes/tag/screenwriting">Screenwriting Classes</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/contests">Screenwriting Contests</a></li>
+                                            <li role="presentation"><a role="menuitem" tabindex="-1" href="https://www.stage32.com/scriptservices/owas">Open Writing Assignments</a></li>
+<!--											<li role="presentation"><a role="menuitem" tabindex="-1" href="/conferences">Conferences</a></li>-->
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/success-stories">Success Stories / Testimonials</a></li>
+											<li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/faq">Frequently Asked Questions</a></li>
+											<!-- <li role="presentation"><a role="menuitem" tabindex="-1" href="/scriptservices/about">About Screenwriting Services</a></li> -->
+										</ul>
+                                                									</li>
+                                    <li style="position:relative;">
+										<a href="/scriptservices/contests">
+                                            Contests
+                                        </a>
+                                    </li>
+
+                                    <li style="position:relative;">
+                                        <a href="/invite">
+                                            <span>Invite</span>
+                                                                                    </a>
+                                    </li>
+
+							</ul>
+							                                            <!--
+                                            <style>
+                                                .btn-vip{
+                                                    color:#212121 !important;
+                                                    border-bottom:none !important;
+                                                    padding: 0 !important;
+                                                    position: relative;
+                                                    top: 0;
+                                                    margin-right: 0;
+                                                    text-decoration: none !important;
+                                                }
+                                                .btn-vip.active {
+                                                    color:#da3e55 !important;
+                                                }
+                                            </style>
+                                            <a href="/plan" class="pull-right btn-vip " >
+                                                <img src="/sites/stage32.com/themes/two/images/visuals/plans/wr-ribbon-top.png" />
+                                            </a>
+                                            -->
+
+                                            <style>
+                                                .btn-vip{
+                                                    color:#212121 !important;
+                                                    border-bottom:none !important;
+                                                    padding: 0 !important;
+                                                    position: relative;
+                                                    top: 0;
+                                                    margin-right: 0;
+                                                    text-decoration: none !important;
+                                                }
+                                                .btn-vip.active {
+                                                    color:#da3e55 !important;
+                                                }
+                                                .btn-vip span {
+                                                    position: relative;
+                                                }
+                                                .btn-vip span .label {
+                                                    position: absolute;
+                                                    top: -26px;
+                                                    left: 162px;
+                                                    max-width: 100px !important;
+                                                }
+                                            </style>
+                                            <a href="/writers-room" class="pull-right btn-vip " >
+                                                <img style="width: 150px;" alt="Writers' Room" src="/sites/stage32.com/themes/two/images/visuals/plans/writers-room-ribbon.svg" />
+                                                                                            </a>
+                                        
+							</div>
+						</div>
+					</div>
+
+					<div class="find-search-xs" >
+						<div class="visible-xs">
+													</div>
+					</div>
+
+				</nav>
+
+
+			<!-- show breadcrumbs -->
+			<div class="education-heading">
+				<div class="container">
+                    
+                    <style>
+                        .breadcrumb li a {
+                            color: #888 !important;
+                            font-size: 11px !important;
+                        }
+                    </style>
+
+                    <ol class="breadcrumb" vocab="https://schema.org/" typeof="BreadcrumbList">
+
+                        <!-- home -->
+                        <li property="itemListElement" typeof="ListItem">
+                            <a property="item" typeof="WebPage" href="https://www.stage32.com">
+                                <span property="name">Home</span>
+                            </a>
+                            <meta property="position" content="1" />
+                        </li>
+
+                        <!-- every other item -->
+                                                </ol>
+
+                                                    <div class="row">
+                                    <div class="col-sm-16">
+
+                                        <!-- current title -->
+                                        <h1 class="education-heading-title">Screenwriting : Celtx took a dump: can you recommend a free scriptwriting software? by Cherelynn Baker</h1>  
+                                    </div>
+
+                                    <div class="col-sm-8">
+                                        <form action="/lounge/search" class="validate">
+                                            <div class="form-group">
+                                                <div class="input-group">
+                                                    <input type="text" name="query" class="form-control required" placeholder="Search the Stage 32 Lounge..." value="">
+                                                    <span class="input-group-btn">
+                                                        <button class="btn btn-primary" type="submit" style="border-radius:0; height:40px;">
+                                                            <i class="far fa-search icon-fixed-width"></i>
+                                                        </button>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </form>  
+                                    </div>
+                                </div>
+                              
+                </div>
+            </div>
+		                  <div class="container" style="margin-bottom:30px">
+                    <a href="https://www.stage32.com/blog/the-stage-32-marketplace-is-on-fire-writers-are-getting-discovered-4683">
+                        <img src="/sites/stage32.com/files/cake/6b1704b39ba33.jpg" class="img-responsive" alt="Blog: Stage 32 Marketplace Is on Fire" />
+                    </a>
+                </div>
+            
+
+            <div class="container">
+
+                
+                
+                
+                <div class="clearfix">
+                    				<div class="row">
+					<div class="col-md-18 ">
+			    <div id="post1605101345046539672"
+		 class="panel
+                panel-post
+        		panel-default
+        		content-panel
+        		single        		        		        		">
+
+        
+        <div class="panel-body">
+
+        	
+
+
+
+
+
+        	<div class="panel-body-inner">
+
+                
+                <div class="row member-info  clearfix">
+                    <a class="col-xs-4 col-sm-3 no-underline test-1" href="https://www.stage32.com/profile/cherelynnbaker">
+                        <img class="media-object img-circle img-responsive img-responsive" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_200/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg" alt="Cherelynn Baker">
+                    </a>
+                    <div class="col-xs-20 col-sm-21">
+
+                        <div class="content-user-info">
+                            <div style="display: flex; column-gap: 10px; padding-right: 30px;">
+                                <span class="user-name">
+                                <span class="params-link-user-name user-name-ajaxed" data-uid="562862"><a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a></span><div class="user_professions"><span>Works at Lions Rest LLC</span> <span class="bull">&diams;</span> Producer</div>
+                                
+
+
+                                
+                                <!--show mark star in success story lounge and user is not Stage 32 job alert and user role is lounge moderator-->
+                                                                </span>
+
+                            </div>
+
+
+
+                            
+                                <!-- move the break out of small - buggy in firefox -->
+                                
+                                <small>
+                                                                            posted in
+                                        <a href="/lounge/screenwriting">
+                                            Screenwriting                                        </a>
+                                        &nbsp; <a class="is_anonymous_link" title="Sign in to subscribe" href="/user/login">Sign in to subscribe</a>                                                                    </small>
+                                                        <div class="time-posted pull-right">
+                                <span class="all-icons-clock"></span> <span title="23 Jan 2017 13:49:51" class="tt" data-delay="500">10 years ago</span>                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="content-panel-body ">
+
+                                                <h2 class="content-panel-title post-title">
+								Celtx took a dump: can you recommend a free scriptwriting software?                            </h2>
+						
+                    <div class="post-body">
+
+                                                    <div class="post-full">
+                                <div class="media clearfix">
+                                                                        <div class="media-body">
+                                        <p>Hi Stage 32 writers, I used Celtx to write the script and have had trouble with it not saving all of the text and formatting being way off in the PDF conversion. I see Trelby as a possible free resource. Do you have any suggestions for what you are using and is working? Thanks in advance for any input you may have! </p>                                    </div>
+                                </div>
+                            </div>
+                                            </div>
+
+                    
+
+                    
+                    
+                </div>
+            </div>
+
+            
+<div class="social-share-actions ">
+					<ul class="list-inline content-actions">
+                    
+                    <li class="social_share pull-right" style="display: block;">
+					<i class="fal fa-share-square share-links content-actions-share-links-activate tt" data-delay="500" data-placement="top" title="" data-original-title="Share This" style="position: relative; color: #999; font-size: 17px;"></i>
+                        <div class="content-actions-share-links text-right share_on_social" 
+														 data-parent-type="post" 
+														 data-parent="1605101345046539672">
+<!-- facebook -->
+<a href="https://www.facebook.com/sharer/sharer.php?u=https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software" class="clicky_log_outbound" target="_blank" title="Share on Facebook" data-social-type="facebook" data-link="https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software" data-picture="http://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_200/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg" data-name="Celtx took a dump: can you recommend a free scriptwriting software?" data-caption="by Cherelynn Baker (22 comments &amp;middot; 2 likes)" data-description="Hi Stage 32 writers, I used Celtx to write the script and have had trouble with it not saving all of the text and formatting being way off in the PDF conversion. I see Trelby as a possible free resour…" data-redirect_uri="https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software">
+    <i class="fab fa-facebook-f fa-lg"></i>
+</a>
+
+<!-- twitter -->
+<a href="https://twitter.com/intent/tweet?via=Stage32&amp;text=Hi%20Stage%2032%20writers%2C%20I%20used%20Celtx%20to%20write%20the%20script%20and%20have%20had%20trouble%20with%20it%20not%20saving%20all%20of%20the%20text%20and%20formatting%20being%20way%20off%20in%20the%20PDF%20conversion.%20I%20see%20Trelby%20as%20a%20possible%20free%20resour%E2%80%A6%20%23Stage32&amp;url=https%3A%2F%2Fwww.stage32.com%2Flounge%2Fscreenwriting%2FCeltx-took-a-dump-can-you-recommend-a-free-scriptwriting-software" class="clicky_log_outbound" title="Tweet this" data-url="https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software" target="_blank" data-social-type="twitter" style="margin-left: 5px;">
+<!--    <i class="fab fa-twitter fa-lg"></i>-->
+    <svg xmlns="http://www.w3.org/2000/svg" width="19" height="19" fill="#000000" viewBox="0 0 256 256" style="vertical-align: middle; position: relative; top: 1px;">
+        <path d="M214.75,211.71l-62.6-98.38,61.77-67.95a8,8,0,0,0-11.84-10.76L143.24,99.34,102.75,35.71A8,8,0,0,0,96,32H48a8,8,0,0,0-6.75,12.3l62.6,98.37-61.77,68a8,8,0,1,0,11.84,10.76l58.84-64.72,40.49,63.63A8,8,0,0,0,160,224h48a8,8,0,0,0,6.75-12.29ZM164.39,208,62.57,48h29L193.43,208Z"></path>
+    </svg>
+</a>
+
+
+    <!-- google -->
+    <!--    <a href="https://plus.google.com/share?url=--><!--" class="clicky_log_outbound" title="+1 This" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=600,width=600');return false;" data-social-type="google+">-->
+    <!--        <i class="fab fa-google-plus-g fa-lg"></i>-->
+    <!--    </a>-->
+
+    <a href="http://www.linkedin.com/shareArticle?mini=true&amp;url=https%3A%2F%2Fwww.stage32.com%2Flounge%2Fscreenwriting%2FCeltx-took-a-dump-can-you-recommend-a-free-scriptwriting-software&amp;title=Celtx+took+a+dump%3A+can+you+recommend+a+free+scriptwriting+software%3F&amp;summary=Hi+Stage+32+writers%2C+I+used+Celtx+to+write+the+script+and+have+had+trouble+with+it+not+saving+all+of+the+text+and+formatting+being+way+off+in+the+PDF+conversion.+I+see+Trelby+as+a+possible+free+resour%E2%80%A6&amp;source=Stage+32" class="clicky_log_outbound" title="Share on LinkedIn" onclick="javascript:window.open(this.href, '', 'menubar=no,toolbar=no,resizable=yes,scrollbars=yes,height=580,width=530');return false;" data-social-type="linkedin">
+        <i class="fab fa-linkedin-in fa-lg"></i>
+    </a>
+
+    <!-- link modal -->
+    <a href="#" class="tt" data-toggle="modal" data-target=".pl-6b22dbd79ef7c" title="Get link">
+        <i class="far fa-link"></i>
+    </a>
+
+
+    <div class="modal pl-6b22dbd79ef7c" tabindex="-1" role="dialog" aria-labelledby="pl-6b22dbd79ef7cLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <p class="lead" id="pl-6b22dbd79ef7cLabel">Copy the link below to share this page:</p>
+
+                    <div class="text-center">
+                        <div class="input-group input-group-sm">
+                            <span class="input-group-addon"><i class="far fa-link"></i></span>
+                            <input type="text" class="click-select form-control" placeholder="Username" value="https://www.stage32.com/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software">
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>				</li>
+                    
+													<li title="22 Comments" class="tt pull-right">
+																					<a href="/lounge/screenwriting/Celtx-took-a-dump-can-you-recommend-a-free-scriptwriting-software" class="comment-action">
+																							<span class="all-icons-dialog"></span>
+												<span style="color:#666665; font-weight: 400; font-size: 12px; padding-left: 1px; position: relative; top: 1px;">22</span>
+																							</a>
+																			</li>
+															<li class="pull-right">
+									    <div class="likes bg-trans has-likes" data-target="post.1605101345046539672" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				2            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="post.1605101345046539672">
+
+            <h6>
+                                    2 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/federicoaletta">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/340272a60cf2436c4683d22ef3b9b3ad_1775186416_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/federicoaletta" class="un">Federico Alerta</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/terrideno">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/592b6991b5f86038c68fa5775813d785_1498677160_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/terrideno" class="un">Terri Deno</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+											</ul>
+			</div>
+			<div class="content-comments">
+				
+<div class="comments comments-container">
+	
+    <div class="comments-target ">
+        
+        <div class="initial-comments">
+                            <div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/pierrelangenegger">
+        <img class="media-object img-circle img-responsive" alt="Pierre Langenegger" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/8859e10098cd941b05cb199edf61dd38_1597640067_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="50580" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/pierrelangenegger" class="un">Pierre Langenegger</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605116620701708214" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				5            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605116620701708214">
+
+            <h6>
+                                    5 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/manodogs">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/c47421b3dafaabc2a72eea0ca18d121f_1483938628_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/manodogs" class="un">C Harris Lynn</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/simonkeirn">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/9836118280aa3013e3764d495f91210b_1762569580_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/simonkeirn" class="un">Simon Keirn</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/anthonymoore">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/42544c0d56ddd30d0700aa04bcaea0ae_1775234571_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/anthonymoore" class="un">Anthony Moore</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/jim-jackson-4">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/28aacdbf1175e6203acff82c48c919cc_1795157937_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/jim-jackson-4" class="un">Jim Jackson</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="23 Jan 2017 14:20:12" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>If you want free, go WriterDuet.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/as-templeton">
+        <img class="media-object img-circle img-responsive" alt="A. S. Templeton" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/25412eef0b3119be52da4c6697e73a30_1795275214_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="477983" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/as-templeton" class="un">A. S. Templeton</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="23 Jan 2017 20:49:37" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>How much do you spend on lattés or other frivolities every week? Do the numbers, then budget &amp; buy a decent, affordable, and non-overkill app like FadeIn Pro.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/jim-jackson-4">
+        <img class="media-object img-circle img-responsive" alt="Jim Jackson" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/28aacdbf1175e6203acff82c48c919cc_1795157937_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="135626" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/jim-jackson-4" class="un">Jim Jackson</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="23 Jan 2017 21:22:00" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>I second Writer Duet. And there's often coupons around for the pro version ($50).</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/anabetarello">
+        <img class="media-object img-circle img-responsive" alt="Ana Carolina Betarello" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/18ccfd3bc52f456eebf0da406ade0388_1762590250_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="534084" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/anabetarello" class="un">Ana Carolina Betarello</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="23 Jan 2017 21:32:09" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>I don't like apps made for writing. I prefer writing in Word. I feel like I have more control. :) </p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/jaclyn-natoli">
+        <img class="media-object img-circle img-responsive" alt="Jaclyn Natoli" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/761d5c70761480c956ff1834b2466403_1762567560_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="571503" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/jaclyn-natoli" class="un">Jaclyn Natoli</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="23 Jan 2017 21:45:07" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>I heard on black Friday final draft has a big sale</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/craigdgriffiths">
+        <img class="media-object img-circle img-responsive" alt="Craig D Griffiths" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/bb63ac89abac5fe7d318001bf2027c4d_1700116213_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="371778" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/craigdgriffiths" class="un">Craig D Griffiths</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 03:36:55" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>I use Celtx apps on my iPad and sync it to the website. I have never had a problem.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/vasco">
+        <img class="media-object img-circle img-responsive" alt="Vasco Saraiva" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/f45334406700e0035fc2a7587179b2cb_1754679159_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="515815" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/vasco" class="un">Vasco Saraiva</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 04:04:58" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Fade in, has a free version</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/as-templeton">
+        <img class="media-object img-circle img-responsive" alt="A. S. Templeton" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/25412eef0b3119be52da4c6697e73a30_1795275214_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="477983" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/as-templeton" class="un">A. S. Templeton</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 05:39:17" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Writer Duet seems oriented at collaborative writing. Again, do the numbers: The WD "free" version is online-only, so if you have no net connection or if their servers go offline, you're SOL. One could lifetime-buy or subscribe to the on/offline desktop app, but then it's suddenly not so cheap; those monthly charges add up.<p><p>Ana: I used to do my story development in Word (I co-write novelized versions of my screenplays), but the size and number of development docs rapidly became unwieldly. Things got much better when I moved my projects to Scrivener. In novelization I can quickly export a screenplay rev from FadeIn Pro to delimited .rtf, then import into Scrivener, with each scene being handily separated into a stack of scrivenings.</p><p>Also, even with the best screenplay styles and templates (I've tried them), Word is fundamentally incapable of keeping track of scenes, locations and characters. 95% of Word's features are not useful to screenwriters, and Word mostly lacks the ones that are useful.</p></p></p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/masterkago">
+        <img class="media-object img-circle img-responsive" alt="Mimi Ninaweza Yote" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/670a00322cf78a017a1fd8e44b5c419c_1444388750_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="502667" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/masterkago" class="un">Mimi Ninaweza Yote</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 05:48:06" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>I love celtx too </p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/jodyellis">
+        <img class="media-object img-circle img-responsive" alt="Jody Ellis" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/9eeea85e8418e1d60b585acb947d0875_1498006759_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="191873" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/jodyellis" class="un">Jody Ellis</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 06:39:57" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Sometimes it is just worth it to spend the $ and get final draft. I've never used any of the free options, so i don't have an opinion on which one is best, but I've found final draft well worth the money. To have software I am not constantly messing with, to not have to worry about the technical aspects of my script (margins, etc) so I can concentrate on my story, those things are invaluable to me. I see it as an investment in myself and my work. </p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/richardgustason">
+        <img class="media-object img-circle img-responsive" alt="Richard Gustason" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/88c11be312ea5668369c55dbbcaa7e45_1775187444_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="142571" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/richardgustason" class="un">Richard Gustason</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																										</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 06:51:53" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Hey <a class='mention-user-name user-name-ajaxed member-mentioned' href='https://www.stage32.com/profile/cherelynnbaker' data-uid='562862'>Cherelynn Baker</a> , I use Adobe Story. It's free and has not giving me any problems. It's based off the web too so no need to download and has all the screenwriting features. <p>Here is the link to it to check it out: <a href="https://story.adobe.com/" title="https://story.adobe.com/" target="_blank" rel="nofollow">https://story.adobe.com/</a></p></p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/as-templeton">
+        <img class="media-object img-circle img-responsive" alt="A. S. Templeton" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/25412eef0b3119be52da4c6697e73a30_1795275214_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="477983" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/as-templeton" class="un">A. S. Templeton</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605644532580361835" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				1            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605644532580361835">
+
+            <h6>
+                                    1 person likes this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 07:49:04" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>"Free" has some pretty strange definitions... only the trial version of Adobe Story is free; thereafter it's "ransomware", in that one must pay a monthly/annual subscription fee for the privilege of using the software. The same caveats and gotchas apply as with Writer Duet.</p><p>Also I'll challenge any suggestion that a screenwriter must inevitably end up using FD.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/jodyellis">
+        <img class="media-object img-circle img-responsive" alt="Jody Ellis" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/9eeea85e8418e1d60b585acb947d0875_1498006759_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="191873" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/jodyellis" class="un">Jody Ellis</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605663725715465535" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				3            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605663725715465535">
+
+            <h6>
+                                    3 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/araybrown">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/126067b877d2d46658af73eaa53a837d_1795157674_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/araybrown" class="un">Aray Brown</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/danmaxxx">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/b568fb22e66d3845b753fc2b395739ac_1482854687_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/danmaxxx" class="un">Dan MaxXx</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 08:27:12" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>A.S. I don't think a screenwriter <em>has</em> to use FD, but it's certainly way easier than messing w some of the other stuff out there. The working writers I know use FD and execs consider it the standard software. I don't think it's necessary and I know there are people out there using other programs with success. I just found FD the easiest and most reliable option for myself. </p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/cherelynnbaker">
+        <img class="media-object img-circle img-responsive" alt="Cherelynn Baker" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="562862" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605675192942601882" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				2            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605675192942601882">
+
+            <h6>
+                                    2 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/richardgustason">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/88c11be312ea5668369c55dbbcaa7e45_1775187444_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/richardgustason" class="un">Richard Gustason</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/manodogs">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/c47421b3dafaabc2a72eea0ca18d121f_1483938628_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/manodogs" class="un">C Harris Lynn</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 08:49:59" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Hey all, thank you for your insight! I appreciate the feedback</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/pierrelangenegger">
+        <img class="media-object img-circle img-responsive" alt="Pierre Langenegger" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/8859e10098cd941b05cb199edf61dd38_1597640067_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="50580" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/pierrelangenegger" class="un">Pierre Langenegger</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605806969585674220" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				2            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605806969585674220">
+
+            <h6>
+                                    2 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/fionafaithross">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/6887b7c9cc57192e15000ae11f50a7b6_1795157624_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/fionafaithross" class="un">Fiona Faith Ross</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/danmaxxx">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/b568fb22e66d3845b753fc2b395739ac_1482854687_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/danmaxxx" class="un">Dan MaxXx</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 13:11:48" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>FD and a Mac laptop for me.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/anthonymoore">
+        <img class="media-object img-circle img-responsive" alt="Anthony Moore" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/42544c0d56ddd30d0700aa04bcaea0ae_1775234571_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="188224" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/anthonymoore" class="un">Anthony Moore</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605841253826571282" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				2            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605841253826571282">
+
+            <h6>
+                                    2 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/fionafaithross">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/6887b7c9cc57192e15000ae11f50a7b6_1795157624_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/fionafaithross" class="un">Fiona Faith Ross</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/lilliann-bartlett">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/946043610492d592a3c199365dcc28f1_1762231589_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/lilliann-bartlett" class="un">LilliAnn Bartlett</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 14:19:55" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Free is for me! I use Writers Duet. I came from Celtx and I too had some of the same issues, especially using speech-to-text. WD is easier to use and more fun. I especially like that I can format a plain text file a certain way on my tablet while on the road, upload it and WD will reformat it into screenplay format. Even FD can't do that. I've used WD to become a finalist in more than one screenwriting contest, so I know what I'm talking about. When you go PRO use FD but in the meantime use what you can afford.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/mario-rivas">
+        <img class="media-object img-circle img-responsive" alt="Mario Rivas" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/db2f45e7d319fafd1b82a2db1758695c_1762571365_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="248945" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/mario-rivas" class="un">Mario Rivas</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1605867736662028162" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				1            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1605867736662028162">
+
+            <h6>
+                                    1 person likes this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="24 Jan 2017 15:12:32" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>Hi <a class='mention-user-name user-name-ajaxed member-mentioned' href='https://www.stage32.com/profile/cherelynnbaker' data-uid='562862'>Cherelynn Baker</a>! I was a devoted Celtx user pretty much since it launched -- both the desktop and iPad versions -- but found the latest release sorely lacking. Too bad 'cause it used to be great...</p><p>Are you familiar with Fountain? It's not a PROGRAM per se, but rather a FORMAT that lets you mark up elements in your text in ways which can LATER be reformatted into proper screenplay form by programs that recognize Fountain. (I swear it sounds more convoluted than it is! Full explanation at: <a href="https://fountain.io/" title="https://fountain.io/" target="_blank" rel="nofollow">https://fountain.io/</a>)</p><p>It was co-developed by John August ("Big Fish") as a way to let screenwriters write on basically any text editing software--not just those "only" for screenplays. You can write in plain .txt, in Word, on Mac's Notepad, in an email... </p><p>Once you're done, there are several programs (Slugline, Highland, etc.) that range from free to around $40 that will take your Fountain text and format it properly . (Of course you can work in any of those programs from the get go, knowing you can always type anything anywhere and add it w/o issue). As long as you're sticking to Fountain's markup conventions, any of those programs will recognize your sluglines, characters, dialogue, etc.</p><p>I also love that Fountain uses symbols to indicate notes to yourself, and for sequence, scene, and beat headings, which is great for structure. </p><p>I started writing my new script in Word, but using Fountain markups, and it took a few days, but once I got the hang of it, I'm really liking it--especially when it comes to structuring. I'm sure Final Draft is great, but honestly if you just wanna write and not worry about a million bells and whistles, this might be a great way to go.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/araybrown">
+        <img class="media-object img-circle img-responsive" alt="Aray Brown" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/126067b877d2d46658af73eaa53a837d_1795157674_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="499743" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/araybrown" class="un">Aray Brown</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1606352094887948162" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				2            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1606352094887948162">
+
+            <h6>
+                                    2 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/fionafaithross">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/6887b7c9cc57192e15000ae11f50a7b6_1795157624_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/fionafaithross" class="un">Fiona Faith Ross</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="25 Jan 2017 07:14:52" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>FD and A Dell laptop</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/erikgrossman">
+        <img class="media-object img-circle img-responsive" alt="Erik Grossman" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/78b2dc5550a5a7197fd13a7ec84d6813_1499259205_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="145240" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/erikgrossman" class="un">Erik Grossman</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1606637903151113940" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				2            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1606637903151113940">
+
+            <h6>
+                                    2 people like this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/danmaxxx">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/b568fb22e66d3845b753fc2b395739ac_1482854687_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/danmaxxx" class="un">Dan MaxXx</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="25 Jan 2017 16:42:43" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>WriterDuet has a free version.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/tonycella37">
+        <img class="media-object img-circle img-responsive" alt="Tony Cella" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/3acd4ff30ae6babc7d82b7910313d769_1435981874_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="178396" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/tonycella37" class="un">Tony Cella</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1607373382746121179" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				1            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1607373382746121179">
+
+            <h6>
+                                    1 person likes this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="26 Jan 2017 17:03:59" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>FadeIn saves in Final Draft file formats and costs less. I use it and have had no complaints.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+<div class="row comment comment ">
+
+    <a class="col-xs-4 col-sm-2 col-md-3 col-lg-2 no-underline test-2" href="/profile/pierrelangenegger">
+        <img class="media-object img-circle img-responsive" alt="Pierre Langenegger" src="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tn/headshots/8859e10098cd941b05cb199edf61dd38_1597640067_l.jpg" />
+
+    </a>
+
+    <div class="col-xs-20 col-sm-22 col-md-21 col-lg-22">
+
+        <div class="content-user-info">
+            <span class="user-name">
+
+				<span class="comment-user-name user-name-ajaxed" data-uid="50580" style="display: inline-flex; column-gap: 10px;">
+					<a href="/profile/pierrelangenegger" class="un">Pierre Langenegger</a>
+				</span>
+
+
+
+          		<span>
+                
+                <ul class="list-inline post-comment-header pull-right">
+                   									<li>
+																		    <div class="likes bg-trans has-likes" data-target="comment.1607430802767882639" data-callback="render">
+                    <i class="far fa-heart"></i>
+            <a href="#" class="like-info bg-trans" onclick="return false;">
+				1            </a>
+                </div>
+
+            <div style="display: none" class="like-list" data-target="comment.1607430802767882639">
+
+            <h6>
+                                    1 person likes this
+                            </h6>
+
+            <ul class="like-list-list list-unstyled">
+                                    <li>
+                        <a class="pull-left" href="https://www.stage32.com/profile/cherelynnbaker">
+                            <img class="hs-rounded imagecache imagecache-head_shot_tiny" width="20" height="20" alt="Liked it" src="https://d2kp0hh3raq554.cloudfront.net/sites/stage32.com/themes/two/images/grey.gif" data-original="https://www.stage32.com/sites/stage32.com/files/imagecache/head_shot_tiny/headshots/fad74553ebd4433b9382a592b4e7bd40_1770086831_l.jpg">
+                        </a>
+                        <div class="name">
+                            <a href="/profile/cherelynnbaker" class="un">Cherelynn Baker</a>                        </div>
+                    </li>
+                            </ul>
+
+        </div>
+    
+								</li>
+                  			
+                                         <li class="content-time">
+                        <span class="all-icons-clock"></span><span title="26 Jan 2017 18:58:04" class="tt" data-delay="500">10 years ago</span>                    </li>
+                </ul>
+            </span>
+        </div>
+
+		
+        
+        
+        <div class="comment-full ae" >
+                        <p>No offence to those who use Fade In, people need to find a tool and method that they're happy with and which also suits them, but I recently completed proofreading for a client who uses Fade In. I didn't like using the tool at all so I exported it as an fdx, did the work in FD then imported back into Fade In.</p>        </div>
+
+        
+				
+        
+    </div>
+</div>
+                    </div>
+    </div>
+
+    
+</div>
+			</div>
+        </div>
+    </div>
+       				</div>
+       												<div class="col-md-6 sticky-theia">
+									
+
+
+
+
+
+            <p id="sidebar-banner">
+            <a href="/bc.php?id=1508">
+                <img src="/sites/stage32.com/files/cake/6b18433b43846.jpg" class="img-responsive img-thumbnail" alt="Inside the Stage 32 Marketplace: What Executives Can See and Why They're Excited">
+            </a>
+        </p>
+    
+									<section class="panel panel-large">
+
+										<div class="panel-heading">
+											<h3 class="panel-title">
+												Other topics in Screenwriting:
+											</h3>
+										</div>
+
+										<div class="panel-body">
+
+											<ul class="recent-posts pull-recent-posts" data-type-id="299951735386942983">
+																							</ul>
+
+											<h3 class="trending-link">
+												Check out <a href="/lounge/trending" data-original-title="" title="">Trending Discussions</a>
+											</h3>
+										</div>
+									</section>
+								</div>
+      						       			</div>
+       					<div class="blog-nav">
+				<a href="javascript:;" onclick="window.history.back();" id="blog-back">
+					<i class="far fa-chevron-left"></i>
+					<span>Go Back</span>
+				</a>
+			</div>
+		                </div>
+
+                
+            </div>
+
+        </div>
+
+        
+			<!-- using cometchat style, add scroll to footer link -->
+			<div id="cometchat" class="fake_cometchat">
+				<div id="cometchat_base" style="left: auto; right: 235px;">
+					<span id="cometchat_userstab" class="cometchat_tab">
+						<img src="/sites/stage32.com/themes/two/images/favicon/favicon_live.png" alt="register for stage 32" style="height: 16px; float: left; margin-right:6px;" />
+						<span id="cometchat_userstab_text">Register / Log In</span>
+					</span>
+				</div>
+			</div>
+
+			<!-- new footer with registration form -->
+			<div class="register-footer">
+				<div class="container">
+
+                    <form action="/welcome/signup" method="get">
+                        <div class="row">
+                            <div class="col-md-6 col-sm-24">
+                                <img src="/sites/stage32.com/themes/two/images/visuals/not-a-member2.png"
+                                     class="img-responsive"
+                                     alt="Register for FREE Stage 32 Membership"
+                                     style="padding-top:6px; padding-bottom:12px;" />
+                            </div>
+
+                            <div class="col-md-8 col-sm-10">
+                                <div class="form-group">
+                                    <label class="sr-only">Email address</label>
+
+                                    <div class="input-group">
+                                        <div class="input-group-addon"><i class="fa fa-envelope fa-fw"></i></div>
+                                        <input required name="email" type="email" id="input-email" placeholder="Email address" autocapitalize="none" autocomplete="off" autocorrect="off" class="form-control required" value="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-sm-3">
+                                <button type="submit" class="btn btn-success btn-block btn-lg">
+                                    <span class="hidden-sm">Register</span>
+                                    <span class="hidden-xs hidden-md hidden-lg">Join</span>
+                                    <i class="far fa-arrow-right hidden-sm hidden-md" style="margin-left: 4px"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+
+					<hr class="visible-xs">
+
+					<div class="text-center">
+						<a href="/welcome/login">Members sign in here</a>
+					</div>
+				</div>
+			</div>
+		<footer id="footer" class="footer-in page-footer small clear-fix">
+
+
+
+    <div class="top-footer">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-sm-7 col-md-12">
+                    <img src="/sites/stage32.com/themes/two/images/footer_logo.png" alt="Stage 32 Logo" />
+                    <p class="hidden-xs hidden-sm">
+                    	&ldquo;Stage 32 is A Global Powerhouse<br>
+                        Combining Entertainment And Tech&rdquo; <em>&mdash; Forbes</em>
+                    </p>
+                </div>
+
+
+                <!-- about stage 32 -->
+                <div class="col-sm-6 col-md-4">
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="/team" title="The Stage 32 Team">The Stage 32 Team</a></li>
+                        <li><a href="/content/our-mission" title="The Stage 32 Mission">Mission Statement</a></li>
+                        <li><a href="/news" title="Stage 32 in the News">Stage 32 Press</a></li>
+                        <li><a href="/advertise" title="Stage 32 Advertising">Advertise on Stage 32</a></li>
+                        <li><a href="/education/become-a-teacher" title="Teach with Stage 32">Teach with Stage 32</a></li>
+                    </ul>
+                </div>
+
+                <!-- additional sections -->
+                <div class="col-sm-5 col-md-4">
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="/help" title="Stage 32 Help Items">Need Help?</a></li>
+                        <li><a href="/terms" title="Stage 32 Website Terms of Use">Terms of Use</a></li>
+                        <li><a href="/terms/copyright" title="Stage 32 Copyright Infringement Claim Policy">DMCA Notice</a></li>
+                        <li><a href="/privacy" title="Stage 32 Privacy Policy">Privacy Policy</a></li>
+                        <li><a href="/contact" title="Contact Stage 32">Contact Us</a></li>
+                                                <li><a href="http://crowdsourcingforfilmmakers.com/" title="Crowdsourcing for Filmmakers"><img style="max-height: 22px; margin-top: -2px !important;" src="https://www.stage32.com/sites/stage32.com/themes/two/images/transparent.png" alt="Crowdsourcing for Filmmakers"/></a></li>
+                                            </ul>
+                </div>
+
+                <div class="col-sm-6 col-md-4">
+                    <ul class="list-unstyled footer-links">
+                        <!-- user based items -->
+                                                <li><a href="/app" title="Stage 32 Mobile App for iPhone and Android">Stage 32 Mobile App</a></li>
+                        <li><span class="text-danger">NEW</span> <a href="https://stage-32.myshopify.com/" target="_blank">Stage 32 Store</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="sub-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-16"><p style="margin-top:20px;">&copy;2011 - 2026 Stage 32 </p><p style="margin-bottom: 15px;"><a href="/invite" style="color: #bebebe">Invite Your Creative Friends to Stage 32</a></p></div>
+
+                <div class="col-sm-8 pull-right-sm text-right-sm" id="footer-social-icon-row">
+                	<a href="https://www.facebook.com/Stage32" target="_blank" rel="nofollow" title="Stage 32 on Facebook" style="margin-right: 12px;">
+                        <svg
+                            id="footer-social-icon-bb"
+                            version="1.1"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 167.657 167.657"
+                            xmlSpace="preserve"
+                            width="26px"
+                            height="26px"
+                        >
+                            <path d="M83.829,0.349C37.532,0.349,0,37.881,0,84.178c0,41.523,30.222,75.911,69.848,82.57v-65.081H49.626v-23.42h20.222V60.978c0-20.037,12.238-30.956,30.115-30.956c8.562,0,15.92,0.638,18.056,0.919v20.944l-12.399,0.006c-9.72,0-11.594,4.618-11.594,11.397v14.947h23.193l-3.025,23.42H94.026v65.653c41.476-5.048,73.631-40.312,73.631-83.154C167.657,37.881,130.125,0.349,83.829,0.349z"></path>
+                        </svg>
+                    </a>
+
+                    <a href="https://twitter.com/Stage32" target="_blank" rel="nofollow" title="Stage 32 on Twitter" style="margin-right: 12px;">
+                        <svg
+                            id="footer-social-icon-bb"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 256 256"
+                            xmlSpace="preserve"
+                            width="26px"
+                            height="26px"
+                        >
+                            <path d="M214.75,211.71l-62.6-98.38,61.77-67.95a8,8,0,0,0-11.84-10.76L143.24,99.34,102.75,35.71A8,8,0,0,0,96,32H48a8,8,0,0,0-6.75,12.3l62.6,98.37-61.77,68a8,8,0,1,0,11.84,10.76l58.84-64.72,40.49,63.63A8,8,0,0,0,160,224h48a8,8,0,0,0,6.75-12.29ZM164.39,208,62.57,48h29L193.43,208Z"></path>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.linkedin.com/company/stage-32" target="_blank" rel="nofollow" title="Stage 32 on Linkedin" style="margin-right: 14px;">
+                        <svg
+                            id="footer-social-icon-bb"
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 382 382"
+                            width="26px"
+                            height="26px"
+                        >
+                            <path d="M347.445,0H34.555C15.471,0,0,15.471,0,34.555v312.889C0,366.529,15.471,382,34.555,382h312.889C366.529,382,382,366.529,382,347.444V34.555C382,15.471,366.529,0,347.445,0z M118.207,329.844c0,5.554-4.502,10.056-10.056,10.056H65.345c-5.554,0-10.056-4.502-10.056-10.056V150.403c0-5.554,4.502-10.056,10.056-10.056h42.806c5.554,0,10.056,4.502,10.056,10.056V329.844z M86.748,123.432c-22.459,0-40.666-18.207-40.666-40.666S64.289,42.1,86.748,42.1s40.666,18.207,40.666,40.666S109.208,123.432,86.748,123.432z M341.91,330.654c0,5.106-4.14,9.246-9.246,9.246H286.73c-5.106,0-9.246-4.14-9.246-9.246v-84.168c0-12.556,3.683-55.021-32.813-55.021c-28.309,0-34.051,29.066-35.204,42.11v97.079c0,5.106-4.139,9.246-9.246,9.246h-44.426c-5.106,0-9.246-4.14-9.246-9.246V149.593c0-5.106,4.14-9.246,9.246-9.246h44.426c5.106,0,9.246,4.14,9.246,9.246v15.655c10.497-15.753,26.097-27.912,59.312-27.912c73.552,0,73.131,68.716,73.131,106.472L341.91,330.654L341.91,330.654z"></path>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.youtube.com/user/stage32com" target="_blank" rel="nofollow" title="Stage 32 on Youtube" style="margin-right: 14px;">
+                        <svg
+                            id="footer-social-icon-bb"
+                            viewBox="-21 -117 682.66672 682"
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="26px"
+                            height="26px"
+                        >
+                            <path d="m626.8125 64.035156c-7.375-27.417968-28.992188-49.03125-56.40625-56.414062-50.082031-13.703125-250.414062-13.703125-250.414062-13.703125s-200.324219 0-250.40625 13.183593c-26.886719 7.375-49.03125 29.519532-56.40625 56.933594-13.179688 50.078125-13.179688 153.933594-13.179688 153.933594s0 104.378906 13.179688 153.933594c7.382812 27.414062 28.992187 49.027344 56.410156 56.410156 50.605468 13.707031 250.410156 13.707031 250.410156 13.707031s200.324219 0 250.40625-13.183593c27.417969-7.378907 49.03125-28.992188 56.414062-56.40625 13.175782-50.082032 13.175782-153.933594 13.175782-153.933594s.527344-104.382813-13.183594-154.460938zm-370.601562 249.878906v-191.890624l166.585937 95.945312zm0 0"></path>
+                        </svg>
+                    </a>
+
+                    <a href="https://instagram.com/stage32" target="_blank" rel="nofollow" title="Stage 32 on Instagram">
+                        <svg
+                            id="footer-social-icon-bb"
+                            viewBox="0 0 511 511.9"
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="26px"
+                            height="26px"
+                        >
+                            <path d="m510.949219 150.5c-1.199219-27.199219-5.597657-45.898438-11.898438-62.101562-6.5-17.199219-16.5-32.597657-29.601562-45.398438-12.800781-13-28.300781-23.101562-45.300781-29.5-16.296876-6.300781-34.898438-10.699219-62.097657-11.898438-27.402343-1.300781-36.101562-1.601562-105.601562-1.601562s-78.199219.300781-105.5 1.5c-27.199219 1.199219-45.898438 5.601562-62.097657 11.898438-17.203124 6.5-32.601562 16.5-45.402343 29.601562-13 12.800781-23.097657 28.300781-29.5 45.300781-6.300781 16.300781-10.699219 34.898438-11.898438 62.097657-1.300781 27.402343-1.601562 36.101562-1.601562 105.601562s.300781 78.199219 1.5 105.5c1.199219 27.199219 5.601562 45.898438 11.902343 62.101562 6.5 17.199219 16.597657 32.597657 29.597657 45.398438 12.800781 13 28.300781 23.101562 45.300781 29.5 16.300781 6.300781 34.898438 10.699219 62.101562 11.898438 27.296876 1.203124 36 1.5 105.5 1.5s78.199219-.296876 105.5-1.5c27.199219-1.199219 45.898438-5.597657 62.097657-11.898438 34.402343-13.300781 61.601562-40.5 74.902343-74.898438 6.296876-16.300781 10.699219-34.902343 11.898438-62.101562 1.199219-27.300781 1.5-36 1.5-105.5s-.101562-78.199219-1.300781-105.5zm-46.097657 209c-1.101562 25-5.300781 38.5-8.800781 47.5-8.601562 22.300781-26.300781 40-48.601562 48.601562-9 3.5-22.597657 7.699219-47.5 8.796876-27 1.203124-35.097657 1.5-103.398438 1.5s-76.5-.296876-103.402343-1.5c-25-1.097657-38.5-5.296876-47.5-8.796876-11.097657-4.101562-21.199219-10.601562-29.398438-19.101562-8.5-8.300781-15-18.300781-19.101562-29.398438-3.5-9-7.699219-22.601562-8.796876-47.5-1.203124-27-1.5-35.101562-1.5-103.402343s.296876-76.5 1.5-103.398438c1.097657-25 5.296876-38.5 8.796876-47.5 4.101562-11.101562 10.601562-21.199219 19.203124-29.402343 8.296876-8.5 18.296876-15 29.398438-19.097657 9-3.5 22.601562-7.699219 47.5-8.800781 27-1.199219 35.101562-1.5 103.398438-1.5 68.402343 0 76.5.300781 103.402343 1.5 25 1.101562 38.5 5.300781 47.5 8.800781 11.097657 4.097657 21.199219 10.597657 29.398438 19.097657 8.5 8.300781 15 18.300781 19.101562 29.402343 3.5 9 7.699219 22.597657 8.800781 47.5 1.199219 27 1.5 35.097657 1.5 103.398438s-.300781 76.300781-1.5 103.300781zm0 0"></path>
+                            <path d="m256.449219 124.5c-72.597657 0-131.5 58.898438-131.5 131.5s58.902343 131.5 131.5 131.5c72.601562 0 131.5-58.898438 131.5-131.5s-58.898438-131.5-131.5-131.5zm0 216.800781c-47.097657 0-85.300781-38.199219-85.300781-85.300781s38.203124-85.300781 85.300781-85.300781c47.101562 0 85.300781 38.199219 85.300781 85.300781s-38.199219 85.300781-85.300781 85.300781zm0 0"></path>
+                            <path d="m423.851562 119.300781c0 16.953125-13.746093 30.699219-30.703124 30.699219-16.953126 0-30.699219-13.746094-30.699219-30.699219 0-16.957031 13.746093-30.699219 30.699219-30.699219 16.957031 0 30.703124 13.742188 30.703124 30.699219zm0 0"></path>
+                        </svg>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</footer>
+
+    </div>
+
+    
+    <noscript><img src="https://d5nxst8fruw4z.cloudfront.net/atrk.gif?account=TLerk1acBb00Ox" style="display:none" height="1" width="1" alt=""></noscript>
+
+    <!-- Facebook Pixel Code -->
+<script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1028780420467690');
+    fbq('track', 'PageView');
+</script>
+<noscript>
+    <img height="1" width="1" style="display:none"
+         src="https://www.facebook.com/tr?id=1028780420467690&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.8.24/jquery-ui.min.js"></script>
+    <script>window.jQuery.ui || document.write('<script src="/sites/stage32.com/modules/s32/vendor/jquery-ui/jquery-ui.min.js"><\/script>')</script>
+
+    <!-- Start scripts -->
+    <script type="text/javascript" src="/misc/drupal.js?0"></script>
+<script type="text/javascript" src="/sites/all/modules/video/js/video.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/track.js?0"></script>
+<script type="text/javascript" src="/misc/jquery.form.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/stage32.utils.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/bootstrap/js/bootstrap.min.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/autosize/jquery.autosize.min.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/jquery-cookie/jquery.cookie.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/jquery-hoverIntent/jquery.hoverIntent.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/jquery-validation-1.12.0/dist/jquery.validate.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/jquery-validation-1.12.0/dist/additional-methods.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/jquery.watermark-3.1.4/jquery.watermark.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/jquery.textcomplete.min.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/select2/select2.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/theia-sticky-sidebar/js/theia-sticky-sidebar.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/typeahead/dist/typeahead.bundle.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/imagesloaded/imagesloaded.pkgd.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/masonry/masonry.pkgd.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/vendor/jGrowl/jquery.jgrowl.min.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/plugins.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/main.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/override.js?0"></script>
+<script type="text/javascript" src="/sites/stage32.com/themes/two/js/mmenu.js?0"></script>
+<script type="text/javascript">if (typeof Drupal !== "undefined" && Drupal.settings) {
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/"});
+//--><!]]>
+}</script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var urlParams = {"q":"post\/1605101345046539672"};
+//--><!]]>
+</script>
+    <!-- End scripts -->
+
+    				<script>
+				  var _comscore = _comscore || [];
+				  _comscore.push({ c1: "2", c2: "19363277" });
+				  (function() {
+					var s = document.createElement("script"), el = document.getElementsByTagName("script")[0]; s.async = true;
+					s.src = (document.location.protocol == "https:" ? "https://sb" : "http://b") + ".scorecardresearch.com/beacon.js";
+					el.parentNode.insertBefore(s, el);
+				  })();
+				</script>
+				<noscript>
+				  <img src="https://sb.scorecardresearch.com/p?c1=2&c2=19363277&cv=2.0&cj=1">
+				</noscript>
+    		
+		<script>window.twttr = (function(d, s, id) {
+  var js, fjs = d.getElementsByTagName(s)[0],
+    t = window.twttr || {};
+  if (d.getElementById(id)) return t;
+  js = d.createElement(s);
+  js.id = id;
+  js.src = "https://platform.twitter.com/widgets.js";
+  fjs.parentNode.insertBefore(js, fjs);
+
+  t._e = [];
+  t.ready = function(f) {
+    t._e.push(f);
+  };
+
+  return t;
+}(document, "script", "twitter-wjs"));</script>
+
+
+    <script type="text/javascript" defer="defer" src="/sites/stage32.com/themes/two/js/jquery.ihavecookies.min.js"></script>
+
+    <!-- Start closure -->
+    <div id="user_relationships_popup_form" class="user_relationships_ui_popup_form"></div><script type="text/javascript" defer="defer" src="/sites/stage32.com/modules/s32/vendor/isotope/jquery.isotope.js?0"></script>
+<script type="text/javascript" defer="defer" src="/sites/stage32.com/themes/two/js/panels.js?0"></script>
+    <!-- End closure -->
+
+    
+            <script src="//cdn.optimizely.com/js/2663520547.js" pagespeed_no_defer=""></script>
+    
+	
+    <!-- new relic -->
+    
+    <!-- Shared nav/footer preview (opt-in via ?nav=new; dark by default) -->
+    <script src="https://backend.stage32.com/nav/v3/s32-nav-preview.js"
+            data-hide="nav.navbar.navbar-new, #profile-navbar, #nagbar, .register-footer, #cometchat.fake_cometchat, #seo-footer, #footer"
+            data-css="#wrap{padding-top:0 !important} body.with-nagbar #wrap{margin-top:0 !important} .jumbotron{margin-top:0 !important}"
+            defer></script>
+
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"ecfac4e12e","applicationID":"646099287","transactionName":"NQdRNxFVWENSU0dYXgxNcgAXXVleHG9AAgM9D1YNFmtGX0BE","queueTime":0,"applicationTime":303,"atts":"GUBSQVlPS00=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>

@@ -1,0 +1,259 @@
+ 
+ Script Writing software ? - British Comedy Guide 
+ Search 
+ ☰ 
+ Home 
+ TV 
+ Radio 
+ Film 
+ Online 
+ Live 
+ People 
+ Shop 
+ Pro 
+ More 
+ Search 
+ × Close menu 
+ Forums Home 
+ Active Threads 
+ Search 
+ BCG 
+ Forums 
+ Creating Comedy 
+Script Writing software ? 
+ Remove ads 
+Script Writing software ? 
+ Reply 
+ 1 
+ 2 
+ 3 
+ 4 
+ Beaumalow 
+Sunday 24th August 2008 2:02pm 
+48 posts 
+Are there any that do not require 'Office Word' I have 'Microsoft Works' and am looking for a Script writing program 
+(BTW I am an IT spaz) 
+ Report 
+ Permalink 
+ Quote 
+ Aaron 
+Sunday 24th August 2008 2:03pm 
+70,153 posts 
+Moving to the Writers' Discussion forum. 
+ Report 
+ Permalink 
+ Quote 
+ Jebsly 
+Sunday 24th August 2008 2:41pm 
+Manchester 
+817 posts 
+If you want an alternative to microsoft office, get open office. It's free, has everything you need and is compatible with all the microsoft office formats (opening and saving). 
+It's what I use and it does the job just as well as microsoft office. 
+ Report 
+ Permalink 
+ Quote 
+ Remove ads 
+ bushbaby 
+Sunday 24th August 2008 2:52pm 
+3,508 posts 
+ Quote: Griff @ August 24 2008, 11:30 AM BST 
+You need to get Microsoft Word. That's the format everyone expects you to send scripts in. There are alternatives like Final Draft and Celtx etc, but Word is a necessity if you're going to be a writer.
+ View original 
+Griff, how do you set margins and centre etc on 'word'. I can never fathom it out so I have to keep doing 'space' to get my dialogue central. I do set the margins then they flirt back to normal on the next line.
+I used to be able to do it on the word processor but not this.
+What do I actually click on to set it so it stays as such throughout a script? 
+ Report 
+ Permalink 
+ Quote 
+ Marc P 
+Sunday 24th August 2008 2:57pm 
+17,696 posts 
+ Quote: bushbaby @ August 24 2008, 11:52 AM BST 
+Griff, how do you set margins and centre etc on 'word'. I can never fathom it out so I have to keep doing 'space' to get my dialogue central. I do set the margins then they flirt back to normal on the next line.
+I used to be able to do it on the word processor but not this.
+What do I actually click on to set it so it stays as such throughout a script?
+ View original 
+What I do BB is write over an already existing script, that way you dont have to keep formatting and if a line is good you can reuse it! 
+ Report 
+ Permalink 
+ Quote 
+ Mikey Jackson 
+Sunday 24th August 2008 4:27pm 
+Worthing, West Sussex 
+2,808 posts 
+Yeah, I have Works too. 
+Never did undrstand why Microsoft brought out two similar products, i.e. Works and Word. 
+Can Works Word Processor files be opened in Word? 
+Oh, I format it a right arse about face way. 
+I never did really learn how to create different margins, so I do it all by hand, i.e. move the margin across MANUALLY to different places as I write. 
+ Report 
+ Permalink 
+ Quote 
+ bushbaby 
+Sunday 24th August 2008 6:09pm 
+3,508 posts 
+ Quote: Mikey J @ August 24 2008, 1:27 PM BST 
+Yeah, I have Works too. 
+Never did undrstand why Microsoft brought out two similar products, i.e. Works and Word. 
+Can Works Word Processor files be opened in Word? 
+Oh, I format it a right arse about face way. 
+I never did really learn how to create different margins, so I do it all by hand, i.e. move the margin across MANUALLY to different places as I write.
+ View original 
+they have spread sheets etc that word doesn't. 
+ Report 
+ Permalink 
+ Quote 
+ Eggie 
+Sunday 24th August 2008 7:37pm 
+Hertfordshire 
+204 posts 
+I use Scriptsmart http://www.bbc.co.uk/writersroom/scriptsmart/index.shtml 
+It's pretty much bug-free these days. 
+ Report 
+ Permalink 
+ Quote 
+ Remove ads 
+ bushbaby 
+Sunday 24th August 2008 8:42pm 
+3,508 posts 
+ Quote: Griff @ August 24 2008, 4:19 PM BST 
+Yep this is fine too, although I have seen some compatibility problems in the past with OpenOffice documents, eg I've seen weird results when people try to print them from Word etc. But that was a couple of years ago.
+ View original 
+Thanks Griff I'll try that...otherwise it drives me in sane 
+ Report 
+ Permalink 
+ Quote 
+ Phill 
+Sunday 24th August 2008 8:46pm 
+Eastbourne 
+211 posts 
+I hate writing in Word, Final Draft is the best investment I ever made. It automatically sets the margins for you after you've finished typing the last bit (so it switches from Character to Dialogue on one keystroke) and it even guesses who's going to speak next. 
+It cuts out so much faffing about when you're working. 
+ Report 
+ Permalink 
+ Quote 
+ bushbaby 
+Sunday 24th August 2008 8:58pm 
+3,508 posts 
+ Quote: Phill @ August 24 2008, 5:46 PM BST 
+I hate writing in Word, Final Draft is the best investment I ever made. It automatically sets the margins for you after you've finished typing the last bit (so it switches from Character to Dialogue on one keystroke) and it even guesses who's going to speak next. 
+It cuts out so much faffing about when you're working.
+ View original 
+It'll be like Celtx which I installed. It was brilliant until I updated it and now it won't give me the same options nor a full size page 
+ Report 
+ Permalink 
+ Quote 
+ Mikey Jackson 
+Sunday 24th August 2008 9:09pm [Edited] 
+Worthing, West Sussex 
+2,808 posts 
+I can set the side margin fine, but I cannot work out how to set multiple margins, i.e. one for stage directions, one for character names, one for dialogue, etc. 
+I have Works. 
+ Report 
+ Permalink 
+ Quote 
+ Finck 
+Sunday 24th August 2008 9:17pm 
+Manchester 
+3,485 posts 
+ Quote: Mikey J @ August 24 2008, 6:09 PM BST 
+I can set the side margin fine, but I cannot work out how to set multiple margins, i.e. one for stage directions, one for character names, one for dialogue, etc.
+I have Works.
+ View original 
+I assume Works is very similar to Word. In Word you can define styles for paragraphs. Styles are bundles of characteristics such as font, font size, colour, and margin. After you've defined your styles (for dialogue, directions, etc.) you can display them in an extra window, so you only have to click on one to apply it to your paragraph. 
+Here's a description: 
+ http://office.microsoft.com/en-us/word/HP051895631033.aspx 
+HTH. 
+ Report 
+ Permalink 
+ Quote 
+ Phill 
+Sunday 24th August 2008 10:00pm 
+Eastbourne 
+211 posts 
+ Quote: Griff @ August 24 2008, 6:42 PM BST 
+Phill - I have Final Draft (the Mac version) but it seems to be very buggy, ie the whole app crashes when you try to export to PDF? But I do like all the intelligent stuff it does about remembering your list of characters and locations etc.
+ View original 
+That's weird. Have you got the latest version? I know the early drafts of FD 7 had a stupid way of saving a PDF as a picture, so the file sizes were too big to manage. 
+If that's the only flaw, download Cute PDF and just print it as a PDF. 
+ Report 
+ Permalink 
+ Quote 
+ Remove ads 
+ Phill 
+Sunday 24th August 2008 10:26pm 
+Eastbourne 
+211 posts 
+The latest Windows version is 7.1.3 - I think. You could try updating it; but if what you're doing works, why change it? 
+For me, I can't go back - all those wasted keystrokes typing in the characters' names or the slug lines. Makes me want to cry. 
+ Report 
+ Permalink 
+ Quote 
+ Reply 
+ 1 
+ 2 
+ 3 
+ 4 
+ Forums home 
+ Active threads 
+ Search 
+ General Comedy 
+ Sitcoms 
+ Sketch Shows 
+ Panel Shows 
+ People & Stand-Up 
+ Films 
+ Foreign Comedy 
+ Shop Merchandise 
+ Other Comedy 
+ Introductions 
+ General Discussion 
+ Site News & Feedback 
+ Creating Comedy 
+ Critique 
+ Showcase 
+ Go 
+Share this page 
+See also 
+ Quiz 
+ British Comedy Quiz #439 
+ TV 
+ Christmas TV comedy guide 2026 
+ Features 
+ Comedy Rewind: Next Of Kin - Another family way 
+ Live 
+ First Role, Worst Role: Bo Poraj 
+BCG Pro For comedy creatives 
+ Lucy Lumsden on what the Yellow Door Academy competition is looking for 
+ My Comedy Career: Sara Gibbs 
+ Scene-by-scene: Two Pints Of Lager And A Packet Of Crisps 
+ Notes from Tim: Write off 
+ Subscribe to our newsletters 
+ Go 
+ TV 
+ Radio 
+ Film 
+ Online 
+ Live 
+ People 
+ Shop 
+ Pro 
+ More 
+ Home 
+ Forums 
+ Search 
+ About us 
+ Contact us 
+ Advertise with us 
+ Privacy policy 
+ Terms of use 
+ Your account 
+We may earn a small commission on some items purchased through links on this site. 
+Love comedy? Join BCG Club 
+© British Comedy Guide · Prefer BCG as a Google results source 
+ × 
+ Search 
+ × 
+Permanent link to this post 
+ https://www.comedy.co.uk/forums/post/ / 
+ 
