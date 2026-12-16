@@ -1,0 +1,64 @@
+{
+ "url": "https://apps.apple.com/ca/app/id1217359226?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "2.8",
+ "totalRatings": "5",
+ "reviews": [
+  {
+   "id": "13595356293",
+   "title": "This *was* the best screenwriting",
+   "rating": 2,
+   "date": "2026-01-04T22:34:23.000Z",
+   "contents": "Why couldn’t you guys just kept it the way it was before with all the updates? Now it’s just a buggy mess overload.",
+   "dev_response": null
+  },
+  {
+   "id": "14714848491",
+   "title": "You won’t be disappointed.",
+   "rating": 5,
+   "date": "2026-10-26T19:31:41.000Z",
+   "contents": "Incredible value that can’t be beat! 🙌🏼\nHas been my goto script app for years now.\nNever disappoints!",
+   "dev_response": null
+  },
+  {
+   "id": "5526468014",
+   "title": "Close",
+   "rating": 4,
+   "date": "2020-02-13T16:48:50.000Z",
+   "contents": "Good for quick edits or the like but not yet ready for focused writing sessions. Bugs and missing features interrupt the flow of writing but developers say they’re aware and working on it. I look forward to the day when this app lets me just write from my iPhone and iPad the way Slugline for Mac does.",
+   "dev_response": null
+  },
+  {
+   "id": "12128935838",
+   "title": "Completely broken",
+   "rating": 1,
+   "date": "2024-12-31T21:13:21.000Z",
+   "contents": "I have no idea if I am just inept or this app is completely broken, and there is no way to tell as the slug line web page doesn’t exist any more. Do not waste your money",
+   "dev_response": null
+  },
+  {
+   "id": "11681814232",
+   "title": "Beyond useless",
+   "rating": 1,
+   "date": "2024-09-02T18:55:02.000Z",
+   "contents": "It would be easier to scrawl on a wet piece of glass with cooked spaghetti",
+   "dev_response": null
+  },
+  {
+   "id": "10553951694",
+   "title": "Keeps crashing",
+   "rating": 1,
+   "date": "2023-11-05T19:46:50.000Z",
+   "contents": "I was really looking forward to using this app but since purchasing a week ago, I can’t use it for more than 2 minutes without it crashing. I’ve tried reaching out through email and twitter for assistance but have gotten no response. I’d really like the chance to rate this higher but as it stands, I’ve spent $25 on a broken app.",
+   "dev_response": null
+  },
+  {
+   "id": "5020878016",
+   "title": "Solid application",
+   "rating": 5,
+   "date": "2019-10-26T11:12:03.000Z",
+   "contents": "Easy to use and straight to the point. It may be made for the screen but I’m using it to write comics.\n\nAlso it’s sad that I have to mention this, but given how common it’s been with other apps to omit this, Slugline actually allows you to sync with iCloud.",
+   "dev_response": null
+  }
+ ]
+}

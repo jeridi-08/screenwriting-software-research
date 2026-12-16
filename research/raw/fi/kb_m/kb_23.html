@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+
+  <title>Bold Scene Headings appear as bold-italic in PDF (Linux) - Fade In Knowledge Base</title>
+  <base href="https://www.fadeinpro.com/kb/">
+
+  <meta content="" name="description">
+  <meta content="GCC Productions Inc." name="author">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="phpMyFAQ 4.1.6" name="application-name">
+  <meta content="index, follow" name="robots">
+  <meta content="7 days" name="revisit-after">
+
+  
+  <link href="https://www.fadeinpro.com/kb/assets/public/styles.css" rel="stylesheet" media="screen">
+  <link href="https://www.fadeinpro.com/kb/assets/templates/default/theme.css" rel="stylesheet" media="screen">
+          <link href="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/style.css" rel="stylesheet" media="screen">
+      <link href="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/admin-style.css" rel="stylesheet" media="screen">
+        <link href="https://www.fadeinpro.com/kb/assets/images/favicon.ico" rel="shortcut icon">
+  <link href="https://www.fadeinpro.com/kb/content/3/23/en/bold-scene-headings-appear-as-bold_italic-in-pdf-&amp;lparlinux&amp;rpar.html" rel="canonical">
+
+  
+</head>
+<body class="pmf-page-wrapper pmf-template-default" dir="ltr">
+
+<nav class="navbar navbar-expand-lg navbar-dark p-1 text-bg-pmf-nav border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="https://www.fadeinpro.com/kb/" id="phpmyfaq-logo" title="Fade In Knowledge Base">
+<!-- //FI - Fix image size
+      <img width="130" height="40" src="https://www.fadeinpro.com/kb/assets/images/logo-transparent.svg" alt="Bold Scene Headings appear as bold-italic in PDF (Linux) - Fade In Knowledge Base"
+           title="Bold Scene Headings appear as bold-italic in PDF (Linux) - Fade In Knowledge Base">
+-->
+      <img width="64" height="64" src="https://www.fadeinpro.com/kb/assets/images/logo@2x.png" alt="Home" title="Home">&nbsp;&nbsp; Fade In Knowledge Base
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#pmf-top-navbar"
+            aria-controls="pmf-top-navbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="pmf-top-navbar">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                              <li class="nav-item pmf-nav-link ">
+              <a class="pmf-nav-link " href="./show-categories.html">Categories</a>
+            </li>
+                        </ul>
+
+      <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
+        <li class="nav-item me-2">
+          <div class="btn-group pmf-theme-switcher border" role="group" aria-label="Toggle theme">
+            <button type="button" class="btn btn-link nav-link py-2 px-2" id="theme-light"
+                    aria-label="Light mode" title="Light mode">
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <button type="button" class="btn btn-link nav-link py-2 px-2" id="theme-dark"
+                    aria-label="Dark mode" title="Dark mode">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+<!-- //FI - High-contrast mode isn't rendering right
+            <button type="button" class="btn btn-link nav-link py-2 px-2" id="theme-high-contrast"
+                    aria-label="High contrast mode" title="High contrast mode">
+              <i class="bi bi-circle-half"></i>
+            </button>
+-->
+          </div>
+        </li>
+ <!-- //FI - Moved login to the bottom
+       <li class="nav-item dropdown">
+          <button type="button" class="btn btn-link nav-link py-2 px-0 px-lg-2 dropdown-toggle"
+                  data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            Admin
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><a class="dropdown-item" href="./login">Admin</a></li>
+                      </ul>
+        </li>
+-->
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- SEARCH -->
+<div class="container my-5">
+  <div class="row height d-flex justify-content-center align-items-center">
+    <div class="col-md-8">
+      <div class="search">
+        <form action="./search.html" id="search" method="get" role="search">
+          <i class="bi bi-search"></i>
+          <input autocomplete="off" type="text" class="form-control form-control-lg" id="pmf-search-autocomplete"
+                 name="search" placeholder="Search ..." maxlength="255" value="">
+          <button type="submit" class="btn btn-primary btn-lg">Search</button>
+        </form>
+      </div>
+      <div>
+        <small class="form-text text-muted">
+          <a class="help" href="./search.html">Advanced search</a>
+        </small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<section class="my-3" id="wrapper">
+  <div class="container">
+        <div class="row g-5">
+    <div class="col-md-8">
+
+      <div class="breadcrumb-wrapper">
+        <ol class="breadcrumb"><li class="breadcrumb-item"><a href="https://www.fadeinpro.com/kb/" rel="index">FAQ Home</a></li><li class="breadcrumb-item"><a href="https://www.fadeinpro.com/kb/show-categories.html">Categories</a></li><li class="breadcrumb-item"><a href="https://www.fadeinpro.com/kb/category/3/formatting.html">Formatting</a></li></ol>
+      </div>
+
+      <h2 class="mb-4 border-bottom">Bold Scene Headings appear as bold-italic in PDF (Linux)</h2>
+
+      <article class="pmf-faq-body pb-4 mb-4 border-bottom"><p>If your Scene Heading elements are <strong>bold</strong> but appear as <em><strong>bold-italic</strong></em> when selecting <strong>File &gt; Save As PDF</strong>, it is likely due to a Linux-related font matching/substitution issue.</p>
+<p>Until this issue is properly resolved, you can work around it with a single extra step by using <strong>File &gt; Print</strong> instead, and printing to a PostScript (.ps) file instead.  You can then use the command-line tool <a href="https://www.google.ca/search?q&#61;ps2pdf&#43;command&#43;line" target="_blank">ps2pdf</a> to convert the PostScript file to PDF.</p></article>
+
+      
+      <p class="d-print-none"></p>
+      <div class="d-print-none" id="comments"></div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="position-sticky" style="top: 2rem">
+        <div class="p-4 mb-3 bg-light-subtle border rounded">
+          <ul class="list-group list-group-flush bg-transparent">
+            <li class="list-group-item d-flex justify-content-between align-items-center bg-transparent">
+              <div>
+                <i aria-hidden="true" class="bi bi-clock"></i>
+                <span class="data" id="pmf-reading-time-minutes">~ 0 min</span>
+              </div>
+              <a class="badge text-bg-secondary rounded-pill text-decoration-none" href="/kb/index.php?solution_id=1022">
+                ID #1022
+              </a>
+            </li>
+            <li class="list-group-item bg-transparent">
+              <i aria-hidden="true" class="bi bi-person"></i>
+              <span class="data" rel="author">Fade In Administrator</span>
+            </li>
+            <li class="list-group-item bg-transparent">
+              <i aria-hidden="true" class="bi bi-calendar-date"></i>
+              <span class="data">Created on 2017-11-24 13:23</span>
+            </li>
+            <li class="list-group-item bg-transparent">
+              <i aria-hidden="true" class="bi bi-calendar-check"></i>
+              <span class="data">Last updated on 2012-08-02 07:20</span>
+            </li>
+                                    <li class="list-group-item bg-transparent">
+              <i aria-hidden="true" class="bi bi-file-pdf"></i>
+              <a target="_blank" href="https://www.fadeinpro.com/kb/pdf.php?cat=3&amp;id=23&amp;artlang=en" rel="noopener" class="text-decoration-none">
+                PDF version
+              </a>
+            </li>
+                                              </ul>
+        </div>
+
+        <!-- //FI - Disable FAQ voting
+        <div class="p-4 mb-3 bg-light-subtle border rounded">
+          <h4 class="fst-italic">Rate this FAQ</h4>
+          <form action="#" method="post" class="form-inline pmf-voting-form">
+            <input type="hidden" name="voting-id" id="voting-id" value="23">
+            <input type="hidden" name="voting-language" id="voting-language" value="en">
+            <div class="pmf-stars text-center">
+              <button type="submit" class="pmf-voting-star" data-star="1">
+                &#9733;
+                <span class="pmf-stars-screen-reader">1 Star</span>
+              </button>
+              <button type="submit" class="pmf-voting-star" data-star="2">
+                &#9733;
+                <span class="pmf-stars-screen-reader">2 Stars</span>
+              </button>
+              <button type="submit" class="pmf-voting-star" data-star="3">
+                &#9733;
+                <span class="pmf-stars-screen-reader">3 Stars</span>
+              </button>
+              <button type="submit" class="pmf-voting-star" data-star="4">
+                &#9733;
+                <span class="pmf-stars-screen-reader">4 Stars</span>
+              </button>
+              <button type="submit" class="pmf-voting-star" data-star="5">
+                &#9733;
+                <span class="pmf-stars-screen-reader">5 Stars</span>
+              </button>
+            </div>
+            <div class="text-end bold">&empty; <span id="rating"> <span data-rating="0">0</span> (0 Votes)</span></div>
+          </form>
+        </div>
+        -->
+
+                  <div class="p-4 mb-3 bg-light-subtle border rounded">
+            <h4 class="fst-italic">Tags</h4>
+            <div><a class="btn btn-outline-primary" title="fonts" href="https://www.fadeinpro.com/kb/tags/1/fonts.html">fonts</a> <a class="btn btn-outline-primary" title="linux" href="https://www.fadeinpro.com/kb/tags/15/linux.html">linux</a> <a class="btn btn-outline-primary" title="pdf" href="https://www.fadeinpro.com/kb/tags/27/pdf.html">pdf</a></div>
+          </div>
+                          <div class="p-4 mb-3 bg-light-subtle border rounded">
+            <h4 class="fst-italic">Related entries</h4>
+            <ul class="list-unstyled"><li><i class="bi bi-question-circle"></i> <a class="text-decoration-none" title="How to make scene headings bold" href="https://www.fadeinpro.com/kb/content/1/166/en/how-to-make-scene-headings-bold.html">How to make scene headings bold</a></li><li><i class="bi bi-question-circle"></i> <a class="text-decoration-none" title="A font is not appearing when using Create PDF" href="https://www.fadeinpro.com/kb/content/3/58/en/a-font-is-not-appearing-when-using-create-pdf.html">A font is not appearing when using Create PDF</a></li><li><i class="bi bi-question-circle"></i> <a class="text-decoration-none" title="Unicode&sol;international language PDF output" href="https://www.fadeinpro.com/kb/content/1/34/en/unicode&amp;solinternational-language-pdf-output.html">Unicode&sol;international language PDF output</a></li><li><i class="bi bi-question-circle"></i> <a class="text-decoration-none" title="What is the difference between Create PDF and other PDF generation methods&quest;" href="https://www.fadeinpro.com/kb/content/1/75/en/what-is-the-difference-between-create-pdf-and-other-pdf-generation-methods&amp;quest.html">What is the difference between Create PDF and other PDF generation methods&quest;</a></li><li><i class="bi bi-question-circle"></i> <a class="text-decoration-none" title="An installed font is not displaying properly" href="https://www.fadeinpro.com/kb/content/3/36/en/an-installed-font-is-not-displaying-properly.html">An installed font is not displaying properly</a></li></ul>
+          </div>
+                          <div class="p-4 mb-3 bg-light-subtle border rounded">
+            <h4 class="fst-italic">Categories for this entry</h4>
+            <ol class="list-unstyled"><li class="breadcrumb-item"><a href="https://www.fadeinpro.com/kb/category/3/formatting.html" rel="index">Formatting</a></li></ol>
+          </div>
+                      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="pmf-modal-add-comment" tabindex="-1" aria-labelledby="commentModalLabel"
+       aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="commentModalLabel">Comment on this FAQ</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cancel"></button>
+        </div>
+        <div class="modal-body">
+          <div id="pmf-add-comment-error"></div>
+
+          <form id="pmf-add-comment-form" action="#" method="post" class="needs-validation" novalidate>
+            <input type="hidden" name="id" id="id" value="23" />
+            <input type="hidden" name="lang" id="lang" value="en" />
+            <input type="hidden" name="type" id="type" value="faq" />
+            <input type="hidden" id="pmf-csrf-token" name="pmf-csrf-token" value="6dca1dada4859b371496c0da6713cc66">
+
+            <div class="row mb-2">
+              <div class="col">
+                <label class="sr-only" for="user">Your name</label>
+                <input
+                  type="text"
+                  name="user"
+                  id="user"
+                  class="form-control"
+                  required
+                  placeholder="Your name"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col">
+                <label class="sr-only" for="mail">Your email address</label>
+                <input
+                  type="email"
+                  name="mail"
+                  id="mail"
+                  class="form-control"
+                  required
+                  placeholder="Your email address"
+                  value=""
+                />
+              </div>
+            </div>
+            <div class="row mb-2">
+              <div class="col">
+              <textarea
+                rows="10"
+                name="comment_text"
+                id="comment_text"
+                class="form-control"
+                required
+                placeholder="Your comment"
+              ></textarea>
+              </div>
+            </div>
+
+            
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button type="button" class="btn btn-primary" id="pmf-button-save-comment">submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="shareModel" tabindex="-1" aria-labelledby="ShareLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="ShareLabel">Share this FAQ</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body share-modal-body">
+          <p>Share with</p>
+          <div class="d-flex align-items-center icons">
+            <a class="fs-5 d-flex align-items-center justify-content-center" target="_blank"
+               href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.fadeinpro.com%2Fkb%2Fcontent%2F3%2F23%2Fen%2Fbold-scene-headings-appear-as-bold_italic-in-pdf-%26lparlinux%26rpar.html">
+              <span class="bi bi-linkedin"></span>
+            </a>
+            <a class="fs-5 d-flex align-items-center justify-content-center" target="_blank"
+               href="https://reddit.com/submit?url=https%3A%2F%2Fwww.fadeinpro.com%2Fkb%2Fcontent%2F3%2F23%2Fen%2Fbold-scene-headings-appear-as-bold_italic-in-pdf-%26lparlinux%26rpar.html&title=I%20discovered%20a%20cool%20faq-article%20for%20you%3A">
+              <span class="bi bi-reddit"></span>
+            </a>
+            <a class="fs-5 d-flex align-items-center justify-content-center" target="_blank"
+               title="Send to a friend via WhatsApp"
+               href="https://wa.me/?text=I%20discovered%20a%20cool%20faq-article%20for%20you%3A+https%3A%2F%2Fwww.fadeinpro.com%2Fkb%2Fcontent%2F3%2F23%2Fen%2Fbold-scene-headings-appear-as-bold_italic-in-pdf-%26lparlinux%26rpar.html">
+              <span class="bi bi-whatsapp"></span>
+            </a>
+            <a class="fs-5 d-flex align-items-center justify-content-center" target="_blank"
+               href="https://telegram.me/share/url?url=https%3A%2F%2Fwww.fadeinpro.com%2Fkb%2Fcontent%2F3%2F23%2Fen%2Fbold-scene-headings-appear-as-bold_italic-in-pdf-%26lparlinux%26rpar.html>&text=I%20discovered%20a%20cool%20faq-article%20for%20you%3A">
+              <span class="bi bi-telegram"></span>
+            </a>
+          </div>
+          <p>or copy link</p>
+          <div class="field d-flex align-items-center justify-content-between">
+            <span class="bi bi-link text-center"></span>
+            <input type="text" class="form-control" id="pmf-share-link" value="https://www.fadeinpro.com/kb/content/3/23/en/bold-scene-headings-appear-as-bold_italic-in-pdf-&amp;lparlinux&amp;rpar.html" readonly>
+            <button class="btn btn-primary" id="pmf-share-link-copy-button"
+                    data-pmf-message="Link copied to clipboard">
+              Copy
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    </div>
+</section>
+
+<footer class="footer text-bg-pmf-footer pt-5 pb-4 pb-lg-5">
+  <div class="container pt-lg-4">
+    <div class="row pb-2">
+      <div class="col-lg-4 col-md-6">
+                <label class="form-label" for="language">Change language</label>
+        <form accept-charset="utf-8" action="./" method="post" id="pmf-footer-language-switcher">
+          <div class="form-group d-flex">
+            <select class="form-select" name="language" aria-label="Language" id="language"  onchange="this.form.submit();"><option value="ar" >Arabic</option><option value="eu" >Basque</option><option value="bn" >Bengali</option><option value="bs" >Bosnian</option><option value="zh" >Chinese</option><option value="zh_tw" >Chinese (Taiwan)</option><option value="cs" >Czech</option><option value="da" >Danish</option><option value="nl" >Dutch</option><option value="en" selected>English</option><option value="fa" >Farsi</option><option value="fi" >Finnish</option><option value="fr" >French</option><option value="fr_ca" >French (Canada)</option><option value="de" >German</option><option value="el" >Greek</option><option value="he" >Hebrew</option><option value="hi" >Hindi</option><option value="hu" >Hungarian</option><option value="id" >Indonesian</option><option value="it" >Italian</option><option value="ja" >Japanese</option><option value="ko" >Korean</option><option value="lv" >Latvian</option><option value="lt" >Lithuanian</option><option value="ms" >Malay</option><option value="mn" >Mongolian</option><option value="nb" >Norwegian (Bokmal)</option><option value="pl" >Polish</option><option value="pt" >Portuguese</option><option value="pt_br" >Portuguese (Brazil)</option><option value="ro" >Romanian</option><option value="ru" >Russian</option><option value="sr" >Serbian</option><option value="sk" >Slovak</option><option value="sl" >Slovenian</option><option value="es" >Spanish</option><option value="sv" >Swedish</option><option value="th" >Thai</option><option value="tr" >Turkish</option><option value="uk" >Ukrainian</option><option value="ur" >Urdu</option><option value="vi" >Vietnamese</option><option value="cy" >Welsh</option></select>
+            <input name="action" type="hidden" value="">
+          </div>
+        </form>
+        
+<!-- //FI - Moved admin login from top -->
+      <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
+        <li class="nav-item dropdown">
+          <button type="button" class="btn btn-link nav-link py-2 px-0 px-lg-2 dropdown-toggle"
+                  data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            Admin
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end"
+          style="margin-top: -150px; min-height: 175px !important; /* //FI */"
+                                        <li><a class="dropdown-item" href="./login">Admin</a></li>
+                      </ul>
+        </li>
+      </ul>
+<!-- //FI - End of admin login -->
+
+      </div>
+      <div class="col-xl-6 col-lg-7 col-md-5 offset-xl-2 offset-md-1 pt-4 pt-md-1 pt-lg-0">
+        <div id="footer-links" class="row">
+          <div class="col-lg-4">
+            <ul class="nav flex-column pb-lg-1 mb-lg-3">
+                                                        </ul>
+          </div>
+          <div class="col-lg-4">
+            <ul class="nav flex-column pb-lg-1 mb-lg-3">
+                                                                <li class="nav-item">
+                    <a id="showCookieConsent" class="nav-link d-inline-block px-0 pt-1 pb-2" href="#">
+                      Cookie Preferences
+                    </a>
+                  </li>
+                                          </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="nav d-block text-center text-md-start pb-2 pb-lg-0 mb-0">
+      <!-- //FI - Removed phpMyFAQ banner to mitigate targeting
+      <span class="text-light opacity-75">© 2026 All rights reserved. Powered with ❤️ and ☕️ by </span>
+      <a class="nav-link d-inline-block p-0" href="https://www.phpmyfaq.de/" target="_blank" rel="noopener">phpMyFAQ</a>
+      <span class="text-light opacity-75">4.1.6</span>
+      -->
+    </p>
+  </div>
+</footer>
+
+<!-- Frontend toasts -->
+<div class="toast-container position-fixed top-0 start-50 translate-middle-x mt-5 p-3">
+  <div id="pmf-notification" class="toast align-items-center text-bg-success shadow border-0" role="alert"
+       aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="pmf-notification-message">
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close">
+      </button>
+    </div>
+  </div>
+
+  <div id="pmf-notification-error" class="toast align-items-center text-bg-danger shadow border-0" role="alert"
+       aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="pmf-notification-error-message">
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close">
+      </button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./assets/public/cookieConsent.js"></script>
+  <script src="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/script.js"></script>
+  <script src="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/admin-script.js"></script>
+  <script type="module" src="./assets/public/frontend.js"></script>
+</body>
+</html>

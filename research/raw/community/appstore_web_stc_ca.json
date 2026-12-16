@@ -1,0 +1,48 @@
+{
+ "url": "https://apps.apple.com/ca/app/id1495073895?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "4.4",
+ "totalRatings": "33",
+ "reviews": [
+  {
+   "id": "6450882632",
+   "title": "Improved app and promo code to migrate from older version",
+   "rating": 5,
+   "date": "2020-09-21T00:01:12.000Z",
+   "contents": "The app features some improvements, it is better structured and more intuitive.\nI contacted the customer service and they provided me a promo code to migrate over to the essential version at no additional cost.\nThey even helped me with the technicalities of the process.\nHighly satisfied.",
+   "dev_response": null
+  },
+  {
+   "id": "6446433931",
+   "title": "You need to manually save like a desktop 15 years ago",
+   "rating": 3,
+   "date": "2020-09-19T18:52:01.000Z",
+   "contents": "I would have given this app a 5 star review after about 2 weeks of use, happy to be using the paid version of the app.\n\nEvery time I’ve ever had my iPad run out of juice, I go plug it in and open it back up and everything is exactly where it was when the iPad ran out of battery.\n\nBut this app... I just wrote 2 whole scenes when my iPad died on me. Go get it plugged in and open it back up... and the app started back at the beginning. I selected my project and everything I’d worked on was gone. Two whole scenes. It doesn’t back up like Google Docs, you have to keep interrupting yourself to remember to hit save like I’m typing in WordPerfect on my mom’s IBM back in the day, apparently.",
+   "dev_response": null
+  },
+  {
+   "id": "6125658622",
+   "title": "Pay again?",
+   "rating": 2,
+   "date": "2020-06-26T22:33:43.000Z",
+   "contents": "I spent $27 on the previous save the cat app, now i got to spend another $30+? is there no way to get at least the first tier since I paid for the previous  app? If not, I'm very dissapointed",
+   "dev_response": "Please email customer service so that we can work with you on a solution. "
+  },
+  {
+   "id": "7715717786",
+   "title": "Love the book, hating the app",
+   "rating": 1,
+   "date": "2021-08-20T20:25:36.000Z",
+   "contents": "The UX on this app is infuriating. Trying to add text to the beats and I almost always get stuck in the beat field. There’s no way to get out of it. On the occasion I can see the longline if I click on that I can get out but if not there’s no way to move out of the field. So frustrating. I hope they can fix this. Happy to send a video of what I’m talking about. Currently using the latest version on an iPhone 12 Pro.",
+   "dev_response": null
+  },
+  {
+   "id": "6306870105",
+   "title": "App does download on my Mac",
+   "rating": 1,
+   "date": "2020-08-11T15:37:17.000Z",
+   "contents": "The app is NOT available on my iMac. How is supposed to connect to my main computer? I don’t mind using my iPhone or iPad occasionally, on the run, but I use my Mac everyday. I’m not going to pay twice.",
+   "dev_response": "The desktop version is available for purchase from our website. There is no need to pay twice as the app is included at no additional cost with the desktop subscription.  "
+  }
+ ]
+}

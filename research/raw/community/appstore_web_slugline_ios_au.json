@@ -1,0 +1,40 @@
+{
+ "url": "https://apps.apple.com/au/app/id1217359226?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3",
+ "totalRatings": "2",
+ "reviews": [
+  {
+   "id": "5254120713",
+   "title": "The smallest bugs ruin it",
+   "rating": 3,
+   "date": "2019-12-10T02:01:24.000Z",
+   "contents": "While I enjoy Slugline, and use it as my sole writing software the version on iPhone and iPad are atrocious for one small bug. \nWhen writing and being given the option of predictive text I always opt for it as it is genuinely helpful on a touch screen. However, on slugline when predictive text suggests something , especially when it is a word with an apostrophe when I press the space bar to choose the predictive text or just simply tap on the predictive text option as it appears above the keyboard it separates the words , breaking up the sentence and mixing the apostrophe and whatever follows in amongst the next words I am typing. It’s a small issue, but it upsets my flow to no end and is such a simple bug that should have been sorted out on release.",
+   "dev_response": null
+  },
+  {
+   "id": "12059390359",
+   "title": "Don’t pay for this…1/2 a star.",
+   "rating": 1,
+   "date": "2024-12-13T18:23:14.000Z",
+   "contents": "Doesn’t sync btw devices. Won’t let you open a New Screenplay you’ve been working on. Thank god I didn’t cut & paste my script into it. This app is terrible. Badly done devs.",
+   "dev_response": null
+  },
+  {
+   "id": "5975418634",
+   "title": "exporting/share isn’t working on ipad pro",
+   "rating": 3,
+   "date": "2020-05-21T16:48:10.000Z",
+   "contents": "export/share isn’t workign on ipad pro. causing real problems. please fix asap.",
+   "dev_response": null
+  },
+  {
+   "id": "3399729895",
+   "title": "Nice and clean but would love few more features",
+   "rating": 4,
+   "date": "2018-11-09T22:56:43.000Z",
+   "contents": "All the good things about slugline for Mac, but in a smaller package. Would love to have a typewriter mode added. Typing and staring at the bottom line on the screen gets tiresome. Have minor concerns about stability as the app crashed once or twice but the file seemed OK, makes me a bit unease about working on longer documents.",
+   "dev_response": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "url": "https://apps.apple.com/gb/app/id1502887007?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.4",
+ "totalRatings": "15",
+ "reviews": [
+  {
+   "id": "11853068585",
+   "title": "One of the better iPad screenwriting apps",
+   "rating": 4,
+   "date": "2024-10-20T01:02:37.000Z",
+   "contents": "Unlike the mediocre Final Draft Go app, you can actually view your story structure.\nHas most features I need, except script breakdown and table read facilities.\nIt’s a shame they stopped providing version history info too.",
+   "dev_response": null
+  },
+  {
+   "id": "11640481219",
+   "title": "They draw you in with the promise of free use",
+   "rating": 1,
+   "date": "2024-08-22T17:14:42.000Z",
+   "contents": "But then, once you’ve started a project, you cannot access the free use because (and I can’t add screenshots on this review) « open free browser app » takes you to: « we will open a browser window, so you can continue writing in the free browser app »\nClick on «  open free browser app » and the result, every time (I’ve tried several dozen times!) is: “Browser not supported, Download the app or upgrade your browser”. You tap on “download app” and nothing! (Several dozen times!). \nI’m completing this review on my iPad (latest iOS)\nIn short, this app may affect your mental health as it will compel you to do the same thing repeatedly, expecting a different result every time you do (as you try to access your work)- which may be a definition of insanity(?) - a behaviour I was not prone to do before installing this app.  AVOID!!!",
+   "dev_response": null
+  },
+  {
+   "id": "12209346248",
+   "title": "Purposely downgraded— unusable without paying ridiculous prices",
+   "rating": 1,
+   "date": "2025-01-20T21:58:46.000Z",
+   "contents": "I used to love this app, can edit without wifi, easy layout. Literally perfect. I tried to use it recently after an update and it tells me that in order to use the app that advertises itself as free, I have to pay a subscription. Fine. So I’ll use the web browser instead.\n\nOh, now you’re telling me you don’t support a safari browser and I literally need to pay money to not only edit, but view/ download the drafts I’ve been writing for the past few weeks. Utter ridiculousness. Don’t waste your time",
+   "dev_response": null
+  },
+  {
+   "id": "6917021723",
+   "title": "Impressive",
+   "rating": 5,
+   "date": "2021-01-26T21:21:08.000Z",
+   "contents": "It really feels like the desktop version, as sleek, clever and fluid. I’m particularly impressed by how fast the app runs, it makes the experience really intuitive. \n\nThe only problem is that you can’t see your scripts organized in folders, bu I think it will be fixed soon.",
+   "dev_response": "Awesome, folders are coming in early-mid March!"
+  },
+  {
+   "id": "12373664769",
+   "title": "Excellent",
+   "rating": 5,
+   "date": "2025-03-02T15:22:39.000Z",
+   "contents": "Works well and seems stable.",
+   "dev_response": null
+  },
+  {
+   "id": "9094155840",
+   "title": "HORRIBLE EXPERIENCE",
+   "rating": 1,
+   "date": "2022-09-17T15:11:18.000Z",
+   "contents": "Ignore these fake reviews this app cons you into signing don’t waste your time or money",
+   "dev_response": "Hi there, what do we \"con\" you into? This is a cloud service and requires an account to attribute your data – you can use Sign In With Apple with a hidden email and it will work perfectly fine."
+  }
+ ]
+}

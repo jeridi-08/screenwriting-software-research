@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/ca/app/id1614876398?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.5",
+ "totalRatings": "137",
+ "reviews": [
+  {
+   "id": "13633683570",
+   "title": "Keeps crashing on my iPad Pro",
+   "rating": 2,
+   "date": "2026-01-14T20:27:18.000Z",
+   "contents": "I had FD Mobile, and then Final Draft Go and it crashes and glitches all the time. I really wanted to keep using Final Draft, but I am considering switching to something else once this year’s subscription is up.",
+   "dev_response": null
+  },
+  {
+   "id": "14412682066",
+   "title": "Final Draft Mobile Gone",
+   "rating": 1,
+   "date": "2026-08-11T01:29:13.000Z",
+   "contents": "I want to use final draft that I already had on my device and it’s not there anymore. So I searched the App Store and now they have final draft go and you have to pay for it now when I already have paid for final draft on my desktop. The thing that always bothered me about the app in the first place was that it didn’t sync with anything to do with the desktop so you couldn’t write on the go. Maybe this new version is better but I guess I’ll never know. Goodbye final drought.",
+   "dev_response": null
+  },
+  {
+   "id": "13944561962",
+   "title": "Doesn’t work",
+   "rating": 1,
+   "date": "2026-04-11T00:01:26.000Z",
+   "contents": "I can’t even copy paste my script or import it I’m using an iPad… Trully awful the reviews are not lying",
+   "dev_response": null
+  },
+  {
+   "id": "13909353858",
+   "title": "Black screen",
+   "rating": 1,
+   "date": "2026-04-01T04:28:39.000Z",
+   "contents": "Tried to write from a file I’m working on using my Mac, and when I tried to write on both my iPhone and iPad, the screen was black, and I could not read or write in the document.",
+   "dev_response": null
+  },
+  {
+   "id": "13876342972",
+   "title": "Just unusable",
+   "rating": 1,
+   "date": "2026-03-22T20:33:56.000Z",
+   "contents": "This is a terrible app on my IPad Pro. Bringing in fdx files from my Mac, the backgrounds are all black with black text. You have to cut and paste into a new file. Then to make it worse, the mouse/track pad just doesn’t work properly. It won’t select accurately. It’s therefore not useable. This app needs some major help. So disappointing for a professional software that’s great on the computer in 2026 not to have an iPad app that is useable.",
+   "dev_response": null
+  },
+  {
+   "id": "13428858941",
+   "title": "Sign-in issue, no real customer service",
+   "rating": 2,
+   "date": "2025-11-22T18:54:29.000Z",
+   "contents": "I’ve used FD Go for years but there is a Sign-in bug that I’ve had to deal with several times (usually after an update). After seemingly successfully changing the password, I get sent to the sign-in page where it says the password is invalid. Final Draft does not offer any real person in customer service to speak with. The AI bot just sends you in circles.\nI’ve cancelled my subscription and deleted the app. Too bad.",
+   "dev_response": null
+  },
+  {
+   "id": "13040704720",
+   "title": "Piece of garbage.",
+   "rating": 1,
+   "date": "2025-08-20T20:44:07.000Z",
+   "contents": "Downloaded today and deleted the app just now. Ridiculous. Locks up screen forcing you to keep logging in and changing passwords. Trying to mine your data and all possible passwords you use. AND it is so,bad, no different then FD Mobile…can’t number pages, can’t format…can’t do ANYTHING…PIECE. OF. FARBAGE.Scammerama!",
+   "dev_response": null
+  },
+  {
+   "id": "12741905443",
+   "title": "Hard to log in",
+   "rating": 1,
+   "date": "2025-06-06T09:28:58.000Z",
+   "contents": "Why is it always so difficult to sign into this app, and why do I have to keep signing in?  Whenever I need this app, it’s because I'm in a pinch, and it’s an emergency.  Every time I have to go through all these steps and eventually need to reset my main password, and in this case, never gain access. I've been using FD for almost three decades, and I upgraded every time, so it’s disappointing that it’s such a hassle to use this app. Please simplify.",
+   "dev_response": null
+  },
+  {
+   "id": "12503639859",
+   "title": "Unusable",
+   "rating": 1,
+   "date": "2025-04-04T18:47:04.000Z",
+   "contents": "Ever since the new SIGN IN update I am stuck. The app won’t let me sign in and even if it does by some miracle - I am stuck in the account screen with my only option being to LOG OUT. This used to be my go to - now, sadly, it’s unusable. I’ve tried working with customer service but they were unable to fix my problem…cancelling my subscription (if I could give it negative stars I would - completely useless after the update).",
+   "dev_response": "Hi, we did have some issues with our 7.3.0 release that we have now resolved. The update, 7.3.1, will address the above behaviors you described. Please update at your earliest convenience and feel free to reach out to us directly via the help menu and we can assist you in getting back up and running."
+  },
+  {
+   "id": "12455547939",
+   "title": "Unusable",
+   "rating": 1,
+   "date": "2025-03-23T17:43:40.000Z",
+   "contents": "Keeps wanting me to sign in even after I’ve signed in.",
+   "dev_response": "UPDATE: We have released 7.3.1, please update your app at your earliest convenience. Let us know if you have any further questions or issues.\n\nRE: to comment update - Hi Bryan Rieger. Thank you for the update on your FD Go experience. Sorry to hear you are having issues with the Restore Purchase function in the app - we will look into this immediately. Additionally, if you would ever like to discuss any issues you are having with us directly, please feel free to contact us via the app - Gear icon > Help & Feedback > Make a Suggestion.\n\nUPDATE: Hi Bryan Rieger. Thanks for letting us know! We have been hard at work resolving the issue in question. We hope to have a fix release presently. We will update this message when the new release is available."
+  }
+ ]
+}

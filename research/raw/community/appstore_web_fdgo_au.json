@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/au/app/id1614876398?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.4",
+ "totalRatings": "57",
+ "reviews": [
+  {
+   "id": "11764945215",
+   "title": "Final Draft is dropping out.",
+   "rating": 3,
+   "date": "2024-09-26T01:36:17.000Z",
+   "contents": "For a few days now that it keeps dropping out a lot now. It started when the iPad got updated last a few days ago. Can you please check if there’s a glitch in the system? Thank you in advance.",
+   "dev_response": "Hi thraki. We are aware of some crash behavior impacting the app with iOS 18, and working actively to resolve the matter. We hope to have an update that will address these issues very shortly. We will update this comment once it is available. Thanks for your patience in the interim. UPDATE - We have released a new version of the app that should address the issue you are referring to in your initial review. Please try this new version at your earliest convenience.\n"
+  },
+  {
+   "id": "11958361062",
+   "title": "Extremely buggy and haven’t even written anything yet",
+   "rating": 2,
+   "date": "2024-11-17T00:06:49.000Z",
+   "contents": "Can’t log in with Final Draft Mac account, seems there’s two different accounts, but can’t log in with Final Draft Go account either, can’t reset password as that shows an error, can’t restore purchases using the Restore Purchases link, you have to figure out you need to purchase again so it restores the old purchase, think in the end it only worked because they deleted my account so I had to recreate it. Initial impressions before even being able to use the app is that it’s a buggy mess.",
+   "dev_response": null
+  },
+  {
+   "id": "11237867907",
+   "title": "Not a great experience…",
+   "rating": 1,
+   "date": "2024-05-06T10:07:09.000Z",
+   "contents": "No offence to the devs, but I wouldn’t know how to rate this app properly, as it won’t even allow me to cut & paste into it! I opted for the yearly sub (only $15) but it’s still almost half my hourly wage and money down the drain.\n\nSupport is quick and helpful with their suggestions, but after trying several fixes, it still doesn’t work. \n\nI’ve since downloaded WriterDuet, whilst not amazing, at least I can cut & paste large amounts of text into it without any problems. I just need to get cracking, so it will have to do for now.\n\nSo for me, Final Draft Go is kinda pointless at this stage. I’m not really a Mac person, so I’m pretty bummed atm as I was really looking forward to using the app btw iOS devices.",
+   "dev_response": "Hi SummyKim. I'm sorry to hear about your issue with copying and pasting into the app. We'd like to know more about where you are pasting from, and what expectation you would have once the text is pasted into FD Go. Please, if you can, reach out to us directly at feedback@finaldraft.com so we can continue the discussion."
+  },
+  {
+   "id": "12462019665",
+   "title": "Unreliable and not a premium product",
+   "rating": 1,
+   "date": "2025-03-25T09:12:36.000Z",
+   "contents": "App crashes constantly. Copy + Paste from notes or other documents does not work. Login prompt every time I switch between projects or settings. This is far from a premium experience. Please stop charging for an app that is not fully functional. I understand how hard it can be to manage bugs but it’s ridiculous how unusable this app is.",
+   "dev_response": "Hi Naesevla. We did have some issues with our 7.3.0 release that we have now resolved. The update, 7.3.1, will address the above behaviors you described. Please update at your earliest convenience and feel free to reach out to us directly via the help menu and we can assist you in getting back up and running."
+  },
+  {
+   "id": "14700654008",
+   "title": "Going fine",
+   "rating": 5,
+   "date": "2026-10-23T10:28:49.000Z",
+   "contents": "I have been using this for a year or more and have never had a problem. You do need a steady internet connection I think.",
+   "dev_response": null
+  },
+  {
+   "id": "14424780103",
+   "title": "Great App",
+   "rating": 5,
+   "date": "2026-08-14T01:00:13.000Z",
+   "contents": "Does almost everything you want from Final draft. It would be good if it could sync auto with the cloud version. Hopefully in next version.",
+   "dev_response": null
+  },
+  {
+   "id": "12756392110",
+   "title": "Creating screenplay files glitchy",
+   "rating": 2,
+   "date": "2025-06-10T02:04:48.000Z",
+   "contents": "Everytime I create a new file (using my Apple iPad version too), choose screenplay or teleplay or whatever, all I get when I open the newly created file is the turning circle. Nothing changes. Stays like that and I have to force close the app and reopen. I can open existing files but I cannot create new ones.",
+   "dev_response": null
+  },
+  {
+   "id": "13226758684",
+   "title": "Absolute sham, just stick to desktop.",
+   "rating": 1,
+   "date": "2025-10-05T12:34:35.000Z",
+   "contents": "Don’t waste your money and stick to the desktop license instead. \n\nThis app does a really poor job of syncing with files in a cloud service, and will overwrite the cloud file with the one in the app, and it’s not an internet or cloud drive issue either.\n\nIf it wasn’t for the autosave backup folder on my computer, I would’ve lost hours worth of work.\n\nWhy make us pay a subscription on top of a desktop license, if this app is so unstable?",
+   "dev_response": null
+  },
+  {
+   "id": "12049354219",
+   "title": "Logging In",
+   "rating": 1,
+   "date": "2024-12-11T02:07:31.000Z",
+   "contents": "Frustrated that I have to provide an email address after I’ve purchased legitimately. Buggy and wont accept email. Not prime time by any means.",
+   "dev_response": "Hi biggerbrother. We are sorry to hear you are experiencing an issue logging into your account. This is not a widespread issue so it sounds like the problem is something unique to your system or process. If you haven't already, please contact our Tech Support team, they are standing by Monday - Friday from 8:30 am - 5:30 pm PST via live chat at https://www.finaldraft.com/sf/chat-support.php. or by email at https://www.finaldraft.com/contact/contact-technical-support/"
+  },
+  {
+   "id": "14346283201",
+   "title": "Can’t log in",
+   "rating": 1,
+   "date": "2026-07-25T12:35:59.000Z",
+   "contents": "Keep getting an error message. Worked fine yesterday, now it doesn’t.",
+   "dev_response": null
+  }
+ ]
+}

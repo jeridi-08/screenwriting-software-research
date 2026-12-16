@@ -1,0 +1,56 @@
+{
+ "url": "https://apps.apple.com/au/app/id1502887007?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "2.7",
+ "totalRatings": "10",
+ "reviews": [
+  {
+   "id": "9471751196",
+   "title": "Good Software, Bad App",
+   "rating": 2,
+   "date": "2023-01-04T22:53:31.000Z",
+   "contents": "Arc Studio is great but use the desktop version, not the app. You can’t ever access most of the premium features like beat sheets on the app.",
+   "dev_response": null
+  },
+  {
+   "id": "8380667753",
+   "title": "The best screenwriting software",
+   "rating": 5,
+   "date": "2022-02-21T14:04:14.000Z",
+   "contents": "Bar none. 10/10",
+   "dev_response": "Cheers!"
+  },
+  {
+   "id": "11524557686",
+   "title": "Was working now it’s not",
+   "rating": 1,
+   "date": "2024-07-23T06:28:53.000Z",
+   "contents": "The app was working fine now it’s saying error starting app can the developer comment below to see what solution to it to be fixed",
+   "dev_response": null
+  },
+  {
+   "id": "9667152286",
+   "title": "Went broke",
+   "rating": 1,
+   "date": "2023-03-01T09:05:46.000Z",
+   "contents": "Bruh why do I have to pay more to be able to use basic features I already paid you 50 bucks",
+   "dev_response": null
+  },
+  {
+   "id": "12143809465",
+   "title": "Glitchy App for Great Program",
+   "rating": 2,
+   "date": "2025-01-04T13:36:25.000Z",
+   "contents": "Love the desktop app, but the iPhone app glitches a lot.",
+   "dev_response": null
+  },
+  {
+   "id": "8081023174",
+   "title": "what",
+   "rating": 1,
+   "date": "2021-11-30T21:09:10.000Z",
+   "contents": "i couldn’t even get past the terms and service 💀💀💀",
+   "dev_response": "Hi there, what problem did you have at the Terms of Service screen? Please reach out at support@arcstudiopro.com and I'm sure we will be able to get you on board."
+  }
+ ]
+}

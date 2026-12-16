@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/us/app/id6458740044?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "4.2",
+ "totalRatings": "46",
+ "reviews": [
+  {
+   "id": "13289433833",
+   "title": "Loving this compared to Final Draft",
+   "rating": 4,
+   "date": "2025-10-20T03:59:07.000Z",
+   "contents": "Honestly this is great, lightweight without feeling feature anemic. Feels much less clunky than Final Draft and is straightforward to use. I just need something that lets me do proper screenplay from my iPad Pro and this is it. Only found one bug so far… I can get “Advanced - Invisible Elements” to display # Sections in the Preview (from the eye icon), but when I toggle it on in “create PDF” and the parser doesn’t seem to want to incorporate section markers to .pdf print for some reason (nor does it display in the “Create PDF” preview, despite displaying in the eye icon ribbon preview function). If they can fix this, I’d say 5-stars presently. (Maybe add a recency sorting parameter to the auto complete for scene headings to make it actually useful and less actions / key presses)",
+   "dev_response": null
+  },
+  {
+   "id": "13565217691",
+   "title": "Great app but need some updates",
+   "rating": 4,
+   "date": "2025-12-28T15:35:36.000Z",
+   "contents": "Overall, I really like the Beat Script app. It has a lot of great features, and it’s genuinely useful for writing and organizing scripts. That said, there are a few features I wish it had that would make it even stronger.\n\nFirst, I wish it offered more granular note-taking options. Right now, notes apply to the entire script, but it would be incredibly helpful to have notes per paragraph or per section. That way, you could attach specific thoughts, reminders, or revisions directly to the exact part of the script they relate to, which would make organizing ideas and revising much easier.\n\nSecond, I’d love to see a clearer and more visual organization system that shows hierarchy. It would be great to have a way to see how scripts connect to one another—especially for episodic or chapter-based writing. For example, a hierarchy diagram where scripts are visually linked, with arrows showing that one script is the next chapter or episode after another. Something like a left-to-right flow or branching structure would make it much easier to understand how everything fits together at a glance. Even a toggle that lets you switch between viewing episodes individually or as one connected project would be a big improvement.\n\nAnother feature I’d really appreciate is more dedicated metadata sections. Just like there’s a notes section, there should also be a separate logline section and a separate synopsis section. This would allow you to keep your logline and synopsis clearly defined and distinct from general notes, while still having them connected to the script itself. That kind of separation would be especially helpful when pitching or revisiting projects later.\n\nAside from these wishes, the app is solid and very enjoyable to use. With a few additions focused on organization, hierarchy, and project-level clarity, it could easily become a top-tier writing tool.",
+   "dev_response": null
+  },
+  {
+   "id": "12409918052",
+   "title": "Apple doesn’t want you to see this one",
+   "rating": 5,
+   "date": "2025-03-12T00:20:24.000Z",
+   "contents": "Downloaded (beat) on my Mac and was floored. It does everything Highland Pro does but without the awful subscription pricing. When I got to my phone I opened the App Store and searched for it to no avail. Apple has it absolutely *buried* while they (predictably) put up tons of results for subscription apps. Anyway, glad it’s here and glad it’s so good. My need for a phone-based script app is frankly almost nil, but I wanted to pay something to support the developers since the macOS version is free.",
+   "dev_response": null
+  },
+  {
+   "id": "14632518452",
+   "title": "Enjoying it!",
+   "rating": 5,
+   "date": "2026-10-06T00:33:35.000Z",
+   "contents": "Really enjoyed this implementation of fountain editing for scripts. It’s simple but powerful, easy to use, and flexible to keep access on desktop and the phone. I do most edits on the desktop and use the phone for on set reference to Check notes and make small updates.\n\nI’ve been using GitHub to sync the changes, which mostly works. Wonder if other sync options would be implemented in the future, but so far it’s become an indispensable part of my workflow.",
+   "dev_response": null
+  },
+  {
+   "id": "13852524743",
+   "title": "The Best Option",
+   "rating": 5,
+   "date": "2026-03-16T00:01:05.000Z",
+   "contents": "Especially with Final Draft’s new cloud-based nonsense, (beat) is far and away not only the best value, but the only easy cross-device option because I can just store my scripts in iCloud or wherever. The only thing I wish is that you could hide the markup in the iOS and iPadOS versions the way you can in the macOS version. Then it would be 12/10 instead of 11/10.",
+   "dev_response": null
+  },
+  {
+   "id": "12754194796",
+   "title": "This is the one you’re looking for",
+   "rating": 5,
+   "date": "2025-06-09T13:22:57.000Z",
+   "contents": "Insane how long it’s taken for someone to make a GOOD screenwriting app for the iPad/iPhone but finally, at least, someone has! It’s simple, reliable, intuitive, and the developer is responsive and generous. Seriously, save yourself the money and the headache with the other subscription-based apps, and get this one!",
+   "dev_response": null
+  },
+  {
+   "id": "14408612022",
+   "title": "Seriously Good Screenwriting App",
+   "rating": 5,
+   "date": "2026-08-10T00:48:30.000Z",
+   "contents": "This app is absolutely perfect for what I need when I want to draft scripts or outlines on the go. 100% worth the money (seriously). The creator seems based too which is a welcomed bonus (please never sell this app to some soulless entity). Thank you for taking the time to make this app! Hoping you continued success :)",
+   "dev_response": null
+  },
+  {
+   "id": "11276035441",
+   "title": "Finally, a dependable iPad screenwriting app!",
+   "rating": 5,
+   "date": "2024-05-17T08:20:18.000Z",
+   "contents": "As a professional writer, options have been limited for a decent iPad screenwriting app. The big green industry standard has long been buggy and unreliable. Enter Beat. This is lean, fast, and fountain-based, so it doesn't lock you in to a proprietary file format. Well done!",
+   "dev_response": null
+  },
+  {
+   "id": "14053826605",
+   "title": "Wonderful!",
+   "rating": 5,
+   "date": "2026-05-11T20:13:02.000Z",
+   "contents": "It’s simple and intuitive. I prefer it to all the other apps I’ve tried and the price is great. It’s free on Mac as well last I checked, so you can go back and forth as needed.",
+   "dev_response": null
+  },
+  {
+   "id": "11396370424",
+   "title": "Doesn’t work with Google Drive",
+   "rating": 3,
+   "date": "2024-06-18T19:41:28.000Z",
+   "contents": "Works with iCloud Drive but I’m collaborating with non-Apple people. Was hoping it would work with multiple storage services, since the website says it uses your own device storage and accounts (plural), but no, it’s just the one account. Still glad to support an app developer who is making the desktop version free.",
+   "dev_response": null
+  }
+ ]
+}

@@ -8,14 +8,16 @@ Update after every ~10 sources and at the end of each work session. A fresh sess
 |---|---|---|---|---|---|
 | 01 features_fd | **complete** | 245 (T1 192, T2 32, T4 12, T3 9) | 0 (Reddit blocked) | ✓ | 199 feature rows, 210 footnotes | |
 | 02 features_fi | drafting | 166 | – | – | |
-| 03 features_use | not started | 0 | 0 | – | |
+| 03 features_use | research in progress | 0 | 0 (Reddit blocked) | – | |
 | 04 standout_features | not started | 0 | – | – | |
 | 05 screenshot_comparison | not started | 0 | – | – | |
 | 06 opportunities | not started | 0 | 0 | – | |
 
 ## Next step
 
-Task 01 wave 1 running (official sources A/B/C, see research/notes/task01-plan.md). When they return: merge research/notes/task01/sources_*.csv into research/sources.csv, then launch wave 2 (D: T2/T4 reviews & competitor comparisons, ID fd-300..399; E: Reddit last, fd-400..449) targeted at gaps, then draft output/features_fd.md.
+Task 02: writer drafting output/features_fi.md → then mechanical citation check + fresh 10% spot-check → commit on research/02-fade-in-features → merge to main. Task 03: slices J/K/L/M running → merge fragments into research/sources.csv, research/reddit/threads.csv, research/community/reviews.csv, research/reddit/coding.md → writer → verify → branch research/03-community-usefulness-bugs → merge. Then STOP and set Next step to "Start task 04".
+
+(Older:) Task 01 wave 1 running (official sources A/B/C, see research/notes/task01-plan.md). When they return: merge research/notes/task01/sources_*.csv into research/sources.csv, then launch wave 2 (D: T2/T4 reviews & competitor comparisons, ID fd-300..399; E: Reddit last, fd-400..449) targeted at gaps, then draft output/features_fd.md.
 
 ## Session setup (2026-12-16)
 
@@ -55,6 +57,7 @@ Repo initialised 2026-12-16. `main` = original scaffold (commit 8de701e). One br
 
 (newest first: date/time · task · what was done · counts · next)
 
+- 2026-12-16 ~10:35 · 02/03 · research/02-fade-in-features branch created from main (2 research commits). Status check-in sent to user. Task 03 launched per research/notes/task03-plan.md + research/notes/task03/brief-addendum.md: J app-store/review sites (use-001..099), K forums incl. Done Deal Pro/Stage 32/HN/vendor forums (use-100..199), L working-writer voices/Scriptnotes (use-200..279), M T1 bug/fix record FD KB + release notes + Fade In version notes (use-280..349, owns browser). Logs created: research/community/reviews.csv, research/reddit/coding.md.
 - 2026-12-16 ~10:20 · 01 · **Task 01 complete. Checklist passed: 01 ✓.** Spot-check: fresh verifier re-opened stratified random 21/210 footnotes (10%) — 17 supported, 3 partly, 1 partly re-opened, 0 unsupported, no wrong numbers/versions/quotes; all 4 issues fixed (research/notes/task01/spotcheck.md → Coordinator resolution). Absence claims phrased as 'not found in N sources'. Mechanical checks: 210 defs = 210 uses, all IDs in sources.csv task 01, URLs match, quotes ≤25 words, no usernames. Merged research/01-final-draft-features → main.
 - 2026-12-16 ~10:00 · 02/03 · Slice H done (fi-200..240, 41: 21 T2, 14 T3, 6 T4; review aggregators blocked). Task 02 research complete: 166 sources (T1 124, T2 21, T3 15, T4 6). Writer drafting output/features_fi.md. Task 03 plan written (research/notes/task03-plan.md) for non-Reddit community sources. Git: task 02 files stay uncommitted until task 01 merges to main (branch switch would remove features_fd.md mid-read).
 - 2026-12-16 ~09:45 · 01/02 · features_fd.md drafted (199 rows, 210 footnotes; mechanical citation checks pass) and committed on research/01-final-draft-features; fresh verifier re-opening a stratified random 21/210 sample (research/notes/task01/spotcheck.md). Slice G done (fi-100..199, 99 T1; mobile apps retired; v5 Access subscription; no beat board/timeline/relationship features in change log or 97 KB articles). H still running.

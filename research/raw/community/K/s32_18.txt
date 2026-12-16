@@ -1,0 +1,216 @@
+
+ Screenwriting : Moving from Final Draft- Recommendations… 
+You are using an outdated browser. Please upgrade your browser or activate Google Chrome Frame to improve your experience. 
+ Toggle navigation 
+ Lounge 
+ All Lounges 
+ Topic Descriptions 
+ Trending Lounge Discussions 
+ Introduce Yourself 
+ Stage 32 Success Stories 
+ Blog 
+ Jobs 
+ Education
+ Next Level Webinars 
+ Next Level Classes 
+ Certification 
+ Education Bundles 
+ On Stage with RB 
+ Podcasts 
+ Contests 
+ About Stage 32 Education 
+ Certification
+ Script Services
+ The Writers' Room 
+ Pitch Sessions 
+ Online Pitchfests 
+ -->
+ Logline Review 
+ Proofreading 
+ Script Coverage 
+ Script Consulting 
+ Career Development Call 
+ Reel Review 
+ Screenwriting Webinars 
+ Screenwriting Classes 
+ Contests 
+ Conferences -->
+ Success Stories / Testimonials 
+ Frequently Asked Questions 
+ About Screenwriting Services -->
+ Meetups
+ Invite 
+ -->
+ Sign in 
+ Join Stage 32 
+ Lounge 
+ All Lounges 
+ Topic Descriptions 
+ Trending Lounge Discussions 
+ Introduce Yourself 
+ Stage 32 Success Stories 
+ Acting 
+ Animation 
+ Authoring & Playwriting 
+ Cinematography 
+ Composing 
+ Distribution 
+ Filmmaking / Directing 
+ Financing / Crowdfunding 
+ Post-Production 
+ Producing 
+ Screenwriting 
+ Transmedia 
+ Blog 
+ Jobs 
+ Education
+ Webinars 
+ Classes 
+ Labs 
+ Certification 
+ Contests 
+ Certification
+ Script Services
+ The Writers' Room 
+ Pitch Sessions 
+ Script Coverage 
+ Script Consulting 
+ Career Development Call 
+ Reel Review 
+ Logline Review 
+ Proofreading 
+ Screenwriting Webinars 
+ Screenwriting Classes 
+ Screenwriting Contests 
+ Open Writing Assignments 
+ Conferences -->
+ Success Stories / Testimonials 
+ Frequently Asked Questions 
+ About Screenwriting Services -->
+ Contests
+ Invite 
+ -->
+ Home 
+Screenwriting : Moving from Final Draft- Recommendations needed by Angie Baggett 
+ Angie Baggett 
+Director, Screenwriter 
+ posted in
+ Screenwriting 
+   Sign in to subscribe 
+ 7 years ago 
+ Moving from Final Draft- Recommendations needed 
+I have an old Mac with screenplays done on Final Draft, I purchased a PC this time around and am wondering if there is a way to export them to another software program that works on PC and if so which one would you recommend? Thanks! 
+ -->
+ -->
+ -->
+ -->
+Copy the link below to share this page: 
+ Done 
+ 17 
+ 2 
+ 2 people like this
+ Federiko Alerta 
+ Nick Assunto 
+ Eoin O'Sullivan 
+ 4 
+ 4 people like this
+ William Martell 
+ Dan MaxXx 
+ Phil Clarke 
+ CJ Walley 
+ 7 years ago 
+Hi Angie. A lot of screenwriting programs offer the ability to import various formats from .txt to .fdx. If you're happy with FD, that still runs PC. Most software is now platform agnostic and runs in the cloud. 
+I think you should use the free trial period to test a few different platforms and see how they compare to FD and then make your decision. 
+Celtx, WriterDuet, Scrivener, Trelby & Fade In are just a few alternatives. 
+Kind Regards, 
+Eoin 
+ Louis Tete 
+ 7 years ago 
+You can import screenplays in the software "writer duet" and the software is pretty sweet and easy to use. 
+ Anthony Moore 
+ 1 
+ 1 person likes this
+ Dan MaxXx 
+ 7 years ago 
+If you have screenplays that are already in Final Draft for Mac, why not buy a copy for Final Draft for the PC and import them? 
+ Dan MaxXx 
+ 1 
+ 1 person likes this
+ Jim Boston 
+ 7 years ago 
+All current software, Mac or Windows, will import/export FD fdx files or PDF. I have Highland & FD for Mac and FadeIn, WriterDuet, Celtx for Windows . 
+ Vasco Saraiva 
+ 7 years ago 
+I like Scrivener, specially if you may write something other than narrative screenplays, at times. It does import/export .fdx . I also really like Fadein. 
+ Jim Boston 
+ 7 years ago 
+Angie, I've got a Power Mac as well, and it's got Final Draft 6 on it. I use that Mac to bang out screenplays...then I use a flash drive to load the PDF copies Final Draft 6 generates on my Mac onto a Windows PC. 
+I don't have the money (yet) for Final Draft for Windows...but I've got Trelby loaded onto my Windows computer. It's just a question of my going back to my Power Mac to create FDX copies of my FDRs. 
+Wishing all the VERY BEST to you, Angie! 
+ Philip Sedgwick 
+ 7 years ago 
+Pretty much all software will import from Final Draft. I've experimented with many platforms and none do so perfectly. There will be a hiccup or two along the way. So figure you need to give the imported script a pretty good read through. 
+As for software, I strongly recommend Movie Magic Screenwriter - very user friendly and fewer issues that FD, especially when going between Apple and PC. A cheaper viable alternative is Fade In Pro. Solid software and great for the price. 
+A tip for exporting from Final Draft... it's a bit of a pain, but verify that none of your elements are "general." If they are, other platforms may not know how to interpret them. 
+ Jae Sinclair 
+ 7 years ago 
+I use Fade In Pro on my android and mac. You can use it for PC as well. They have a free version as well. 
+ William Martell 
+ 7 years ago 
+Final Draft also works on PC. 
+ Angie Baggett 
+ 7 years ago 
+William- I have to repurchase the PC version, right? 
+ Nick Assunto 
+ 7 years ago 
+I'm pretty fond of WriterDuet. 
+ Craig D Griffiths 
+ 7 years ago 
+Some (I will not say most) can import a PDF or FDX file.
+I have even cut and paste text into Writer Duet and it figured out the formatting just fine. 
+ Frank Blaney 
+ 7 years ago 
+I love Fade In. I have a Mac though. 
+ Allan Turner 
+ 7 years ago 
+can you not just get final draft for your pc? That's what I use on mine and can share files with my Mac using friends. 
+ Brian Walsh 
+ 1 
+ 1 person likes this
+ Doug Nelson 
+ 7 years ago 
+Just download the pc version of FD on your new computer. Save your files in FD format if you haven't already. Then deactivate the license on the mac version and use it to license the pc version and it should all work. You don't need to repurchase anything if you're using the same edition of FD 
+ Kyle Williamson 
+ 7 years ago 
+I actually enjoy Trebly...it is free but has tons of features and as with most all others can save as PDF 
+ Doug Nelson 
+ 1 
+ 1 person likes this
+ Brian Shell 
+ 7 years ago 
+My advice only: Stick with FD and just transfer it to your PC - update the license - it's free. 
+ Other topics in Screenwriting:
+ Check out Trending Discussions 
+ Go Back 
+ Register / Log In 
+ Email address 
+ Register 
+ Join 
+ Members sign in here 
+ “Stage 32 is A Global Powerhouse
+ Combining Entertainment And Tech” — Forbes 
+ The Stage 32 Team 
+ Mission Statement 
+ Stage 32 Press 
+ Advertise on Stage 32 
+ Teach with Stage 32 
+ Need Help? 
+ Terms of Use 
+ DMCA Notice 
+ Privacy Policy 
+ Contact Us 
+ Stage 32 Mobile App 
+ NEW Stage 32 Store 
+©2011 - 2026 Stage 32 
+ Invite Your Creative Friends to Stage 32 
+
