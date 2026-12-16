@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/us/app/id1237820649?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.2",
+ "totalRatings": "84",
+ "reviews": [
+  {
+   "id": "11766913559",
+   "title": "iPad App is great, but unstable and unreliable",
+   "rating": 3,
+   "date": "2024-09-26T14:53:03.000Z",
+   "contents": "The tool is amazing! It has a bunch of great formatting tools that will make writing fast and easy. There’s also a plethora of templates for different types of writing. Ex: novels, screenplays, graphic novels, etc.\n\nWhere this app fails is pasting from an external file like Google Docs. I have the first few episodes of my graphic novel written up, but I am having a really hard time trying to paste them into this app. The performance is just not that great.",
+   "dev_response": "Hi there, thank you for letting us know about this! While we cannot guarantee formatting will always be one-to-one when importing or pasting content into the app, we absolutely want to assist you with this and improve your experience. Would you mind sending us a screen-recording of what you're seeing on your end to help@writerduet.com? That way, we can try replicating your experience on our end and troubleshoot further. Thank you!"
+  },
+  {
+   "id": "13824598567",
+   "title": "I love the product but am dissatisfied with the app",
+   "rating": 2,
+   "date": "2026-03-07T21:52:32.000Z",
+   "contents": "Writer duet (on my computer) is great and it is a very fair price for the yearly price but I am disappointed by the app. On my computer using a browser writer duet works great but this app on my phone is not good. It does not update my scripts so if I use my computer to write and come on my app later to work on the go it doesn’t update to the cloud version. I just finished writing a 14 page short film script and went to review it on my phone to shortlist and it didn’t update so my phone only shows 6 pages of the script. This issues, on the book I am writing, caused me to lose work in the past. I don’t use the phone app anymore because it is unreliable but this is extremely frustrating because I am paying for a service and not getting the full benefit. Please fix this issue and I will change my review, thank you.",
+   "dev_response": "Thank you for taking the time to share your feedback! Syncing issues between devices typically indicate a caching problem. If you log into a private/incognito browser window and all your work looks up to date there, can you go back to your regular browser/app on all of your devices and fully log out via Help > Logout? Logging out will clear your local cache and let you sign back into a fresh instance of the app. If you're still having trouble, please email us at help@writerduet.com from the email on your WriterDuet account and we'd be happy to assist further!"
+  },
+  {
+   "id": "12756016607",
+   "title": "Don’t use this app!",
+   "rating": 1,
+   "date": "2025-06-09T23:32:28.000Z",
+   "contents": "I was about a third of the way through a screenplay on the Writer Duet app and then I stopped working on it because I couldn’t figure out where to take the story. While my story languished in cyberspace I lost the email address associated with my Writer Duet account. It was a Comcast email address. That’s a separate story in itself but the bottom line is because I couldn’t use the old email address Writer Duet is refusing to let me access my writing project. They insist the only solution is to reinstate the old address which is impossible to do with Comcast. I’ve offered to send the Writer Duet staff a photo of my drivers license to prove my identity and they won’t accept that. So I guess all the hours I spent on the screenplay was a waste. I’m sure it’s a rare problem but the way they’re refusing to help should scare people away from putting their writing projects at risk on this app.",
+   "dev_response": null
+  },
+  {
+   "id": "13000155904",
+   "title": "Love the app",
+   "rating": 4,
+   "date": "2025-08-10T19:38:57.000Z",
+   "contents": "I started writing with WriterDuet. But there are some issues that I see with the app. That can affect someone’s writing.\n\nLike for one, when I copy something from another document that I have my story idea in. And I want to paste it within the app on either iPad or iPhone. The app, either a glitches, and then adds extra lines, or B kicks you straight out of the app and adds extra mind that you cannot delete once you exit the app to restart.\n\nIn my opinion, that’s just the biggest issue. Because it’s gonna slow us down, especially for trying to write a script.",
+   "dev_response": "Thank you for taking the time to share your feedback! This definitely sounds strange.\n\nCan you try logging into a private/incognito browser window to see if this copy/paste issue persists for you there? If not, and if all your work looks up to date there, can you go back to the app on all of your devices and fully log out via Menu > Help > Logout? Logging out will clear your local cache and let you sign back into a fresh instance of the app, hopefully resolving this issue going forward.\n\nIf you're still having trouble, please email us at help@writerduet.com from the email on your WriterDuet account and we'd be happy to assist further!"
+  },
+  {
+   "id": "13001231637",
+   "title": "Missing 1 essential tool",
+   "rating": 4,
+   "date": "2025-08-11T02:47:39.000Z",
+   "contents": "I love the app. It works great on my iPhone in a pinch. I mostly use on my iPad and I love it so much. Writing is seamless for me. However there is one key feature that’s available on the desktop version that’s not available on the iOS version, and that’s the ability to drag and drop the cards. I hate having to cut and paste cards between sequences or if I need to rearrange scenes seamlessly. If you provided the ability to tap/click and drag the cards on iPhone and iPad, I’d never need my desktop again.",
+   "dev_response": "Thank you for taking the time to provide your feedback! Unfortunately, cards currently are not expandable, editable, or moveable on mobile/tablet devices.\r\n\r\n\nThat said, we absolutely understand why being able to use cards to rearrange scenes on your iPhone/iPad is valuable to your workflow and have passed this along to our development team to consider when making improvements to the app. While they can't guarantee a specific timeline on when this will be an available option, it's on their radar.\r\n\r\n\nWe appreciate your patience and understanding!"
+  },
+  {
+   "id": "13878728420",
+   "title": "Great on desktop, but...",
+   "rating": 2,
+   "date": "2026-03-23T14:42:33.000Z",
+   "contents": "The desktop app for Mac and the browser version on Safari are great, but the iPhone app and mobile browser versions are terrible. They are super laggy, they don't update like they supposed to, when you tap on a place where you want the cursor to go, the app jumps to a completely different place in the script, sometimes several pages down...so now you gotta scroll up and try to find where you were putting the cursor, etc. The mobile app and browser versions are almost unusable, which is a shame.",
+   "dev_response": "Thank you for taking the time to provide your feedback! It sounds like your script is caching an old version of a line that no longer exists, so the app is getting confused about what page the cursor should be on or what text to enter. Could you try logging into a private or incognito browser window (usually found under your browser's File menu) to see if the same issue reproduces for you there? If things are working in the private/incognito browser and all of your work looks up to date, go back to the mobile app and log out. Logging out will clear your local cache and let you sign back in to a fresh instance of the app! Log back into your account and things should be resolved. If you're still having trouble after taking those steps, would you mind emailing us at help@writerduet.com from the email on your WriterDuet account so we can troubleshoot this further?"
+  },
+  {
+   "id": "12928400229",
+   "title": "Buggy but useable",
+   "rating": 3,
+   "date": "2025-07-23T22:35:24.000Z",
+   "contents": "The iPad app is buggy. If they could get it running as smoothly as the desktop version it’d be 5 stars easily. The biggest, and most tedious, thing is that if I scroll down (for example) ten pages to edit a scene, the moment I click on the text I want to edit, the app will jump me 2-3 pages away from where I want to be. This will happen two to three times before it works properly.",
+   "dev_response": "Thank you for taking the time to provide your feedback! It sounds like your script is caching an old version of a line that no longer exists, so the app is getting confused about what page the cursor should be on or what text to enter.\n\nCould you try logging into a private or incognito browser window (usually found under your browser's File menu) to see if the same issue reproduces for you there? If things are working in the private/incognito browser and all of your work looks up to date, go back to the mobile app and log out. Logging out will clear your local cache and let you sign back in to a fresh instance of the app! Log back into your account and things should be resolved.\n\nIf you're still having trouble after taking those steps, would you mind emailing us at help@writerduet.com from the email on your WriterDuet account so we can troubleshoot this further?"
+  },
+  {
+   "id": "14132913260",
+   "title": "I mean it’s alright but…",
+   "rating": 4,
+   "date": "2026-06-01T22:14:22.000Z",
+   "contents": "It’s a good app but I wish there was like a search bar so we can type the part that we wanna go back to instead of scrolling. Also it does get pretty laggy like when we scroll and tap at a sentence it lags a bit and it breaks my screen for a second, is there anything you could do to prevent it?",
+   "dev_response": "Thank you for notifying us of these issues! So we can better assist you, please message us at help@writerduet.com from the email on your WriterDuet account. We look forward to hearing from you so we can get this resolved for you ASAP!"
+  },
+  {
+   "id": "12632456943",
+   "title": "Network",
+   "rating": 4,
+   "date": "2025-05-08T08:55:01.000Z",
+   "contents": "The app is great, but on iPhone the word correcting needs to be corrected. When I write words and I delete them in the iPhone keyboard it shows that it is still written. And also make the WriterDuet work in offline, I had my files that I wanted to import but i DIDNT have internet so I couldn’t make the import and export work for offline.",
+   "dev_response": "Hi Alexandre, thank you for taking the time to provide your feedback! Would you mind sending us a screen-recording of the word correcting issue you're hitting? This will help us determine if we're able to replicate your experience and implement a fix.\n\nUnfortunately, importing/exporting do require an internet connection. That said, once you've imported the file and have it open on your phone, you can disconnect and write offline. For more details on writing offline, check out this article here: https://www.writerduet.com/article/234-write-offline"
+  },
+  {
+   "id": "13607429807",
+   "title": "Good, not perfect",
+   "rating": 4,
+   "date": "2026-01-08T01:26:03.000Z",
+   "contents": "Writing a screenplay, it has made it 1000 times easier to focus on the story rather than formatting. So grateful. It’s not perfect. On iPad at least. But I’ve been able to print it in the exact format as it shows in writer duet. I choose this over final draft pro anytime. It puts it to full shame. Thank you. I never write reviews",
+   "dev_response": null
+  }
+ ]
+}

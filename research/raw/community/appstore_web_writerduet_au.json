@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/au/app/id1237820649?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "2.6",
+ "totalRatings": "5",
+ "reviews": [
+  {
+   "id": "6110995729",
+   "title": "Needs on-device functionality",
+   "rating": 4,
+   "date": "2020-06-23T05:53:19.000Z",
+   "contents": "This is certainly the best app that I have used, particularly for doing documentaries with the multi-column format.\nBut for those of us who have slow internet connections, the reactivity to commands can be both inordinately time consuming and fraught with inadvertent error, particularly if doing a cut-and-paste.\nSo a version that works fully remotely, with on-device save, would be much better, even although it will obviously be a larger app.",
+   "dev_response": null
+  },
+  {
+   "id": "12449794694",
+   "title": "Best all rounder",
+   "rating": 5,
+   "date": "2025-03-22T09:31:46.000Z",
+   "contents": "Great intuitive interface, many functions for notes and collaboration. My new favourite free screenwriting software",
+   "dev_response": null
+  },
+  {
+   "id": "12145606203",
+   "title": "Not acceptable",
+   "rating": 1,
+   "date": "2025-01-04T22:52:42.000Z",
+   "contents": "My 50,000 word screenplay that I have been working on for months was just suddenly removed and deleted from my account this morning. Really not happy.",
+   "dev_response": null
+  },
+  {
+   "id": "3919578389",
+   "title": "Great, but needs an update",
+   "rating": 4,
+   "date": "2019-03-24T05:46:54.000Z",
+   "contents": "App is great and functions really well, love the cross device compatibility and cloud syncing. Would be nice though to have an update that formats it to the newer devices (e.g IPhone XS and iPad Pro)",
+   "dev_response": null
+  },
+  {
+   "id": "11524607156",
+   "title": "Great app for beginners",
+   "rating": 5,
+   "date": "2024-07-23T06:50:41.000Z",
+   "contents": "It took me a moment to figure out how to work it at first, but quickly figured it out and was able to write my script swiftly! This app fills in all the fiddly settings for you, and made writing my script way faster than it otherwise would have been. Thank you, Writer Duet!",
+   "dev_response": null
+  },
+  {
+   "id": "3905625683",
+   "title": "Amazing",
+   "rating": 5,
+   "date": "2019-03-20T23:03:28.000Z",
+   "contents": "An amazing app (including the website). Makes writing scripts so much easier. My friend and I have been using it a lot for a project... awesome!",
+   "dev_response": null
+  },
+  {
+   "id": "11524613013",
+   "title": "So helpful",
+   "rating": 5,
+   "date": "2024-07-23T06:53:14.000Z",
+   "contents": "I use this all of the time, amazing for my scripts and super helpful for media work.",
+   "dev_response": null
+  },
+  {
+   "id": "7201446320",
+   "title": "Can’t go past my email login",
+   "rating": 1,
+   "date": "2021-04-09T09:49:01.000Z",
+   "contents": "I love the web version that I’m paying a subscription for, but I can’t use this product on my iPad. The app won’t let me use any functions or see my account. Would love if I could see my work or at least use the app.",
+   "dev_response": null
+  },
+  {
+   "id": "2393479618",
+   "title": "Great App",
+   "rating": 5,
+   "date": "2018-04-07T07:23:33.000Z",
+   "contents": "Makes writing easier than using a browser to access my WD account. WD is the best Screenplay app I have ever used.",
+   "dev_response": null
+  },
+  {
+   "id": "11505327038",
+   "title": "Great app",
+   "rating": 5,
+   "date": "2024-07-18T01:02:13.000Z",
+   "contents": "Works really well for script writing and it was useful for my media arts work",
+   "dev_response": null
+  }
+ ]
+}

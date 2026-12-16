@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/gb/app/id1217359226?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "4.2",
+ "totalRatings": "5",
+ "reviews": [
+  {
+   "id": "12763917342",
+   "title": "Keyboard toolbar disappears",
+   "rating": 4,
+   "date": "2025-06-12T01:00:34.000Z",
+   "contents": "This is a great app and has proved invaluable for scripting a graphic novel I’m producing. However, there is one niggle I must mention—that is, the keyboard toolbar just randomly disappears for no apparent reason, meaning I have to close and reopen the app or go into the settings and switch it off and on again to get it back. I use the shortcuts on the toolbar often so it’s a bit of a pain having to go through this process several times a session. Maybe a bug fix is needed. Otherwise, I’m loving it.",
+   "dev_response": null
+  },
+  {
+   "id": "14498207281",
+   "title": "Forget Final Draft",
+   "rating": 5,
+   "date": "2026-09-01T15:14:33.000Z",
+   "contents": "Slugline is amazing. For its small price compared to some other apps, Slugline does the job exceedingly well. The auto-formatting features work as they should, and there are lots of settings to make Slugline your own. (I also love the edition of the 👁️ button. Great touch.) Honestly, I don’t know why I didn’t use this sooner, because it’s the best app I’ve ever used. If you’re thinking of purchasing software like Fade In or Final Draft, think again. I have been writing on my iPad and it works amazing. I have read some reviews saying it crashes a lot, but it doesn’t for me. Great value for money. Would recommend.",
+   "dev_response": null
+  },
+  {
+   "id": "14660772607",
+   "title": "DELETING WORDS",
+   "rating": 4,
+   "date": "2026-10-13T07:40:59.000Z",
+   "contents": "great app but please can you fix the bug where words i’ve written disappears please !",
+   "dev_response": null
+  },
+  {
+   "id": "2516647840",
+   "title": "Brilliant. Don’t use another screenwriting app",
+   "rating": 4,
+   "date": "2018-05-07T15:46:03.000Z",
+   "contents": "Update - still crashing every ten minutes (on iPhone X)\n\nFountain is the best, simplest, most cross-platform approach to screenwriting, and Slugline takes things to another level. It’s simple, minimal and lets you get in with thinking creatively. \n\nAll it’s missing, for me, is a means to rearrange scenes in the outline mode (essential!) and a search box in the documents picker.",
+   "dev_response": "Hi zennington, \n\nThanks for the kind words! We're very sorry for the crashing. We just posted an update (1.1.1) to fix exactly the kinds of issues you were experiencing, and so far we haven't had any crash reports from that version. \n\nPlease let us know through the support link above if you have any issues after updating!"
+  },
+  {
+   "id": "14810769891",
+   "title": "Would love Duo support",
+   "rating": 3,
+   "date": "2026-11-20T01:37:04.000Z",
+   "contents": "Great script writing on the Mac, really awkward trying to use on the Duo. Would be a perfect little script review device.",
+   "dev_response": null
+  },
+  {
+   "id": "6309791865",
+   "title": "Gave me what I needed to finish a script!",
+   "rating": 5,
+   "date": "2020-08-12T09:56:21.000Z",
+   "contents": "I have slugline on mac, but my issue was commitment to a project. I would never find time to sit at my desktop and work. But now I won’t have to! Writing on my phone felt unconventional, but quickly allowed me to work whenever and wherever. I can say that I have enjoyed using the interface and previewing my script as I go, and have had no issues booting the app. If you’re a fast phone-typer then you will love this application for all your screenplay needs!",
+   "dev_response": null
+  },
+  {
+   "id": "9149135148",
+   "title": "Excellent app!",
+   "rating": 5,
+   "date": "2022-10-04T04:29:42.000Z",
+   "contents": "Great app, it does everything I could wish for in a screenwriting app. I've tried all the apps available on iOS, and I think this is the best one, all the other ones are a buggy nightmare.\n\nI see that this one has low ratings because people complain about bugs, but I think the developers might've fixed them in recent updates, because it's been working just fine for me.\n\nSo I figured this app deserves a good review and a good rating.\n\nThank you guys for building it! I really hope you keep improving and updating it, a good screenwriting app on an iPad would be extremely valuable, and you guys are quite a bit ahead of all the other alternatives.",
+   "dev_response": null
+  },
+  {
+   "id": "3373635951",
+   "title": "Problematic",
+   "rating": 1,
+   "date": "2018-11-02T21:06:16.000Z",
+   "contents": "I've had Slugline on the Mac for years and quite like it in principle. Though it still won't let you easily drag around scenes which has been promised for ages.\nBought the iOS version thinking it would be useful for editing scripts on iCloud. No such luck. The iOS app creates a folder on the iPad which for me never appears on the Mac or even iCloud on the Web. All suggestions from tech support failed to work so they suggested  I use Dropbox instead.\nI don't use Dropbox. This should work as promised. For me it doesn't. Wish I'd saved my money.",
+   "dev_response": null
+  },
+  {
+   "id": "6381067181",
+   "title": "Wish it were stable...",
+   "rating": 3,
+   "date": "2020-08-31T15:58:51.000Z",
+   "contents": "...because I like everything about this app, including compatibility with Highland files. Minimalist and does everything I want so well. Unfortunately, it continues to be unstable, crashing several times an hour. Sometimes I lose all changes, sometimes not. For me, in my workflow, it’s unreliable and I have stopped using it.",
+   "dev_response": null
+  },
+  {
+   "id": "5487483577",
+   "title": "Buggy and not safe",
+   "rating": 2,
+   "date": "2020-02-04T15:59:22.000Z",
+   "contents": "Shame. I really wanted to like this app. First impressions were certainly very positive. First issue is that it crashes every time I open it. Every time. This may go some way to explain how I just lost everything I wrote on my commute.\nI emailed the developers a week ago about a different issue but never got a reply. It makes me wonder if this app still is under active development as the latest update is from quite a while ago.",
+   "dev_response": null
+  }
+ ]
+}

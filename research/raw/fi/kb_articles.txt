@@ -1,0 +1,626 @@
+### KB 4: Where can I download the free demo version?  (Created on 2017-11-24 13:23; Last updated on 2012-03-10 20:09)
+You can download the free demo version of Fade In Professional Screenwriting Software from the Fade In website.  Click on Download, and scroll down to your operating system.
+
+### KB 8: Registering the full version  (Created on 2017-11-24 13:23; Last updated on 2018-06-19 17:30)
+If you purchased the full version of Fade In Professional Screenwriting Software and it requires you to enter your username and registration key, you'll find that information in the email sent to you after purchasing.
+You can enter your username and registration key under Help > Register.
+Be sure that you download and install the full version from your personalized download link (also provided to you via email). You cannot enter your registration information in the free downloadable demo.
+(Mac users may want to make sure that there isn't an extra copy of the demo version floating around. You can search for it in Finder by searching for Applications named "Fade In".)
+...
+If you find that you are unable to to enter your username and registration key, it's possible that you have inadvertently downloaded the demo version. Please make sure you've downloaded the full version from your personalized download link.
+Also please make sure you've entered your username and registration key exactly as given in the email. Copying and pasting from the email may help ensure this. If, for instance, the registration does not match a valid format/pattern, the Register button will remain grayed out:
+[img: Register dialog]
+
+### KB 9: Getting the full version  (Created on 2017-11-24 13:23; Last updated on 2022-11-07 21:18)
+To get the full version of Fade In Professional Screenwriting Software, you'll need to buy it.
+One way you can do that is from the Buy Now link on the Fade In website. Once you've purchased the software, you will receive your username, registration key, and personalized download link by email.
+
+### KB 10: What's the difference between the full version and the demo?  (Created on 2017-11-24 13:23; Last updated on 2020-11-12 07:58)
+The free downloadable demo offers the same functionality as the full version, aside of realtime collaboration. It will also pop up an occasional purchase reminder after 10 pages, and includes a watermark on print/PDF output.
+
+### KB 11: Syncing/exporting to cloud storage  (Created on 2017-11-24 13:23; Last updated on 2019-05-08 15:28)
+To export a document from your device to a cloud storage service, first ensure that you are properly authenticated (logged into) the service. Then tap the ... button next to the document name in the list, and select Export to <Service> from the menu.
+
+### KB 12: Buying for Mac from the App Store vs. directly from the website  (Created on 2017-11-24 13:23; Last updated on 2021-02-11 05:25)
+It's the same application in terms of features and functionality. Here are the differences between buying Fade In Professional Screenwriting Software for Mac directly from http://www.fadeinpro.com and buying it from the App Store:
+Both the website version and the App Store version feature easy, integrated updating.
+However, the App Store version may be updated less often. This is because, during times of heavy development, new builds of Fade In have been released more frequently. Since Apple's application approval process can take a number of days, the latest will be submitted to the App Store once it has been out long enough. Then, once the approval process is complete, it will be available on the App Store. (And if the decision has to be made to replace a build waiting for approval with an updated build, it will move it to the end of the queue and reset the waiting time.)
+If you purchase from the App Store, you will get the full version of Fade In Professional Screenwriting Software for Mac only, linked to your Apple ID. If you purchase directly from the website, you will receive a registration key for the full version enabling you to use it on Mac, Windows, and Linux. Apple does not currently provide a way to transfer App Store purchases to non-App Store purchases and vice-versa.
+Please note that there are some minor functional differences between the App Store and non-App Store versions due to Apple's sandboxing restrictions for App Store programs. Any such differences should not currently affect the overall capabilities of the application, but may occasionally require additional steps to manually select a file or folder, etc.
+The price on the App Store may also vary from non-App Store price on the website due to Apple's pricing structure.
+
+### KB 13: Does the mobile version support revisions?  (Created on 2017-11-24 13:23; Last updated on 2025-10-10 06:39)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+The mobile version does not currently have a revision mode, but support for revisions is on the list of things to be added.
+It should, however, preserve revisions and the current revision level.
+
+### KB 14: What parameters are available to customize an element style?  (Created on 2017-11-24 13:23; Last updated on 2022-01-28 23:29)
+The following aspects of an element style can be customized under Format > Element Styles > Modify Element Style, whether it is a built-in or custom element:
+Name
+Font
+Uppercase
+Left/right/first-line indentation
+Space before (in terms of lines)
+Line spacing
+Alignment/justification
+Column
+Keep with next
+Page break before
+Act break
+Base element (that the element style is derived from)
+Element to change to upon typing the Tab key before/after a line
+Element to change to upon typing the Enter key
+Once you've set up elements, etc., the way you want, you may also save a template to be used for new documents using: File > Templates > Save as Template
+
+### KB 15: Is there a ruler like Word or Final Draft?  (Created on 2017-11-24 13:23; Last updated on 2012-04-26 03:54)
+To show the ruler for a single line, you can use Format > Adjust Line Length.  The ruler will automatically show for any element that has an adjusted line length.
+Alternately, you can choose Preferences > User Interface > Always show ruler.
+
+### KB 16: Dictionaries for additional languages  (Created on 2017-11-24 13:23; Last updated on 2020-07-06 17:12)
+Fade In Professional Screenwriting Software is compatible with many third-party dictionaries, including French, Italian, Spanish, German, Russian, and many, many more.  Links to these can be found on the Download page at http://www.fadeinpro.com. Click on Extras.
+To install additional language dictionaries for Fade In Professional Screenwriting Software, download the appropriate file(s) from one of the listed sites. You may need to extract/unzip the package: what you want are both .dic and .aff files for any given language.
+From an open document in the application, select Document > Check Spelling, and from the language choice drop-down, selected Install/remove.
+Click the Install button, and select the dictionary (.dic) file that you want to install. (Repeat for multiple languages, if desired.)
+Note that some dictionaries are distributed in the .oxt Open Office Extension format. In order to open these, just rename to .zip, and open as you would a zip archive to find the .dic and .aff dictionary files.
+
+### KB 17: Installing additional templates  (Created on 2017-11-24 13:23; Last updated on 2012-04-26 04:16)
+Additional templates for screenplay, stage plays, and other documents can be download from the Download page at http://www.fadeinpro.com.  Click on Extras.
+To install additional templates, extract/unzip the .fadein.template files in the package to your computer.
+Start the application, and select File > Templates > Manage Templates.
+Click the Install button, and select the template that you want to install. (Repeat for multiple templates, if desired.)
+
+### KB 21: How to change the template of a document  (Created on 2017-11-24 13:23; Last updated on 2012-08-02 07:09)
+You can easily change the underlying template of a document from the built-in screenplay template to, for instance, stage play.
+With your script open, select File > Templates > Apply Template and choose from one of the built-in or installed templates.
+Please see this article for information about installing additional templates.
+
+### KB 24: How to create a header or footer  (Created on 2017-11-24 13:23; Last updated on 2015-03-06 16:01)
+To create a page header or page footer, use Document > Header and Footer.
+In the format field, use # for the page number, * for the current revision color, and @ for the current date.  You can also insert any other arbitrary text.
+For instance, the page number format "* revisions  @  Page #." will result in something like: "White revisions  08/26/12  Page 1." (depending on the default date format).
+You can also use the field placeholders {Title}, {Subtitle}, {Writtenby}, {PageRevision} (or {PageRev}), {Revision}, {Page}, and {Pages} as well as date formatting such as {yy-mm-dd}, {d-m-yyyy}, or {mmm. d, yyyy}.
+
+### KB 26: Why are Fade In Mobile's page numbers approximate?  (Created on 2017-11-24 13:23; Last updated on 2025-10-10 09:31)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+Fade In Mobile's page numbers are approximate/estimated.  The option to display them is currently marked "Experimental" as of version 1.2.395.
+The reason for this is that the mobile version is specifically designed to be able to display screenplay-type formatting on any device, regardless of the font size, pixel dimensions, or aspect ratio.
+Fade In Mobile attempts to estimate the approximate page number based on the current position and page size of the document (which defaults to 8.5" x 11", or US Letter, and can be changed in the desktop application).  Depending on the device, display font size, orientation, and density of text compared to a standard baseline screenplay, the estimation may be more or less accurate.  For instance, an iPhone in portrait (vertical) orientation may report a lower page count then an iPad in landscape (horizontal).
+Estimated page numbers are primarily useful for those users who wish to have an approximate idea of where a particular scene, etc. is in the screenplay in terms of pages.  If in any case they are too inaccurate to use for a particular document or configuration, they can be turned off in the settings.
+
+### KB 27: Shortcut keys  (Created on 2017-11-24 13:23; Last updated on 2020-03-25 14:45)
+A list of default shortcut keys can be found under Help > Fade In Help > Shortcut Keys.
+The default set of shortcut keys can be edited under Preferences > User Interface > Shortcut Keys.
+
+### KB 29: Why is my script a different length than in Final Draft?  (Created on 2017-11-24 13:23; Last updated on 2021-02-09 23:29)
+When importing a Final Draft screenplay into Fade In, the resulting page count may be different. There are several reasons this can happen:
+Margins and indents - Final Draft tends to push things a little closer to the edges of the page and element indentation is generally set so that more text fits per line. If you want to mirror Final Draft's measurements a little more closely, you can use the Final Draft screenplay template available from the Download page. (Although generally Fade In will properly use the metrics of the FDX file when importing it.)
+Line spacing - The Final Draft file may have line spacing set to "Tight" or "Very Tight" line spacing. Under Fade In, that can be adjusted under Document > Page Layout > Line spacing.
+Courier Final Draft - Screenplays are written using a 12-point Courier font (i.e., a "Pica" or 10-pitch typewriter font measuring 10 characters per inch). Note that Courier Final Draft is not 10 characters per inch — in Final Draft it is, for some reason, slightly more. Fade In respects the 10 characters per inch metric for screenplay formatting, which may result in some words being bumped to the next line.
+Page metrics - Final Draft's actual page layout does not always reflect the math of the page metrics. That is, it has some idiosyncratic behavior that will give slightly different layout results depending on the content, and it's up to a third-party application to try to figure out what these internal rules are. Final Draft document layout can even vary noticeably between different Final Draft versions.
+Printer settings - From version to version of Final Draft, printer settings may affect the layout and pagination (and therefore length) of a Final Draft document differently. In Fade In, printer settings have nothing to do with document layout.
+(Also make sure that when you're looking at Final Draft measurements using the ruler that they accurate represent the actual element settings. Depending on the zoom level, etc., Final Draft's ruler seems to sometimes show the wrong indentation.)
+
+### KB 33: Differences between the Mac App Store and non-App Store versions  (Created on 2017-11-24 13:23; Last updated on 2025-04-05 15:55)
+Some small differences exist between the Mac App Store version and the non-App Store version of Fade In Professional Screenwriting Software.
+The Mac App Store version does not require a registration key. Instead it uses a receipt generated by the Mac App Store.
+The Mac App Store version can only be used on macOS.
+Certain differences are due to "sandboxing" restrictions and limitations that Apple places on the functionality of Mac App Store programs:
+The Mac App Store version saves autosave backup files in the folder /User/<username>/Library/Containers/com.generalcoffee.fadein/Data/Library/Application Support/Fade In/autosave instead of /User/<username>/Library/Application Support/Fade In/autosave.
+Installing a user dictionary on the Mac App Store version requires the user to select both the .dic file and the accompanying .aff file (whereas the non-App Store version selects the .aff file automatically).
+
+### KB 35: How do I print (or make a PDF) from the mobile app?  (Created on 2017-11-24 13:23; Last updated on 2025-10-10 06:39)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+Fade In Mobile does not currently include any built-in capability for printing or PDF generation.
+The best way to print is to export to Dropbox, open the script in the desktop version, and print or create a PDF from there.
+
+### KB 37: Alternative methods for generating PDFs  (Created on 2017-11-24 13:23; Last updated on 2022-02-10 23:28)
+If for whatever reason you're unsatisfied with the built-in PDF exporter (File > Create PDF), there are a number of other methods you can use to output to PDF.
+Windows
+On Windows, there are a number of both freeware and commercial "PDF printers", which are essentially virtual printers that appear in the device list under File > Print, but output instead to a PDF file.
+As of Windows 10, the system print dialog has introduced the capability to produce a PDF file directly.
+Mac
+On Mac, PDF output is available from the system print dialog.
+Linux
+Most Linux distributions have the capability to print to PDF as well (or to PostScript, which can be converted to PDF using ps2pdf).
+
+### KB 40: Full screen mode  (Created on 2017-11-24 13:23; Last updated on 2022-10-25 14:37)
+To change to full-screen mode, or to change back from it (i.e., to have the application in a smaller, movable and resizable window), select View > Full Screen from the menu.
+Note that in full-screen mode, the application will occupy the entire screen area. Some system interface components, such as menu bars and task bars/docks, may be temporarily hidden in this mode, and require the mouse to be moved to the top or bottom of the screen to reveal them.
+
+### KB 43: How to type accents and symbols  (Created on 2017-11-24 13:23; Last updated on 2025-11-20 18:36)
+Typing accents and symbols depends on the platform you're using. For more information see here: http://sites.psu.edu/symbolcodes/
+Windows
+On Windows 11, the shortcut Windows key + . (period) will bring up the "Emoji and more" popup, where you can select the symbols category for punctuation and more.
+You can also use Windows' system Character Map utility and select the accented characters to copy and paste into your Fade In document.
+Alternately, you can use predefined key combinations such as Ctrl+' then the E key to type "é", or you can type character codes directly using Alt+0nnn, where nnn is the numeric code (typed on the number pad) as per http://sites.psu.edu/symbolcodes/windows/codealt/.
+See Microsoft's Keyboard Shortcuts For International Characters for more details. (Note that not all key combinations may be supported by Fade In, and/or some combinations may conflict with default or user-defined shortcut keys.)
+Mac
+Holding down a regular letter key will bring up a list of any accented variations on that letter.
+You can also use the Keyboard and Character Viewer from Language & Text preferences to find the accented characters you want. You can alternately type the characters directly using the Option+ key combination for a particular character. Note that some accents are produced using a two-keystroke combination. For instance, to type an "ñ", you would first type Option+N (to indicate a tilde ("~"), then N again.  To type "õ", you would type Option+N, then O.To type "é", first type Option+E (for "´"), then E. More combinations are here: http://sites.psu.edu/symbolcodes/mac/codemac/
+Linux
+Depending on your distribution, you may have a character map or equivalent utility, that you can use to find and copy/paste the desired characters into your Fade In document. Depending on your keyboard layout, you may be able to use some Windows-style predefined key combinations, as indicated above, and/or you may be able to use Compose key (sometimes called AltGr) combinations as described here.
+
+### KB 44: Can Fade In open Final Draft screenplays?  (Created on 2017-11-24 13:23; Last updated on 2013-07-25 18:21)
+Fade In Professional Screenwriting Software can open a wide range of documents format, including Final Draft.
+Final Draft version 8 (.fdx) documents can be imported and exported very easily, and most standard formatting aspects are retained.
+Final Draft version 7 and earlier (.fdr) documents can be imported only but not exported.  Some additional reformatting may be necessary in Fade In after importing an .fdr document in order to correct misidentified elements, etc.  Margins, indentation, and other element styling is not retained.  (Unfortunately .fdr is an outdated, proprietary format, and Final Draft provides no support or information to third parties attempting to work with those files.)
+
+### KB 45: Can Fade In open Movie Magic Screenwriter screenplays?  (Created on 2017-11-24 13:23; Last updated on 2020-04-29 07:17)
+Fade In Professional Screenwriting Software cannot, currently, open Movie Magic Screenwriter (.mmsw) documents directly. Unfortunately .mmsw is a closed, proprietary format and the makers of Movie Magic Screenwriter provide no information or support for third-party software attempting to work with that format.
+Currently the best method for importing from Movie Magic Screenwriter is to export from MMS in a format such as rich text format (RTF) or formatted/unformatted text, then import that file into Fade In.
+
+### KB 50: Does Fade In Support right-to-left text?  (Created on 2017-11-24 13:23; Last updated on 2014-03-16 15:49)
+Currently it does not, but it is hopefully something that can be added in a future update.
+
+### KB 51: Importing Microsoft Word documents to Fade In  (Created on 2017-11-24 13:23; Last updated on 2026-09-16 06:44)
+You can import Microsoft Word .docx documents to Fade In using File > Import > Microsoft Word (.docx). (Note that Fade In does not support importing older Word .doc-format documents.)
+You can also export from Word as RTF or formatted/unformatted text and import from those to Fade In. It may be helpful to try various export/import formats to see what yields the best results for a given document.
+More or less reformatting may be required depending on the format of the original document. (Format > Quick Reformat can be helpful for this.)
+
+### KB 53: Keeping documents when upgrading from Fade In Mobile Free to Fade In Mobile  (Created on 2017-11-24 13:23; Last updated on 2025-10-10 06:35)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+Here are the (detailed) instructions for transferring your documents from Fade In Mobile Free to the paid version of Fade In Mobile:
+1. Sign up for a Dropbox account (http://www.dropbox.com) if you haven’t already.
+2. Tap the Dropbox icon in Fade In Mobile Free to connect to your Dropbox account.
+3. Tap the arrow beside your screenplay in Fade In Mobile Free to export to your Dropbox account.
+4. Verify (either at http://www.dropbox.com, or on your computer if you have the Dropbox client installed) that your screenplay has been exported to the “Fade In” subfolder of your Dropbox folder.
+5. Install Fade In Mobile (paid version) on your device, and connect it to your Dropbox account as in #2.
+6. Tab the Dropbox icon to get a list of your Fade In documents. You should see your screenplay(s) there. Tap one to import it to Fade In Mobile on your device.
+Once you’ve verified that things are transferred correctly to Fade In Mobile, you can delete the free version.
+
+### KB 55: Dual dialogue  (Created on 2017-11-24 13:23; Last updated on 2025-11-05 01:21)
+To format dialogue by two characters as dual dialogue (i.e., simultaneously spoken), simply select/place the insertion point on the first character element and select Format >  Dual Dialogue.
+For example:
+BOB
+I am saying this.
+ALICE
+I am saying something else.
+By placing the cursor on "BOB" and selecting Dual Dialogue, it will change things to:
+BOB                  ALICE
+I am saying this.     I am saying something else.
+
+### KB 60: I bought Fade In for my Mac. Can I use it on my Windows computer, and vice-versa?  (Created on 2017-11-24 13:23; Last updated on 2015-03-02 15:10)
+Yes, you can use the same download and registration information on both.
+(Note that this applies to the website download version only. If you purchase through The Mac App Store, it is tied to your Apple ID and usable only on your Mac computers.)
+
+### KB 61: Can Fade In be used for other types of scripts such as stage plays, radio plays, etc.?  (Created on 2017-11-24 13:23; Last updated on 2015-03-02 15:10)
+Yes, Fade In comes with basic templates for a number of formats including screenplays, teleplays, and stage plays. Other formats including radio plays and multimedia scripts are available for download.
+All templates are highly customizable.
+
+### KB 62: Transferring documents to and from Fade In Mobile  (Created on 2017-11-24 13:23; Last updated on 2025-10-10 06:35)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+The first method for transferring .fadein documents to and from Fade In Mobile is via a supported cloud service, such as Dropbox, Google Drive, OneDrive, or iCloud (on iOS).
+You'll need to select the relevant service from the menu, authorize Fade In Mobile to access it, then browse to the document you'd like to import and tap the filename.
+To export a file, you can long-press the name in Fade In Mobile's document list (or tap the three dots to the right).
+Fade In Mobile will give an indication of the status of a document, whether the Fade In Mobile version is newer or the source version is newer (i.e., if it's been modified since it was imported or last exported).
+Android
+You can also access files in the user storage of your device using "Device Storage" as the source, the same way you would use a cloud service.
+iOS
+You can also access files via the "Files" interface of your device by selecting iCloud as the source. (iCloud and Files share the same interface.)
+
+### KB 63: Problems adding Dropbox account to Fade In Mobile  (Created on 2017-11-24 13:23; Last updated on 2025-10-10 09:32)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+If you get a blank screen when trying to authorize Fade In Mobile for your Dropbox account, try scrolling the window to the right a little: what you're looking at is actually Dropbox's secure webpage, but in some cases it seems to be rendered at full-size, and the content is appearing off-screen on smaller devices.
+
+### KB 69: Creating a Character List or List of Locations  (Created on 2017-11-24 13:23; Last updated on 2015-05-04 18:31)
+For some purposes, you may need to create a list of characters or locations to appear before page 1 of the script.
+The easiest way to do this is to switch to the title page (Document > Title Page) and add the required page(s) after the title page, where they'll appear before the script itself.
+
+### KB 73: Printing a page range or selection  (Created on 2017-11-24 13:23; Last updated on 2022-05-30 21:39)
+When you choose File > Print, you will see Fade In's own Print dialog, which allows you to specify a variety of screenplay-specific output options, including revision colors, pages only for a certain character or scene, and others including the desired page range(s).
+The page range is where you can specify screenplay page numbers such as 100A and A101B, which normally a print dialog wouldn't be able to handle because (a) the system print dialog generally accepts only simply integer numbers such as 100 and 101, and (b) the system print dialog has no idea about screenplay structure in order to construct a range out of something like "4A, 5-10B".
+Once you select OK in Fade In's Print dialog, you'll see the system print dialog (i.e., the familiar one that appears when printing a document from most application).
+You should not change the page range in the system print dialog. If you are, for instance, specifying the range "4A, 5-10B", Fade In will determine how many pages that is and report that to the system printing subsystem. (Let's say in this example that amounts to 9 pages in total.) The system print dialog will, depending on your system and settings, show either "All pages" or "1-9" as the range to be printed. This is fine; all the system knows is that the application is sending it 9 pages to print, and it's going to print all of them.
+
+### KB 75: What is the difference between Create PDF and other PDF generation methods?  (Created on 2017-11-24 13:23; Last updated on 2015-07-25 02:19)
+In addition to Fade In's built in File > Create PDF functionality, there may be other ways to create PDF files from the Print dialog, such as OS X's built-in PDF generation capability, PDF virtual "printers" on Windows, and PostScript conversion (or PDF output) on Linux.
+For the most part, layout and metrics should be the same between the two, but there are a couple of differences:
+1. PDFs created with the built-in Create PDF functionality tend to be noticeably smaller. As an example, one 120-page screenplay results in a 222 KB PDF file using Create PDF, while the same screenplay, output to PDF on OS X using the Print dialog and its Save as PDF option, is 1.5 MB. (This is just one example. File sizes/differences will vary.)
+2. Most of the time it won't be an issue, but it's worth noting that the built-in Create PDF functionality has more limited font behavior. The reason for this is that Create PDF uses exactly what fonts are explicitly specified in the document. Sometimes, however, especially when mixing languages/character sets, a particular font may not contain the specific glyph(s) in question. What happens in this case is that the system will generally substitute that glyph from a different font — but Fade In won't actually know it's doing that. So when Fade In goes to output the PDF using Create PDF, it tries to output that character from the font it thinks it's using. When a PDF viewer then goes to display that PDF, it does not find the missing glyph and typically shows a placeholder (like an empty square). "Printing" to PDF, on the other hand, generally uses the system's same font substitution that is used for onscreen display.
+(The way to guard against #2 when using Create PDF is to explicitly specify the font. So, for instance, if you're pasting in some Chinese text to an English-language document, also select that Chinese text and specify using Format Fonta font that contains the required Chinese characters.)
+Some additional information on this topic is here:
+http://www.fadeinpro.com/kb/content/1/34/en/unicode-pdf-output.html
+and here:
+http://www.fadeinpro.com/kb/content/1/37/en/alternative-methods-for-generating-pdfs.html
+
+### KB 79: What is the refund policy?  (Created on 2017-11-24 13:23; Last updated on 2026-09-02 03:47)
+Obviously the hope is that you'll be totally satisfied with the software, and every effort will be made to address any issue or difficulty you're encountering.
+If, however, you require a refund, purchases made directly through the Fade In Professional Screenwriting Software website can generally be refunded the same way the purchase was originally handled, through the third-party payment processor via the original method of payment, within 14 days of purchase.
+In such a case, the registration information for that copy of the software will be cancelled and the personalized download link for the software will be deauthorized. It will no longer be possible to download, register, or update that copy of the software.
+Purchases made through the Mac App Store, the iTunes App Store, Google Play, the Amazon App Store, or any other third party vendor are subject to their respective refund policies. You will need to contact their customer support in order to inquire about the terms and conditions for a refund. (These stores generally do not allow individual developers access to transaction information, so Fade In cannot issue a refund on their behalf.)
+Note that with regard to Fade In Access, both the monthly and annual subscriptions include a 7-day trial period, during which if you cancel your subscription you will not be charged.
+
+### KB 82: Adding a word to the spell checking dictionary  (Created on 2017-11-24 13:23; Last updated on 2023-01-24 16:46)
+To add a word to the dictionary for the current document, right-click on the underlined word (i.e., what the application thinks is misspelled) and select Learn.
+To add a word to the global dictionary for the entire application, i.e., for all documents, hold down the Alt/Option or Shift key and right-click on the underlined word, then select Learn Globally.
+
+### KB 83: How to use templates in other page/paper sizes  (Created on 2017-11-24 13:23; Last updated on 2016-02-10 21:26)
+By default, included templates are US Letter size. But what you can do is select the new page/paper size under Document > Page Layout, then File > Templates > Save as Template as something like “Template Name (A4)” (or whatever you’d like, really).
+You can also choose the option to automatically install the newly saved template when saving.
+Then you can use select that template from File > Templates > New from Template, or even set it as the default startup document under Preferences  > General.
+
+### KB 85: Export to Movie Magic Scheduling or Movie Magic Budgeting  (Created on 2017-11-24 13:23; Last updated on 2016-04-02 16:28)
+Currently it is not possible to export directly to Movie Magic Scheduling or Movie Magic Budgeting. Normally that would be done using Movie Magic's Scheduling Export (.sex) file format, but as that is a closed, proprietary format, and Movie Magic (the company) has not provided any information on how to work with it, Fade In is not able to export to it at the moment.
+
+### KB 86: Creating a title page  (Created on 2017-11-24 13:23; Last updated on 2021-01-25 17:05)
+A title page is like a little “sub-document” within your screenplay document. It just isn’t visible all the time. You can switch to it to view it, edit it, etc. using Document > Title Page > Show Title Page.
+Title pages can also have various parts of the text (title, author, etc.) bookmarked so that they can be found when adding placeholders to a header/footer, or when automatically generating the metadata for various output formats such as PDF.
+The title page is always saved as part of your document. You can choose to include it or not when printing or creating a PDF.
+(When editing the title page, Fade In will display a "Title Page" indicator at the top of the page. This is part of the output when printing/PDFing.)
+
+### KB 87: How to cheat or adjust page and line length  (Created on 2017-11-24 13:23; Last updated on 2020-04-29 07:12)
+There are a number of things that you can do to adjust (or cheat) page and line length.
+1. Use Format > Adjust Line Length and either adjust individual line(s) or automatically adjust all lines within a certain threshold to pull up words that just bump down to the next line. This will have the affect of removing some lines that just have a single word on them.
+2. Use Page Layout > Element Spacing to adjust the spacing between elements. Tightening that spacing a little is fairly unnoticeable.
+3. Use Page Layout > Line Spacing to adjust line spacing overall. Tightening line spacing can be more noticeable and is probably the most visually conspicuous method of “cheating” to shorten a script.
+4. Use Page Layout > Margins to make a (small) adjustment to the page margins.
+
+### KB 91: How to use Fade In on a Chromebook  (Created on 2017-11-24 13:23; Last updated on 2025-12-02 17:33)
+Although Fade In does not currently run directly on Chrome OS, there several ways to run Fade In on a Chromebook at the moment. (Chrome OS is essentially an operating system where the Chrome web browser functions as the user interface, and applications run as web pages.)
+Intel-compatible Chromebooks can run the Linux version of Fade In if you are able to run the Linux operating system on your Chromebook.  Note that running Fade In for Linux on ARM-based Chromebooks is not currently supported. Please see this article.
+You can also use Fade In Access in a browser on any device, including a Chromebook.
+(As an an alternate method, it may also be possible to use Crossover or Wine to run the Windows version of Fade In.)
+
+### KB 93: Creating a custom template  (Created on 2017-11-24 13:23; Last updated on 2016-12-06 17:21)
+It's easy to create a custom template with your own setup, including element styles, customized autocompletions for Scene Intros, Scene Times, Character Extensions, etc., and even default document text.
+Just create a new document and customize it the way you would like. Then, choose File > Templates > Save as Template to save the file as a new template (as a .fadein.template file instead of just a .fadein file).
+You'll be given the option to automatically install the newly saved template for use with Fade In. (Otherwise, templates have to be installed under File > Templates > Manage Templates before you can use them.)
+You can even set the new template, once installed, as the default template for new documents under Preferences > General.
+
+### KB 94: Does Fade In include a grammar checker?  (Created on 2017-11-24 13:23; Last updated on 2017-03-01 17:32)
+While Fade In includes both live and on-demand spell-checking (with additional third-party dictionaries available in many languages) it In does not currently have a grammar checker.
+One reason for this is that screenplay grammar tends to break a lot of the rules of "proper grammar", and would therefore get flagged by any standard grammar-checking algorithm as being incorrect. (And additionally, every language would need its own screenplay-specific grammar checker.)
+
+### KB 95: Why is my PDF file not being imported?  (Created on 2017-11-24 13:23; Last updated on 2025-07-19 14:18)
+Because of how the PDF format is designed, it can be difficult for applications to extract its content in a structured and accurate manner. Adding to this difficulty is the fact that software that creates PDFs can write the internal data in an almost unlimited number of complicated ways.
+When editing software tries to import the structure of a PDF document, it is somewhat constrained in that the PDF format specifies only what text looks like, and where it is on the page. It does not specify what that text actually is, in terms of formal style or purpose, nor does it even necessarily place things on the page in a linear or consistent order.
+PDF documents also are by design difficult to edit because nothing is ever deleted from them: even tools that are able to modify/edit documents can only do so by adding new information. The old information — text, images, structure, etc. — is still retained within the file. And it can get to be a bit of a mess in there.
+Additionally, some PDFs are produced by scanning a printed copy. Scanned PDFs are generally just comprised of images of the text rather than the text itself. (Unless during the scanning process the additional step of OCR — Optical Character Recognition — was taken to add an separate, invisible layer of actual text reflecting the contents of the images of text.)
+Fade In is, however, able to import a wide range of PDF screenplays. But often, depending on the source of the original PDF, more or less cleanup may be required.
+(There may still be a few instances where things don't work perfectly. In those cases, what you may have to/be able to do is select the text from a PDF viewer and paste it into Fade In. With that method, however, a certain amount of reformatting is almost guaranteed.)
+
+### KB 97: What internet port(s) does Fade In use?  (Created on 2017-11-24 13:23; Last updated on 2020-04-29 07:07)
+Fade In uses standard web browser ports to contact the server for updates, etc.
+It uses port 2200 for realtime collaboration.
+
+### KB 101: Third-party tutorials  (Created on 2017-12-07 05:10; Last updated on 2023-12-21 06:38)
+Fade In includes in-program help under Help > Fade In Help. Additionally, a number of tutorials have been created by third parties. At the time of this writing, they can be found at:
+Roland Stroud - PDF tutorials
+Writer's Territory by Bela Lampert - video tutorials
+Beginner's Guide to Fade In - video tutorial
+Fade In Survival Guide by Moviola - video tutorials
+Script Coordinator - video tutorials (geared toward stage production)
+(Please note that these tutorial materials are not produced by Fade In, and the creators of the materials are not officially affiliated with Fade In.)
+
+### KB 102: Why is (cont'd) after dialog lowercase when in Final Draft it is (CONT'D)?  (Created on 2017-12-31 20:34; Last updated on 2025-12-03 07:23)
+Interesting story:
+First of all, the reason Final Draft does it that way seems to be that since it adds it as part of the Character element (i.e., after the character name, as if you'd typed it) then it has to necessarily assume the same formatting as the Character element. Since the Characer element is typically all-caps, the (CONT'D) text has to be, too.
+So it's really a what's-easiest-for-the-software explanation.
+Note that it didn't used to be this way. Before screenwriting software, it used to be a separate line below the character name, like:
+CHARACTER
+(continuing)
+And here is where I have more
+to say...
+But that's a little harder for software to do automatically.
+Fade in attempts to split the difference. Because it automatically adds the (cont'd) in a different manner, it's not required to retain the same formatting as the Character element style and therefore doesn't need to be forced to uppercase. The result is intended to be more discreet and unintrusive than the all-caps (CONT'D).
+At any rate, if you'd like to change it, you can easily do so under Document > More and Continued.
+
+### KB 108: Installing the full version  (Created on 2018-07-06 22:51; Last updated on 2022-11-07 21:19)
+(The following applies to users who purchased the full version from the website.)
+1. At purchase time, you received an email with your username, registration key, and personalized download link. Make sure you've downloaded the full version installer from your personalized download link. (Please note that the free downloadable demo page explicitly says for paid users not to download the demo. Use your personalized download link instead.)
+2. Install the full version of the software on your computer.
+3. Once you've installed the full version, open it and select the Help menu, then Register.
+4. In the Register window, enter your username and registration key, then click the Register button.
+5. You should receive a message that your copy of Fade In has been successfully registered. If you do not, please double-check to make sure that your username and registration key have been entered exactly as given in the email, including all capitalization, punctuation, etc. Copying and pasting may help to ensure this.
+For additional installation information, please see:
+Installing on Windows
+Installing on Mac
+Installing on Linux
+
+### KB 117: How does realtime collaboration work?  (Created on 2018-12-27 19:07; Last updated on 2019-05-08 15:22)
+Fade In Professional Screenwriting Software offers session-based real-time collaboration.
+What that means is that two or more collaborators can share an editing session where they can work on the same document, see what other collaborators are doing, and communicate using the in-application chat system.
+One user — let's call them User #1 — will choose Collaborate > Start Collaboration. Fade In will connect to the collaboration server and start a collaboration session. It will give User #1 a session ID to provide to any other collaborator(s), whether by email or instant message or any other means.
+User #2 will then, having received that session ID, enter it under Collaborate > Join Collaboration.
+Both users will then be working in the same document. While each will be prompted to save the local copy of the collaboration session document, any changes made in their copy will be sent to the other(s), and vice versa.
+Note that Fade In by design does not save a persistent copy of your work on any sort of proprietary cloud server, and collaboration sessions are — as the name says — for that session only: once all users leave the session, it is ended.
+
+### KB 120: Unable to type in a mobile document  (Created on 2019-03-29 04:41; Last updated on 2025-10-10 06:36)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+If you are unable to type in a mobile document (i.e., you type but nothing appears), please tap on an existing line of the document to ensure that the insertion point is there.
+For instance, in a new mobile document, the first line is "FADE IN:". If you tap after that and hit Enter, you will begin a new line.
+(There is a currently a grayed-out, non-editable box that appears at the end of a mobile document. This is a known issue.)
+
+### KB 121: Are updates free?  (Created on 2019-04-25 15:35; Last updated on 2021-02-10 17:04)
+All Fade In current version updates are free.
+But really, all Fade In updates and upgrades, since it was introduced, have been free.
+And there is no plan to charge for any future updates or upgrades*.
+*In the interest of total transparency, it is not impossible that at some point in the future, due to currently unforeseen circumstances, it may be necessary to charge, for instance, a fractional price for a major upgrade. But at this point there are no plans to do so, and it's not anticipated that at any point there will be.
+
+### KB 122: Syncing using a cloud storage service  (Created on 2019-05-08 15:14; Last updated on 2025-10-10 06:38)
+You can sync your work to a cloud storage service for access from, for instance, another computer, your mobile device, etc.
+On your computer, generally you can use either the web interface for the cloud service or a synced folder. Any changes made in the folder automatically synced with the online/cloud version. For Dropbox or Google Drive (or OneDrive on Mac) you'll need to install the additional client software from the respective website to have it do this. When using the web interface for a service, you'll need to manually to sync a file, usually by dragging it from your computer into the web browser window (or vice versa).
+For more information on both locally synced folders and web interfaces for each cloud services, please see:
+Dropbox: www.dropbox.com
+Google Drive: drive.google.com
+OneDrive: onedrive.live.com
+
+### KB 123: Methods of collaborating  (Created on 2019-05-08 15:21; Last updated on 2026-11-29 20:53)
+There are various ways you can collaborate using Fade In.
+The easiest and most robust way is to use Fade In Access, Fade In's optional service for cloud storage, online editing, and more, which allows you to share documents with other Fade In users, to be worked on either separately or at the same time.
+What is Fade In Access?
+Please note that when opening  documents from Fade In Access using the desktop version of Fade In Professional Screenwriting Software, it does not automatically and continually sync with the cloud version in the same way as using Fade In Access in a browser. While you can open and work on shared documents, if you are going to be working on the same document(s) at the same time as others, or from multiple devices simultaneously, it is recommended that you do so using Fade In Access directly.
+Other than Fade In Access, the old tried-and-true method is to work independently on separate copies of the screenplay and have one collaborator be responsible for combining the work. The Document > Compare to Previous function to find changes between versions can be very useful for this.
+You can also save a common copy in a shared folder on a cloud service, such as Dropbox, Google Drive, or OneDrive and give each collaborator access to that folder or copy. (Although this has the disadvantage that changes made at the same time to the same copy may conflict.)
+Syncing using a cloud storage service
+A third method is for one or more collaborators to work together in real time using Fade In's collaboration function. In that case, one user starts a collaboration session and invites one or more other users to join. Collaborators can then work independently on their own locally copy, and any changes they make are propagated to the other participants in the collaboration session.
+(Note: Legacy realtime collaboration has been deprecated with the introduction of Fade In Access, which provides for much better collaboration functionality. You can still use legacy realtime collaboration, but it must be turned on under Preferences > Editing.)
+How does realtime collaboration work?
+Finally, depending on the situation, some collaborators have used Google Docs as a method of collaborating, writing in Fountain format and importing into Fade In, which can readily open Fountain files.
+
+### KB 124: How do I log into a cloud storage service in Fade In Mobile?  (Created on 2019-05-08 15:34; Last updated on 2025-10-10 06:39)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+First you'll need to select the desired cloud storage service — Dropbox, Google Drive, or OneDrive — from the main menu.
+You'll then find yourself on the file browsing screen for that service. Normally if you haven't authenticated/logged in yet, you'll be prompted to do so. If not, tap the Account button to forget any current login.
+You'll be prompted to log in through the service's own login page. This is where you'll enter your username/email and password for the service. Note that Fade In Mobile does not see this page, or any of the information stored on it. It is only for the service to give access to Fade In Mobile.
+Note that Fade In Mobile currently works only with .fadein files. Any other type of file can be easily converted using the desktop software.
+
+### KB 127: What format(s) can Fade In Mobile open?  (Created on 2019-06-19 15:53; Last updated on 2025-10-10 06:40)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+Fade In Mobile works with Fade In (.fadein) files.
+To convert from other formats — including but not limited to Final Draft, Fountain, PDF, Rich Text Format, plain text, etc. — you can use the desktop version of Fade In (even the free demo version).
+
+### KB 129: Can I disable checking for updates?  (Created on 2019-08-09 05:44; Last updated on 2019-08-11 08:11)
+Some users may feel that the reminders that an updated version is available to download may be more frequent than is desired.
+Fade In really tries not to overwhelm with frequent updates. It lets a given update sit on the server for a while after it's been uploaded before Fade In prompts the user to download. That way, especially when multiple updates are released in relatively quick succession, users are not notified every time that a new one is available.
+On the other hand, there are occasionally updates that provide significantly improved features, functionality, and stability.  In those cases, it's of greater importance that the updates are distributed to users as efficiently as possible.
+The current approach is intended to try to balance a reasonable frequency of updates with making sure that everyone is running the best version of the software possible.
+
+### KB 132: Does Fade In have a dark mode?  (Created on 2019-10-04 17:02; Last updated on 2020-04-29 07:03)
+You can set custom page colors (including dark mode) under Preferences > User Interface > Custom Page Colors.
+Then, you can easily toggle custom page colors on and off using View > Custom Page Colors.
+
+### KB 133: Does Fade In Mobile come with the desktop version?  (Created on 2019-10-28 15:23; Last updated on 2025-10-10 06:45)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+Fade In Mobile is a separate $4.95 app from either the iOS App Store (for iPhone/iPad) or Google Play (for Android).
+Unfortunately neither Apple nor Google allows developers to bundle app store purchases with separate products bought outside the app store.
+
+### KB 138: Installing additional fonts  (Created on 2020-01-13 05:15; Last updated on 2020-01-13 05:15)
+Please see here.
+
+### KB 140: Installing additional dictionaries  (Created on 2020-01-13 05:24; Last updated on 2020-01-13 05:24)
+Please see here.
+
+### KB 141: Does Fade In have a "Track Changes" feature?  (Created on 2020-02-17 18:09; Last updated on 2020-02-17 18:09)
+Fade In is, like other professional screenwriting software, designed to produce output with industry standard markup for revisions, indicating changes between drafts through page colors, markers for changed lines/sections, etc.
+Normally you will turn on revisions by setting the current revision level under Production > Revisions. The default revision level is white pages, i.e., no revisions. Setting the revision level to a higher level/color will result in revisions being marked with the selected mark in the margin (by default an asterisk, "*").
+You can also use Document > Compare to Previous to create a separate document showing differences between two documents by highlighting additions and deletions.
+
+### KB 142: Missing punctuation after text or Fountain import  (Created on 2020-04-01 21:08; Last updated on 2020-04-29 07:28)
+If some punctuation is wrong/mixed up — particularly things like quotation marks such as “...” and ‘...’ — when importing from a text or Fountain file, please check the encoding of your original text-format file.
+The best encoding for import to Fade In is UTF-8. Older encodings, such as Western (Mac OS Roman), Windows-1252, or ISO 8859-1 may result in some punctuation, etc. being imported incorrectly.
+
+### KB 143: Enterprise deployment/installation  (Created on 2020-04-29 07:00; Last updated on 2020-04-29 07:00)
+(Please note that this article refers only to deployment/installation in an enterprise setup. For licensing information, please contact Fade In directly.)
+Windows
+Installation on Windows currently uses an executable installer. The installer can be executed from a script, and has a number of switches that can be supplied on the command line, such as: /SILENT (or /VERYSILENT) and /SUPPRESSMESSAGEBOXES.
+Further information about these and other command-line options can be found here.
+Mac
+The Mac package is distributed as a .dmg, and can be mounted from a custom installation script. The application simply needs to be copied to the Applications folder.
+Linux
+Multiple options are available for Linux installation, including .deb, .rpm, and basic .tar.gz distribution.
+
+### KB 144: Can I install Fade In on more than one computer?  (Created on 2020-05-08 16:55; Last updated on 2020-08-06 00:07)
+Your individual license allows you to install Fade In on multiple computers that you personally own and use.
+For multiple users, each user requires their own license.
+For larger numbers of users for organizations, etc., please contact us.
+
+### KB 147: Does Fade In charge tax when I buy it?  (Created on 2020-06-19 17:29; Last updated on 2020-06-19 17:29)
+Fade In purchases are handled by several different third-party payment processors, including FastSpring, Apple, and Google. Each of these payment processors has their own guidelines and practices for collecting and remitting tax to the relevant tax authorities.
+Please see:
+FastSpring tax information
+Apple tax information
+Google tax information
+
+### KB 148: Does Fade In Mobile sync automatically?  (Created on 2020-06-22 18:27; Last updated on 2025-10-10 06:46)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+By design, Fade In Mobile will require you to tap Update To/From... in order to sync with one of the supported cloud storage services such as Dropbox, Google Drive, iCloud, Google Drive, etc. This is is the document has been changed on either the device or the cloud storage service.
+If the document has been changed on both the device and the cloud storage service, it will be necessary to manually Import or Export to overwrite one of the copies.
+All of this is designed and intended to prevent inadvertently overwriting a working copy due to any sort of problem on mobile.
+
+### KB 150: Does the mobile version save automatically?  (Created on 2020-07-26 20:52; Last updated on 2025-10-10 06:46)
+(Please note: This entry refers to an older version of Fade In Mobile, which is no longer available.)
+Fade In Mobile will automatically save any changes to the currently open document when you close the document and return to the main document selection screen.
+It will also periodically save timestamped backups, accessible from the Recover menu from the main document selection screen.
+
+### KB 153: Why are Fade In's left/right margins 1.25"/1.25"?  (Created on 2020-12-27 17:53; Last updated on 2025-12-03 07:13)
+Why are Fade In's margins 1.25" on both the right and left, when other screenwriting software defaults to 1.5" on the left and 1" on the right?
+Because those older measurements were common when screenplays were distributed  as physical copies: photocopied onto three-hole-punched paper, one-sided, and bound on the left with brass brads.
+Now, however, very few screenplays are printed for distribution. They are almost exclusively sent as PDFs and read on iPads, computers, e-readers, etc. A PDF generated with other software will appear off-center with too much space on the left in that case.
+Fade In, on the other hand, is modern software designed with modern needs in mind, and it will produce perfectly centered PDFs for reading. (And, really, 1.25" is easily enough margin to accommodate binding such as brass brads should that be required.)
+If you really want to shift things over in Fade In, though, you can: under Document > Page Setup just change the left and right margins from 1.25"/1.25" to 1.5"/1.0".
+
+### KB 154: How to send a document to someone to read  (Created on 2021-01-11 16:53; Last updated on 2026-08-15 07:31)
+Normally when sending a screenplay or other document to someone to read, it is done as a PDF (Portable Document Format), and sent as an email attachment.
+(Note that this is different from sending a .fadein file to another Fade In user in order for them to be able to work on/edit it.)
+To send a PDF copy to someone:
+Create a PDF using either File > Create PDF or File > Print > PDF. This will create a  file in the folder on your computer where you specify.
+Attach that PDF file as an attachment to an email to the recipient.
+To send a .fadein document to someone:
+Normally you wouldn't be sending the actual .fadein document to someone, unless they will be editing it/making changes to the document using Fade In on their computer.
+In case you need to do that, though, you will need to attach the .fadein document itself as a file attachment by selecting it from where it's saved on your computer when composing an email.
+Fade in Access:
+If you are a Fade In Access subscriber, you can use sharing to publish a PDF version of your document. This enables you to make sure the available version of the PDF is always up-to-date (without sending out an updated copy), and also allows you to control whether the reader can download, copy, or print the document.
+
+### KB 156: Enter and Tab key behavior  (Created on 2021-02-25 06:24; Last updated on 2021-02-25 06:24)
+You can customize the default behavior of the Enter and/or Tab key for a given element style under Format > Element Styles > Modify Element Style.
+For instance, if you want pressing Enter after a Dialogue element to always go to a new Character element, you can change the Enter key setting for the Dialogue element style to "Character".
+You can do the same thing for the Tab key, noting that there are different behaviors for whether you press Tab at the start of the current line (Tab key before) or at the end of the line, after any existing text (Tab key after).
+
+### KB 159: Additional Table Read voices  (Created on 2021-03-22 20:57; Last updated on 2021-03-22 20:57)
+The virtual table read function under Document > Table Read uses the voices installed on your system for its built-in speech functionality.  (These are different on Windows, Mac, and Linux — Fade In keeps track of what voices are selected on which operating system.)
+The method for installing additional voices depends on what operating system you're using.
+Windows
+You can install additional text-to-speech languages under Windows Settings. Click Start then select Settings, then type "voices" in Settings search. It will show you the settings page for managing installed voices.
+Install a new Text-to-Speech language in Windows
+Mac
+You can install additional languages by opening System Preferences from the Apple menu. The actual location of speech settings changes slightly between macOS versions. In macOS 11 (Big Sur) it can be found under Accessibility > Spoken Content. From the "System Voice" dropdown, select Customize to access the list of available/downloadable voices.
+Change the voice your Mac uses to speak text
+Linux
+Fade In currently uses the espeak-ng speech synthesis package.
+espeak-ng - Voice and Language Files
+espeak-ng - MBROLA Voices
+
+### KB 160: Unwanted autocorrections  (Created on 2021-03-27 16:06; Last updated on 2021-03-29 10:11)
+Sometimes, due to interaction between Fade In, the dictionary used for the document, and the way something is typed, it may be "autocorrected" incorrectly, i.e., changed to something unintended (if autocorrection is enabled under Preferences > Editing). There are a couple of ways to prevent this.
+1. Add the word or sequence that should not be corrected to the global dictionary under Document > Check Spelling. For instance, if you find that a particular sequence of letters and/or punctuation is being incorrectly changed to something else, you can add that sequence to the global dictionary. (The global dictionary applies to all documents in Fade In.)
+2. You can simply Edit > Undo after an unwanted autocorrection, as it will undo the correction and leave the text as originally typed.
+(3. You can also turn off autocorrection under Preferences > Editing, but that will disable it entirely, and for all documents.)
+
+### KB 162: Upgrading to the full version from the demo  (Created on 2021-04-29 16:11; Last updated on 2021-04-29 16:11)
+How do I upgrade from the full version to the demo?
+You can simply purchase the full version from www.fadeinpro.com, then download and install the full version of the software. You may find it more straightforward to remove any installed demo version first.
+Will I lose my work? How do I get my documents into the new, full version?
+As long as you've saved your work to your computer as .fadein file(s), you'll be able to (re)open them in the full version once it's installed. The demo version and the full version use the same file format.
+
+### KB 164: How to override "(cont'd)" after a Character element  (Created on 2021-08-19 23:10; Last updated on 2025-12-03 07:21)
+To remove all occurrences of "(cont'd)" to indicate the same character speaking again, you can turn it off under Document > More and Continued.
+To override only a single occurrence, you can (currently) just add a single space after the character name. That shouldn't affect inclusions in lists or reports, or anything except the automatic addition of "(cont'd)".
+
+### KB 165: Multiple revision colors, multiple draft dates  (Created on 2021-09-01 08:28; Last updated on 2021-09-01 08:28)
+Sometimes you may want to put date of a specific revision in the header along with the revision color, i.e., "Blue 2021-08-31". A later revision might have a different revision date, such as "Pink 2021-09-01".
+The easiest way to do this is simply to edit the revision name(s) under Production > Revisions > Edit, and add the date to the actual revision name. Then, any revision name placeholders will insert the full name+date combination.
+
+### KB 168: Change the default language for new documents  (Created on 2022-10-22 23:26; Last updated on 2022-10-22 23:49)
+You can change the default language for new documents under Preferences > General > Default language for new document.
+
+### KB 171: Word count of the current document  (Created on 2024-08-24 21:13; Last updated on 2024-08-24 21:13)
+You can find word count in two places: (1) under File > This Session; and (2) under Production > Reports > Statistics Report.
+
+### KB 172: Exporting to Microsoft Word  (Created on 2024-09-15 09:00; Last updated on 2026-09-16 06:46)
+You can export from Fade In to Microsoft Word as a .docx file using File > Export > Microsoft Word (.docx). (Note that Fade In does not support exporting as older Word .doc-format documents.)
+Another way to  export from Fade In  is via Rich Text Format (RTF) using File > Export > Rich Text Format (.rtf).
+You can then import the resulting RTF file into Microsoft Word (or many other word processors).
+It will retain most of standard screenplay formatting. Depending on the format/template you're using and any customizations, more or less cleanup of the exported .docx or RTF document may be necessary once imported to Word.
+
+### KB 173: Which template should I use?  (Created on 2025-07-11 22:15; Last updated on 2025-07-11 22:15)
+Fade In provides various templates for screenplays, stage plays, teleplays, etc. Basic templates are included with the application. Additional templates are downloadable from www.fadeinpro.com.
+If you have specific formatting/usage requirements such as for a radio play, multimedia presentation, or one of the uses noted above, you will likely find it best to start with one of the templates for that specific purpose. All Fade In templates or documents can be further customized to suit any specific needs.
+Normally for screenplays, you will use the Screenplay template. The other templates are either legacy formats and no longer frequently used, or are for matching the format of another screenwriting program.
+
+### KB 177: What happened to the old version of Fade In Mobile?  (Created on 2025-10-10 06:52; Last updated on 2025-11-10 19:52)
+The old version of Fade In Mobile (and Fade In Mobile Free) for iOS and Android has been retired. Functionality, underlying technical changes, and compatibility issues with third-party cloud storage made it untenable for continued development and support.
+If you purchased the older version of Fade In Mobile previously, you should still be able to download it from the respective app store. It is, however, no longer available to new purchasers.
+It is recommended that users look at a new mobile workflow using Fade In Access, which provides improved functionality, collaboration, stability, and device compatibility.
+
+### KB 179: What is Fade In Access?  (Created on 2025-11-10 19:47; Last updated on 2026-11-27 20:20)
+Fade In Access is Fade In's optional service for cloud storage, backup, version history, online editing, collaboration, sharing, and publishing.
+See here for more information about Fade In Access.
+Fade In Access is not required in order to use the downloadable, desktop version of Fade In Professional Screenwriting Software, but it integrates with Fade In for cloud storage of your documents. (Without Fade In Access, the desktop version of Fade In will save your documents to your computer itself.)
+You can also use Fade In Access on its own in a web browser on either a computer or mobile device.
+The  desktop version of Fade In doesn't require any sort of account: you can purchase the full version of the software and use it without "logging in". Fade In Access, however, does require an account to log in either through the desktop software or a web browser.
+Fade In Access does not itself include a downloadable version of Fade In.
+You can use Fade In Access from any web browser by visiting www.fadeinpro.com/access.
+For help specifically with Fade In Access, please see the Fade In Access category.
+
+### KB 180: Why does Fade In add "-updated" to a document's name?  (Created on 2025-11-24 19:50; Last updated on 2026-02-07 06:50)
+Your document (e.g., "filename.fadein") was created using an earlier version of Fade In. Versions of Fade In prior to v5.0.11 added "-updated" to an older-version file when opening it.
+When a new major version of the software is released, the version of documents saved with it will match the new software version. Updating the document allows you to keep a backup of the copy in the previous version, if you so choose to.
+Fade In is always able to open previous-version documents without issue.
+You can always simply choose to re-save your document under the original name (i.e., saving "filename-updated.fadein" as the original name "filename.fadein").
+Note: As of Fade In v5.0.11, the original older-version file will be optionally backed up on disk when opened, as "filename-backup-v#.#.fadein", instead of adding "-updated".
+
+### KB 181: How to disable Fade In Access  (Created on 2025-11-26 21:19; Last updated on 2025-11-26 21:19)
+If you are not interested in using any of Fade In Access's cloud file storage, etc., with Fade In for the desktop, you can disable it in order to save/load documents only from your computer.
+You can enable or disable Fade In Access integration under Preferences > User Interface.
+Note that disabling Fade In Access also disables its versioning and backup capabilities. (Fade In itself will still maintain autosave backups as you work, if the option to do so is selected.)
+
+### KB 183: How to remove (MORE) and CONTINUED from the page  (Created on 2025-12-03 07:20; Last updated on 2025-12-03 07:21)
+You can appearance of "(MORE)" and "CONTINUED" under Document > More and Continued (as well as other forms of continuation).
+Page end/start "(MORE)" and "CONTINUED" are most often used in production/shooting scripts. Other screenplay uses may selectively omit them for improved readability and/or to remove the amount of extra text on the page.
+
+### KB 184: Change watermark appearance  (Created on 2025-12-10 01:12; Last updated on 2025-12-10 01:15)
+When using File > Batch Watermark, you can change how the watermark appears. In the Print Setup or PDF Setup dialog, choose Watermark Options to adjust the lightness (opacity), position, orientation, and font.
+
+### KB 186: Page numbers in Fade In Access  (Created on 2026-01-08 07:42; Last updated on 2026-01-08 19:47)
+Fade In Access does not currently paginate exactly as the desktop version of Fade In does. This is for both technical and design reasons, and to maintain maximum functionality across a range of devices, from web browsers to phones.
+Page numbering (and locking) from the desktop version of Fade In is internally retained when editing with Fade In Access, but just not displayed.
+Fade In Access does display page numbers when rendering print (or PDF) output. You can create paginated output from Fade In Access using File > Print.
+For best fidelity of layout it is recommended to use the desktop version of Fade In.
+
+### KB 187: Title pages in Fade In Access  (Created on 2026-01-08 22:03; Last updated on 2026-01-08 22:05)
+Fade In Access does not currently edit or output title pages.
+Title pages edited in the desktop version of Fade In are internally retained when editing with Fade In Access, but just not displayed or output to print/PDF.
+For best fidelity of output to print or PDF it is recommended to use the desktop version of Fade In.
+
+### KB 191: Fade In Access shortcut keys in Safari  (Created on 2026-05-01 06:35; Last updated on 2026-05-01 14:58)
+Certain shortcut keys, such as Cmd+number to select an element style, are processed first by Safari and not passed to a web app the way they are on other browsers (such as Chrome and Firefox). On Safari, those shortcuts are used to change the active tab. There is currently no way to override or avoid this behavior.
+Fade In Access will also allow you to alternately use Ctrl+number to select an element style.
+
+### KB 192: Which browser is best for Fade In Access?  (Created on 2026-05-01 14:57; Last updated on 2026-05-01 14:58)
+For desktop, Google Chrome is  the recommended browser to use with Fade In Access in order to provide the most complete and best-supported experience. Firefox may also be used.
+Safari is currently not recommended. It does work, but as a browser has certain idiosyncrasies that may interfere with expected Fade In Access behaviour, such as shortcut keys when editing.
+
+### KB 193: Does Fade In work with Scriptation?  (Created on 2026-05-08 01:25; Last updated on 2026-05-08 01:25)
+The software Scriptation, for annotating screenplays and other scripts, works with any PDF file. It does not require the use of any particular writing software. You can create a PDF with Fade In and import that PDF into Scriptation for markup and annotation.
+
+### KB 194: Using Sign In With Apple and Hide My Email  (Created on 2026-06-03 18:51; Last updated on 2026-07-19 16:26)
+Apple allows you to use a feature called "Hide My Email" so that when signing in to services using your Apple ID, the provider never sees your actual email address.
+When you sign in to Fade In Access using Sign In With Apple and your Apple ID, Fade In will only see you as random-id@privaterelay.appleid.com.
+If we ever need to look up your account, we will be unable to do so using your actual email address/Apple ID. Instead you will need to provide us with the private relay address that Apple is using for you to sign in to Fade In.
+You can see the privaterelay.appleid.com address being used with Fade In Access for your Apple ID in the desktop browser from the main screen of Fade In Access (showing your file listing) or under Settings > Account.
+You can also look  up the private relay address being used for Fade In sign-in by following these instructions from Apple:
+View your Hide My Email addresses
+
+### KB 195: Creating a custom element style  (Created on 2026-06-08 18:16; Last updated on 2026-06-08 18:16)
+You can create a custom element style using Format > Element Styles > Create Element Style.
+If the desired new element is similar to an existing element, you may choose to base the new style on that existing element. For instance, a "Lyrics" element may be based on Dialogue but have special formatting associated with it, such as an italicized font.
+
+### KB 198: Installing Fade In Access on a mobile device  (Created on 2026-10-07 18:23; Last updated on 2026-10-07 18:46)
+You can install Fade In Access on either an Android or iOS mobile device.
+Android
+1. Visit www.fadeinpro.com/access using Chrome Mobile.
+2. To the right of the address bar, tap the three dots for the menu, then select Install and create shortcut. (You may have to scroll down to see this menu option.)
+iOS
+1. Visit www.fadeinpro.com/access using Safari Mobile.
+2. To the right of the address bar, tap the three dots for the menu, then select Share.
+3. On the Share menu that pops up, again tap the three dots for More.
+4. Select Add to Home Screen.
+
+### KB 199: How to insert an image  (Created on 2026-10-16 19:44; Last updated on 2026-10-16 19:45)
+You can insert an image use Document > Images > Insert Image. Fade In supports standard image types, including JPEG and PNG.
+To resize an image, either right-click the image and choose Image Size, or use Document > Images > Image Size.
+
+### KB 200: Exporting scene numbering to Word (.docx) or RTF  (Created on 2026-10-19 18:46; Last updated on 2026-10-19 18:46)
+To show additional options for export (including scene/element numbering), hold down the Shift key or Alt/Option when choosing the export format from the menu under File > Export.
+See the Help > Fade In Help > File menu reference for more information.
+
+### KB 201: Linux command-line switches  (Created on 2026-11-21 19:01; Last updated on 2026-11-21 19:10)
+Here is the current command-line invocation for Fade In on Linux:
+(Please note that these options may change depending on configuration and available functionality. To check the latest use fadein --help.)
+Usage: fadein [--no-modification-checking] [--no-overlay-scroll] [--use-wayland] [-h] [.fadein file]
+--no-modification-checking   Do not check for external file modification
+--no-overlay-scroll          Turn off overlay scrollbars
+--use-wayland                Use Wayland backend if available
+Equivalent environment variables:
+FADEIN_MODIFICATION_CHECKING=0|1
+GTK_OVERLAY_SCROLLING=0|1, LIBOVERLAY_SCROLLBAR=0|1
+GDK_BACKEND=x11|wayland
+-h, --help                   Show this information
+--no-modification-checking
+Environment variable:
+FADEIN_MODIFICATION_CHECKING=0|1
+Turns off checking for external file modification, when external changes to the file may be incorrectly reported.
+--no-overlay-scroll
+Environment variable (both may be needed):
+GTK_OVERLAY_SCROLLING=0|1,
+LIBOVERLAY_SCROLLBAR=0|1
+Uses static scrollbars, not dynamically appearing/resizing scrollbars. May prevent unwanted flicker, etc. in scrollbar animation.
+--use-wayland
+Environment variable:
+GDK_BACKEND=x11|wayland
+Switch to the Wayland backend if available (default is X11).
+
+### KB 202: Dictionary and thesaurus  (Created on 2026-11-27 01:37; Last updated on 2026-11-27 01:38)
+Fade In provides the capability to look up a selection using an online dictionary, thesaurus, or other resource. You can do this by right-clicking on a selection and choosing Look Up, or from the main menu using Document > Online Tools.
+You can customize/change the online lookup tools under Preferences > Editing > Online Tools > Configure.

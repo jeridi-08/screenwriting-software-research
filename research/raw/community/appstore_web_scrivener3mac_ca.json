@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/ca/app/id1310686187?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "0",
+ "totalRatings": "0",
+ "reviews": [
+  {
+   "id": "1998680690",
+   "title": "Good product, BUT needs syncing with iCloud",
+   "rating": 4,
+   "date": "2017-12-15T16:25:18.000Z",
+   "contents": "Overall, I’m finding this to be a useful app.\n\nHowever, like many of you, I use more than one computer. I also use iCloud to sync my files. Problem: when I create a new Scrivener file on one computer, save it iCloud, and then open it on another computer, I get a warning telling me that I’ll lose data if the same file is open on more than one computer. \n\nThis is very annoying. I’m not going to constantly try to update two copies of the same file. And I don’t want to be paranoid that I’m going to lose data because I forgot to close the file on another computer. \n\nDevelopers: You need to fix this.",
+   "dev_response": null
+  },
+  {
+   "id": "3469876343",
+   "title": "Crash fixed ...",
+   "rating": 4,
+   "date": "2018-11-28T13:10:58.000Z",
+   "contents": "and it's back to near perfection. Thanks Lit&Latt!",
+   "dev_response": "iCloud Drive syncs folders and files. Scrivener projects are comprised of simple folders and files (like .txt and .rtf). If iCloud is damaging or incorrectly syncing a folder that consists of text files, that isn't the fault of anything but the synchronisation technology.\n\n¶ And if you understand the implications of the above, you will then know that words like \"compatibility\" are irrelevant here, beyond the very basic premise that if software loads and saves files to the disk, then \"cloud\" servers can keep its files synchronised between machines. Once software writes a file to the disk, that is the end of its job. It has nothing to do with what happens to that file from that point on. If your sync service deletes the .txt file instead of syncing it, that's a problem with your sync service.\n\n¶ To be clear though, I consider iCloud Drive to be one of the more reliable services out there. Considering how many thousands of people use it every day with Scrivener, we have a very low level of problem reports. Most of them are like this review you've written: the equivalent of saying smudged ink is the fault of the person that wrote a letter, when the postal service dropped it in a vat of vinegar."
+  },
+  {
+   "id": "3444552080",
+   "title": "It's an IDE for writing",
+   "rating": 5,
+   "date": "2018-11-21T20:42:51.000Z",
+   "contents": "Just as I use an Integrated Development Environment such as Eclipse or IntelliJ IDEA for programming, I use Scrivener to organize my projects at work and at home. It has the same sort of structure as an IDE, but specialized for working with words. I wouldn't want to be without it - I've been able to keep notes, code samples, metadata, bookmarks to external APIs, etc. together for each project, which means that years later I can still find all the bits and pieces of previous work in one easy-to-use place.\n\nIt's also been really handy for exporting documents in electronic format. I've been able to publish direct to Kindle by compiling as a Kindle ebook, for example.",
+   "dev_response": null
+  },
+  {
+   "id": "3399972979",
+   "title": "BEST writing app",
+   "rating": 5,
+   "date": "2018-11-10T00:34:28.000Z",
+   "contents": "The non-linear approach of this app is perfect to write long texts and to organize ideas! Then use MS Word or Final Draft to finish. But if you are writing a thesis or a movie script, or any complex project, this program is really a must-have. I am not kidding. It has ALL the features in the world and is extremely flexible, and will adapt to your workflow and train of thought without any problem. I had a bug when the app wouldn't open, the support was fast and efficent and solved the issue.",
+   "dev_response": null
+  },
+  {
+   "id": "2049195782",
+   "title": "Won’t open",
+   "rating": 1,
+   "date": "2018-01-02T06:39:26.000Z",
+   "contents": "Upgrade to 3.0 went smoothly. But 3.0.1 won't open. I’ve tried uninstalling and reinstaling. Still locks up unresponsive. I have a 160 page thesis Im tring to finish. Luckily I have a .docx export I wil finish working from.",
+   "dev_response": null
+  },
+  {
+   "id": "3399814678",
+   "title": "Excellent",
+   "rating": 5,
+   "date": "2018-11-09T23:32:15.000Z",
+   "contents": "Scrivener is very capable, very versatile, well maintained, and well documented. It also has excellent integration between desktop and mobile. Scrivener is complex and requires some commitment to learn, but if you are engaged in writing a work of any significant length, the investment of time in learning Scrivener will reward you handsomely.",
+   "dev_response": null
+  },
+  {
+   "id": "3790795550",
+   "title": "The best option out there",
+   "rating": 4,
+   "date": "2019-02-20T00:46:25.000Z",
+   "contents": "I have spent more money than I wish to admit on similar writing applications and, while Scrivener remains the objective best, it could probably use some more competition.",
+   "dev_response": null
+  },
+  {
+   "id": "3073372084",
+   "title": "Unusable",
+   "rating": 1,
+   "date": "2018-08-16T16:18:54.000Z",
+   "contents": "Purchased it to write short stories using my new MacBook Pro 13 - the app freezes at launch and blocks everything else from running on my machine - really poor!",
+   "dev_response": null
+  },
+  {
+   "id": "9865038818",
+   "title": "buy twice, no thanks",
+   "rating": 2,
+   "date": "2023-04-27T01:31:23.000Z",
+   "contents": "bought for my mac but frustrated i have to buy AGAIN just to use on my ipad. Frankly I won't bother to spend the extra money simply because my friend did only to find out nothing transfers cross platform smoothly. now i wish i just bought the ipad version. not thrilled and will probably just switch to another app and resign myself to this wasted money. bummer.",
+   "dev_response": null
+  },
+  {
+   "id": "8174789680",
+   "title": "Saving and Cloud Confusing from First Click",
+   "rating": 1,
+   "date": "2021-12-27T17:42:59.000Z",
+   "contents": "Can't use iCloud. Get warning messages right away about losing data. The tutorial is confusing. Bought mobile and laptop versions but they work separately, which is brutal for the combined price.",
+   "dev_response": null
+  }
+ ]
+}

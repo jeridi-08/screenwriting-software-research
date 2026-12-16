@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+
+  <title>Fade In Knowledge Base</title>
+  <base href="https://www.fadeinpro.com/kb/">
+
+  <meta content="The support knowledge base for Fade In Professional Screenwriting Software." name="description">
+  <meta content="GCC Productions Inc." name="author">
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+  <meta content="phpMyFAQ 4.1.6" name="application-name">
+  <meta content="index, follow" name="robots">
+  <meta content="7 days" name="revisit-after">
+
+  
+  <link href="https://www.fadeinpro.com/kb/assets/public/styles.css" rel="stylesheet" media="screen">
+  <link href="https://www.fadeinpro.com/kb/assets/templates/default/theme.css" rel="stylesheet" media="screen">
+          <link href="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/style.css" rel="stylesheet" media="screen">
+      <link href="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/admin-style.css" rel="stylesheet" media="screen">
+        <link href="https://www.fadeinpro.com/kb/assets/images/favicon.ico" rel="shortcut icon">
+  <link href="https://www.fadeinpro.com/kb/" rel="canonical">
+
+  
+</head>
+<body class="pmf-page-wrapper pmf-template-default" dir="ltr">
+
+<nav class="navbar navbar-expand-lg navbar-dark p-1 text-bg-pmf-nav border-bottom sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="https://www.fadeinpro.com/kb/" id="phpmyfaq-logo" title="Fade In Knowledge Base">
+<!-- //FI - Fix image size
+      <img width="130" height="40" src="https://www.fadeinpro.com/kb/assets/images/logo-transparent.svg" alt="Fade In Knowledge Base"
+           title="Fade In Knowledge Base">
+-->
+      <img width="64" height="64" src="https://www.fadeinpro.com/kb/assets/images/logo@2x.png" alt="Home" title="Home">&nbsp;&nbsp; Fade In Knowledge Base
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#pmf-top-navbar"
+            aria-controls="pmf-top-navbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="pmf-top-navbar">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                              <li class="nav-item pmf-nav-link ">
+              <a class="pmf-nav-link " href="./show-categories.html">Categories</a>
+            </li>
+                        </ul>
+
+      <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
+        <li class="nav-item me-2">
+          <div class="btn-group pmf-theme-switcher border" role="group" aria-label="Toggle theme">
+            <button type="button" class="btn btn-link nav-link py-2 px-2" id="theme-light"
+                    aria-label="Light mode" title="Light mode">
+              <i class="bi bi-sun-fill"></i>
+            </button>
+            <button type="button" class="btn btn-link nav-link py-2 px-2" id="theme-dark"
+                    aria-label="Dark mode" title="Dark mode">
+              <i class="bi bi-moon-stars-fill"></i>
+            </button>
+<!-- //FI - High-contrast mode isn't rendering right
+            <button type="button" class="btn btn-link nav-link py-2 px-2" id="theme-high-contrast"
+                    aria-label="High contrast mode" title="High contrast mode">
+              <i class="bi bi-circle-half"></i>
+            </button>
+-->
+          </div>
+        </li>
+ <!-- //FI - Moved login to the bottom
+       <li class="nav-item dropdown">
+          <button type="button" class="btn btn-link nav-link py-2 px-0 px-lg-2 dropdown-toggle"
+                  data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            Admin
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+                                        <li><a class="dropdown-item" href="./login">Admin</a></li>
+                      </ul>
+        </li>
+-->
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- SEARCH -->
+<div class="container my-5">
+  <div class="row height d-flex justify-content-center align-items-center">
+    <div class="col-md-8">
+      <div class="search">
+        <form action="./search.html" id="search" method="get" role="search">
+          <i class="bi bi-search"></i>
+          <input autocomplete="off" type="text" class="form-control form-control-lg" id="pmf-search-autocomplete"
+                 name="search" placeholder="Search ..." maxlength="255" value="">
+          <button type="submit" class="btn btn-primary btn-lg">Search</button>
+        </form>
+      </div>
+      <div>
+        <small class="form-text text-muted">
+          <a class="help" href="./search.html">Advanced search</a>
+        </small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<section class="my-3" id="wrapper">
+  <div class="container">
+      
+<!-- //FI -->
+<style>
+h1.pmf-start-page {
+	color: var(--bs-primary);
+	background: unset;
+	-webkit-text-fill-color: unset;
+}
+.fi-instructions {
+		margin-bottom: 40px;
+	@media (width > 480px) {
+		margin-left: 20%;
+		margin-right: 20%;
+	}
+}
+</style>
+
+<!-- Header -->
+<div class="row">
+  <div class="col-12">
+    <h1 class="mb-3 fw-bold text-center pmf-start-page">Fade In Knowledge Base</h1>
+  </div>
+</div>
+
+
+<!-- //FI - FAQ Instructions -->
+<div class="fi-instructions">
+The Fade In Knowledge Base provides help and information for <a href="category/1/general.html">General</a> topics, <a href="category/2/getting-started.html">Getting Started</a> with installation/setup, and <a href="category/3/formatting.html">Formatting</a> using the desktop version of Fade In Professional Screenwriting Software. For help specifically with <a href="category/5/fade-in-access.html">Fade In Access</a> or <a href="category/4/fade-in-mobile-&lparold&rpar.html">Fade In Mobile</a>, please see their respective categories.
+</div>
+
+<!-- Start page -->
+
+<!-- Start page content -->
+<div class="row masonry-grid">
+  <!-- Sticky FAQs -->
+  <div class="col-sm-6 col-lg-4 mb-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-4">
+          <i class="bi bi-exclamation-square"></i>
+          Sticky FAQs
+        </h5>
+        <ul class="list-unstyled">
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="sticky-faqs" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="What is Fade In Access?" href="https://www.fadeinpro.com/kb/content/5/179/en/what-is-fade-in-access.html">
+                  What is Fade In Access?
+                </a>
+              </h4>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="sticky-faqs" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="How to take a screenshot" href="https://www.fadeinpro.com/kb/content/1/128/en/how-to-take-a-screenshot.html">
+                  How to take a screenshot
+                </a>
+              </h4>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="sticky-faqs" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="How do I change the font for an entire screenplay?" href="https://www.fadeinpro.com/kb/content/3/1/en/how-do-i-change-the-font-for-an-entire-screenplay.html">
+                  How do I change the font for an entire screenplay?
+                </a>
+              </h4>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="sticky-faqs" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="What font should I use?" href="https://www.fadeinpro.com/kb/content/3/72/en/what-font-should-i-use.html">
+                  What font should I use?
+                </a>
+              </h4>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="sticky-faqs" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="Unicode/international language PDF output" href="https://www.fadeinpro.com/kb/content/1/34/en/unicode_international-language-pdf-output.html">
+                  Unicode/international language PDF output
+                </a>
+              </h4>
+            </li>
+                  </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top FAQs -->
+  <div class="col-sm-6 col-lg-4 mb-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-4">
+          <i class="bi bi-trophy"></i>
+          Most popular FAQs
+        </h5>
+        <ol class="list-unstyled">
+                                    <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Unicode/international language PDF output" href="https://www.fadeinpro.com/kb/content/1/34/en/unicode_international-language-pdf-output.html">
+                    Unicode/international language PDF output
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    66552 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="What&#039;s the difference between the full version and ..." href="https://www.fadeinpro.com/kb/content/2/10/en/what_s-the-difference-between-the-full-version-and-the-demo.html">
+                    What&#039;s the difference between the full version and ...
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    64432 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Dictionaries for additional languages" href="https://www.fadeinpro.com/kb/content/1/16/en/dictionaries-for-additional-languages.html">
+                    Dictionaries for additional languages
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    61557 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Where are autosave files located?" href="https://www.fadeinpro.com/kb/content/1/57/en/where-are-autosave-files-located.html">
+                    Where are autosave files located?
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    60008 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Why is my script a different length than ..." href="https://www.fadeinpro.com/kb/content/3/29/en/why-is-my-script-a-different-length-than-in-final-draft.html">
+                    Why is my script a different length than ...
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    52759 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Can&#039;t select text on macOS" href="https://www.fadeinpro.com/kb/content/1/114/en/can_t-select-text-on-macos.html">
+                    Can&#039;t select text on macOS
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    52352 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Creating a title page" href="https://www.fadeinpro.com/kb/content/3/86/en/creating-a-title-page.html">
+                    Creating a title page
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    52289 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Dual dialogue" href="https://www.fadeinpro.com/kb/content/3/55/en/dual-dialogue.html">
+                    Dual dialogue
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    49398 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Registering the full version" href="https://www.fadeinpro.com/kb/content/2/8/en/registering-the-full-version.html">
+                    Registering the full version
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    38555 views
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Can Fade In open Final Draft screenplays?" href="https://www.fadeinpro.com/kb/content/1/44/en/can-fade-in-open-final-draft-screenplays.html">
+                    Can Fade In open Final Draft screenplays?
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-eye"></i>
+                    38316 views
+                  </small>
+                </div>
+              </li>
+                              </ol>
+        <p class="card-text">
+          <small class="text-muted">There are 160 FAQs online</small>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Latest FAQs -->
+    <div class="col-sm-6 col-lg-4 mb-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-4">
+          <i class="bi bi-lightning"></i>
+          Latest FAQs
+        </h5>
+        <ol class="list-unstyled">
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Methods of collaborating" href="https://www.fadeinpro.com/kb/content/1/123/en/methods-of-collaborating.html">
+                    Methods of collaborating
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                    2026-11-29 20:53
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="What is Fade In Access?" href="https://www.fadeinpro.com/kb/content/5/179/en/what-is-fade-in-access.html">
+                    What is Fade In Access?
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                    2026-11-27 20:20
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Dictionary and thesaurus" href="https://www.fadeinpro.com/kb/content/1/202/en/dictionary-and-thesaurus.html">
+                    Dictionary and thesaurus
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                    2026-11-27 01:38
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Linux command-line switches" href="https://www.fadeinpro.com/kb/content/1/201/en/linux-command_line-switches.html">
+                    Linux command-line switches
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                    2026-11-21 19:10
+                  </small>
+                </div>
+              </li>
+                          <li class="border-bottom pb-2 mb-2">
+                <h4 class="h6 mb-2">
+                  <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                     title="Where is the Fade In application log file located?" href="https://www.fadeinpro.com/kb/content/1/65/en/where-is-the-fade-in-application-log-file-located.html">
+                    Where is the Fade In application log file ...
+                  </a>
+                </h4>
+                <div class="d-flex align-items-center text-muted">
+                  <small class="pe-2 me-2">
+                    <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                    2026-11-15 05:05
+                  </small>
+                </div>
+              </li>
+                    </ol>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Trending FAQs -->
+    <div class="col-sm-6 col-lg-4 mb-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-4">
+          <i class="bi bi-graph-up-arrow"></i>
+          Trending FAQs
+        </h5>
+        <ol class="list-unstyled">
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="Dictionary and thesaurus" href="https://www.fadeinpro.com/kb/content/1/202/en/dictionary-and-thesaurus.html">
+                  Dictionary and thesaurus
+                </a>
+              </h4>
+              <div class="d-flex align-items-center text-muted">
+                <small class="pe-2 me-2 border-end">
+                  <i aria-hidden="true" class="bi bi-eye"></i>
+                  1770 views
+                </small>
+                <small class="pe-2 me-2">
+                  <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                  2026-11-27 01:37
+                </small>
+              </div>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="Linux command-line switches" href="https://www.fadeinpro.com/kb/content/1/201/en/linux-command_line-switches.html">
+                  Linux command-line switches
+                </a>
+              </h4>
+              <div class="d-flex align-items-center text-muted">
+                <small class="pe-2 me-2 border-end">
+                  <i aria-hidden="true" class="bi bi-eye"></i>
+                  503 views
+                </small>
+                <small class="pe-2 me-2">
+                  <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                  2026-11-21 19:01
+                </small>
+              </div>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="Exporting scene numbering to Word (.docx) or RTF" href="https://www.fadeinpro.com/kb/content/1/200/en/exporting-scene-numbering-to-word-docx-or-rtf.html">
+                  Exporting scene numbering to Word (.docx) or RTF
+                </a>
+              </h4>
+              <div class="d-flex align-items-center text-muted">
+                <small class="pe-2 me-2 border-end">
+                  <i aria-hidden="true" class="bi bi-eye"></i>
+                  625 views
+                </small>
+                <small class="pe-2 me-2">
+                  <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                  2026-10-19 18:46
+                </small>
+              </div>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="How to insert an image" href="https://www.fadeinpro.com/kb/content/1/199/en/how-to-insert-an-image.html">
+                  How to insert an image
+                </a>
+              </h4>
+              <div class="d-flex align-items-center text-muted">
+                <small class="pe-2 me-2 border-end">
+                  <i aria-hidden="true" class="bi bi-eye"></i>
+                  694 views
+                </small>
+                <small class="pe-2 me-2">
+                  <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                  2026-10-16 19:44
+                </small>
+              </div>
+            </li>
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="latest-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="Installing Fade In Access on a mobile device" href="https://www.fadeinpro.com/kb/content/5/198/en/installing-fade-in-access-on-a-mobile-device.html">
+                  Installing Fade In Access on a mobile device
+                </a>
+              </h4>
+              <div class="d-flex align-items-center text-muted">
+                <small class="pe-2 me-2 border-end">
+                  <i aria-hidden="true" class="bi bi-eye"></i>
+                  6235 views
+                </small>
+                <small class="pe-2 me-2">
+                  <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                  2026-10-07 18:23
+                </small>
+              </div>
+            </li>
+                  </ol>
+      </div>
+    </div>
+  </div>
+  
+  <!-- News -->
+    <div class="col-sm-6 col-lg-4 mb-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-4">
+          <i class="bi bi-newspaper"></i>
+           News archive
+        </h5>
+        <ol class="list-unstyled">
+                      <li class="border-bottom pb-2 mb-2">
+              <h4 class="h6 mb-2">
+                <a class="news-entries" data-bs-toggle="tooltip" data-bs-placement="top"
+                   title="   Welcome to the Fade In Knowledge Base   " href="https://www.fadeinpro.com/kb/news/1/en/welcome-to-the-fade-in-knowledge-base.html">
+                     Welcome to the Fade In Knowledge Base   
+                </a>
+              </h4>
+              <p>
+                To get started, please select a popular search word or FAQ, or start typing your question into the search box above. 
+              </p>
+              <div class="d-flex align-items-center text-muted">
+                <small class="pe-2 me-2">
+                  <i aria-hidden="true" class="bi bi-calendar-date"></i>
+                  2026-07-25 18:17
+                </small>
+              </div>
+            </li>
+                  </ol>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Tag Cloud -->
+    <div class="col-sm-6 col-lg-4 mb-4">
+    <div class="card shadow">
+      <div class="card-body">
+        <h5 class="card-title text-center mb-4">
+          <i class="bi bi-tags"></i>
+          Most popular searches
+        </h5>
+        <p class="card-text pmf-tag-cloud">
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=1">
+              fonts <span class="badge bg-info">15</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=13">
+              mac <span class="badge bg-info">12</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=21">
+              mobile <span class="badge bg-info">11</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=15">
+              linux <span class="badge bg-info">10</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=27">
+              pdf <span class="badge bg-info">9</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=11">
+              installing <span class="badge bg-info">9</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=16">
+              full version <span class="badge bg-info">8</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=18">
+              buying <span class="badge bg-info">7</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=46">
+              printing <span class="badge bg-info">6</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=312">
+              access <span class="badge bg-info">6</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=52">
+              import <span class="badge bg-info">6</span>
+            </a>
+                      <a class="btn btn-outline-primary m-1" href="?action=search&tagging_id=24">
+              dictionaries <span class="badge bg-info">6</span>
+            </a>
+                  </p>
+      </div>
+    </div>
+  </div>
+  
+</div>
+
+    </div>
+</section>
+
+<footer class="footer text-bg-pmf-footer pt-5 pb-4 pb-lg-5">
+  <div class="container pt-lg-4">
+    <div class="row pb-2">
+      <div class="col-lg-4 col-md-6">
+                <label class="form-label" for="language">Change language</label>
+        <form accept-charset="utf-8" action="./" method="post" id="pmf-footer-language-switcher">
+          <div class="form-group d-flex">
+            <select class="form-select" name="language" aria-label="Language" id="language"  onchange="this.form.submit();"><option value="ar" >Arabic</option><option value="eu" >Basque</option><option value="bn" >Bengali</option><option value="bs" >Bosnian</option><option value="zh" >Chinese</option><option value="zh_tw" >Chinese (Taiwan)</option><option value="cs" >Czech</option><option value="da" >Danish</option><option value="nl" >Dutch</option><option value="en" selected>English</option><option value="fa" >Farsi</option><option value="fi" >Finnish</option><option value="fr" >French</option><option value="fr_ca" >French (Canada)</option><option value="de" >German</option><option value="el" >Greek</option><option value="he" >Hebrew</option><option value="hi" >Hindi</option><option value="hu" >Hungarian</option><option value="id" >Indonesian</option><option value="it" >Italian</option><option value="ja" >Japanese</option><option value="ko" >Korean</option><option value="lv" >Latvian</option><option value="lt" >Lithuanian</option><option value="ms" >Malay</option><option value="mn" >Mongolian</option><option value="nb" >Norwegian (Bokmal)</option><option value="pl" >Polish</option><option value="pt" >Portuguese</option><option value="pt_br" >Portuguese (Brazil)</option><option value="ro" >Romanian</option><option value="ru" >Russian</option><option value="sr" >Serbian</option><option value="sk" >Slovak</option><option value="sl" >Slovenian</option><option value="es" >Spanish</option><option value="sv" >Swedish</option><option value="th" >Thai</option><option value="tr" >Turkish</option><option value="uk" >Ukrainian</option><option value="ur" >Urdu</option><option value="vi" >Vietnamese</option><option value="cy" >Welsh</option></select>
+            <input name="action" type="hidden" value="">
+          </div>
+        </form>
+        
+<!-- //FI - Moved admin login from top -->
+      <ul class="navbar-nav flex-row flex-wrap ms-md-auto">
+        <li class="nav-item dropdown">
+          <button type="button" class="btn btn-link nav-link py-2 px-0 px-lg-2 dropdown-toggle"
+                  data-bs-toggle="dropdown" aria-expanded="false" data-bs-display="static">
+            Admin
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end"
+          style="margin-top: -150px; min-height: 175px !important; /* //FI */"
+                                        <li><a class="dropdown-item" href="./login">Admin</a></li>
+                      </ul>
+        </li>
+      </ul>
+<!-- //FI - End of admin login -->
+
+      </div>
+      <div class="col-xl-6 col-lg-7 col-md-5 offset-xl-2 offset-md-1 pt-4 pt-md-1 pt-lg-0">
+        <div id="footer-links" class="row">
+          <div class="col-lg-4">
+            <ul class="nav flex-column pb-lg-1 mb-lg-3">
+                                                        </ul>
+          </div>
+          <div class="col-lg-4">
+            <ul class="nav flex-column pb-lg-1 mb-lg-3">
+                                                                <li class="nav-item">
+                    <a id="showCookieConsent" class="nav-link d-inline-block px-0 pt-1 pb-2" href="#">
+                      Cookie Preferences
+                    </a>
+                  </li>
+                                          </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="nav d-block text-center text-md-start pb-2 pb-lg-0 mb-0">
+      <!-- //FI - Removed phpMyFAQ banner to mitigate targeting
+      <span class="text-light opacity-75">© 2026 All rights reserved. Powered with ❤️ and ☕️ by </span>
+      <a class="nav-link d-inline-block p-0" href="https://www.phpmyfaq.de/" target="_blank" rel="noopener">phpMyFAQ</a>
+      <span class="text-light opacity-75">4.1.6</span>
+      -->
+    </p>
+  </div>
+</footer>
+
+<!-- Frontend toasts -->
+<div class="toast-container position-fixed top-0 start-50 translate-middle-x mt-5 p-3">
+  <div id="pmf-notification" class="toast align-items-center text-bg-success shadow border-0" role="alert"
+       aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="pmf-notification-message">
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close">
+      </button>
+    </div>
+  </div>
+
+  <div id="pmf-notification-error" class="toast align-items-center text-bg-danger shadow border-0" role="alert"
+       aria-live="assertive" aria-atomic="true">
+    <div class="d-flex">
+      <div class="toast-body" id="pmf-notification-error-message">
+      </div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close">
+      </button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="./assets/public/cookieConsent.js"></script>
+  <script src="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/script.js"></script>
+  <script src="https://www.fadeinpro.com/kb/content/plugins/EnhancedExample/assets/admin-script.js"></script>
+  <script type="module" src="./assets/public/frontend.js"></script>
+</body>
+</html>

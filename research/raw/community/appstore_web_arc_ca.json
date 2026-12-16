@@ -1,0 +1,32 @@
+{
+ "url": "https://apps.apple.com/ca/app/id1502887007?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.3",
+ "totalRatings": "9",
+ "reviews": [
+  {
+   "id": "8585665813",
+   "title": "Love this app!",
+   "rating": 5,
+   "date": "2022-04-20T00:17:03.000Z",
+   "contents": "Arc Studio is great! I mostly use it on my computer but the app is super handy for editing, really easy to use. The support team is great too, always get quick and efficient help when I need it!",
+   "dev_response": null
+  },
+  {
+   "id": "11613333760",
+   "title": "can’t even use the app without paying",
+   "rating": 1,
+   "date": "2024-08-15T15:19:55.000Z",
+   "contents": "don’t even download the app. You have to use the browser, so it’s pointless to download the app",
+   "dev_response": null
+  },
+  {
+   "id": "11518545183",
+   "title": "Worst app ever",
+   "rating": 1,
+   "date": "2024-07-21T15:30:13.000Z",
+   "contents": "Paid good money for an app that crashed over and over again. Was essentially ghosted by their customer support. Missed a deadline because the issues were never resolved. Absolutely terrible!",
+   "dev_response": null
+  }
+ ]
+}

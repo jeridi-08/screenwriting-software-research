@@ -1,0 +1,24 @@
+{
+ "url": "https://apps.apple.com/nz/app/id1614876398?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.4",
+ "totalRatings": "5",
+ "reviews": [
+  {
+   "id": "10898899159",
+   "title": "Super buggy",
+   "rating": 1,
+   "date": "2024-02-04T01:48:10.000Z",
+   "contents": "Don’t bother getting this unless they fix their scrolling system - it’s scrolling system is buggy as making it impossible to use, will just keep scrolling back to the top",
+   "dev_response": "Hi Gwilled Cheese. We wanted to let you know we have released an update that addresses your issues. Thanks for your patience in this process."
+  },
+  {
+   "id": "10880637770",
+   "title": "Buggy …",
+   "rating": 1,
+   "date": "2024-01-30T11:33:09.000Z",
+   "contents": "I have a brand new iPadPro. Scrolling is buggy, seems to flicker and jump all over. Pretty much impossible to work with. Very disappointed.",
+   "dev_response": "Hi rivs72. We wanted to let you know we have released an update that addresses your issues. Thanks for your patience in this process."
+  }
+ ]
+}

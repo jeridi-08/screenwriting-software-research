@@ -1,0 +1,32 @@
+{
+ "url": "https://apps.apple.com/au/app/id1495073895?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "4.3",
+ "totalRatings": "23",
+ "reviews": [
+  {
+   "id": "10732768882",
+   "title": "So so useful!",
+   "rating": 5,
+   "date": "2023-12-22T22:48:27.000Z",
+   "contents": "Structuring a project is incredibly hard, but using the patented Save the Cat outline, here you have a great tool to break things down and think about keep structural elements that need to land within any project.",
+   "dev_response": null
+  },
+  {
+   "id": "9155777198",
+   "title": "It’s fun to use- as adding photos into board really makes script come alive",
+   "rating": 5,
+   "date": "2022-10-06T04:08:52.000Z",
+   "contents": "It’s extremely good when you dig deep into ‘the cats’  soul",
+   "dev_response": null
+  },
+  {
+   "id": "7353837893",
+   "title": "Clunky",
+   "rating": 1,
+   "date": "2021-05-18T04:16:13.000Z",
+   "contents": "Clunky and hard to use but good for getting an idea down during a meeting or other boring event where you can’t access a laptop and work on your script",
+   "dev_response": null
+  }
+ ]
+}

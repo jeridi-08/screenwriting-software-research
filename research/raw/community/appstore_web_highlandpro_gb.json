@@ -1,0 +1,72 @@
+{
+ "url": "https://apps.apple.com/gb/app/id6612007609?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "5",
+ "totalRatings": "3",
+ "reviews": [
+  {
+   "id": "13833671346",
+   "title": "Everything I wanted on mobile and desktop",
+   "rating": 5,
+   "date": "2026-03-10T14:32:51.000Z",
+   "contents": "I love writing with Highland. I find it does exactly what it promises, namely gets out of the way so I can concentrate on actually writing. I was getting a bit frustrated by working in Final Draft, it felt sluggish and weighed down by features I didn’t want; as soon as I tried Highland I felt like I had jumped on a motorway, and found that suddenly I was doing proper writing; I haven’t looked back. I also find the mobile app to work perfectly (via iCloud); in this day and age I feel I should be able to have an idea walking down the street or on the bus and get my phone out and jot it down; Final Draft not only wanted to charge extra for this, but it also never seemed to work; Highland has been silky smooth. Worth the subscription, no question.",
+   "dev_response": null
+  },
+  {
+   "id": "12622634300",
+   "title": "Flawed syncing",
+   "rating": 5,
+   "date": "2025-05-05T15:05:54.000Z",
+   "contents": "Don’t get me wrong, the app is great. The functionality, the streamlined approach to writing. Excellent. But there is a flaw with the implementation of iCloud syncing. On multiple occasions I have opened a file that I’ve already worked with on the Mac. The iCloud/iPhone insists on opening an older version despite the time being right on the file I’m opening. The only way to fix this has been to use the Mac app to load the version I had been working on, now labelled as older. This has then led to that file being unusable on the phone (it refuses to open the file if it’s a reverted version) and I’ve had to create new files and copy everything across. Support has been informed, but there may not be anything they can do with the current implementation of syncing as it could be an Apple problem. So as things stand, the process on which the app relies to sync is not fit for purpose.",
+   "dev_response": null
+  },
+  {
+   "id": "14761406155",
+   "title": "Broken Promises",
+   "rating": 3,
+   "date": "2026-11-07T12:34:51.000Z",
+   "contents": "It was meant to be by writers, for writers, and a one time purchase.\nNow it’s a subscription.\nI don’t make money from my writing, and don’t write often enough.\nDoesn’t matter how user friendly the product, I’ll take the one time purchase offer from the competition.\nThanks, but no thanks.",
+   "dev_response": null
+  },
+  {
+   "id": "12788452404",
+   "title": "Would be great but very unreliable",
+   "rating": 2,
+   "date": "2025-06-18T11:50:16.000Z",
+   "contents": "Keeps crashing meaning I can’t use it. Shame because it is a great app otherwise with some useful features.",
+   "dev_response": null
+  },
+  {
+   "id": "12545406644",
+   "title": "Not there yet",
+   "rating": 3,
+   "date": "2025-04-15T09:22:00.000Z",
+   "contents": "As a huge fan and long-time user of Highland 2 I was excited to see a new version come along. I was disappointed. \n\nFor me, the limited changes from the previous version don't feel significant enough to justify the new subscription model. \n\nAdd the fact that there are changes or elements that I found confusing and buggy and I just can't recommend Highland Pro at this point in time. \n\nI hope the subscription model allows them to develop and improve this quickly, but for now I'm cancelling my free trial and going back to Highland 2.",
+   "dev_response": null
+  },
+  {
+   "id": "13577777379",
+   "title": "Phone app needs work",
+   "rating": 2,
+   "date": "2025-12-31T17:39:15.000Z",
+   "contents": "The formatting and ease of use is just as good as it is on my Mac, however, the syncing of files with the iCloud isn’t so switching between devices isn’t as seamless as it should be. Not only that but I have lost entire chapters three times now because the has randomly wiped all text other than the title which is very frustrating.",
+   "dev_response": null
+  },
+  {
+   "id": "12418319452",
+   "title": "Dropdown",
+   "rating": 1,
+   "date": "2025-03-14T07:19:36.000Z",
+   "contents": "I spoke to support about this and they were very lovely and responsive but currently in the iPad version, characters do not auto fill, you have to write the name out in caps every time. Also no themes. But that character thing seems like such a strange thing to miss out.",
+   "dev_response": null
+  },
+  {
+   "id": "13284488409",
+   "title": "SCAM",
+   "rating": 1,
+   "date": "2025-10-19T00:10:01.000Z",
+   "contents": "This is the worst app I have ever downloaded it just wants your money",
+   "dev_response": null
+  }
+ ]
+}

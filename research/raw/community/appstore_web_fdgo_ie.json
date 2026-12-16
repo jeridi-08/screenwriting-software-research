@@ -1,0 +1,32 @@
+{
+ "url": "https://apps.apple.com/ie/app/id1614876398?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "3.8",
+ "totalRatings": "17",
+ "reviews": [
+  {
+   "id": "10645589286",
+   "title": "Many bugs",
+   "rating": 2,
+   "date": "2023-12-01T14:11:14.000Z",
+   "contents": "It’s great to be able to use it on the go. However, you cannot manually save your work and the app randomly crashes every 30 mins or so, and you loose a bit of progress every time.",
+   "dev_response": "Hi lounakin, thank you for reaching out to us about your experience with the app. You can manually save your file at any time by hitting the back arrow in the upper right hand corner of the script window. We have not heard anything about persistent crashes so please contact our Support team to get this resolved as quickly as possible - they are standing by via live chat at https://www.finaldraft.com/sf/chat-support.php. or by email at https://www.finaldraft.com/contact/contact-technical-support/ . UPDATE - Hi lounakin. We wanted to reach out and see how your experience with the app has been as of late. Please let us know either by above contact info or via this thread. We hope to hear you from."
+  },
+  {
+   "id": "12156130444",
+   "title": "Simply. Doesn’t. Work.",
+   "rating": 1,
+   "date": "2025-01-07T15:56:42.000Z",
+   "contents": "After paying for the subscription for a year, I was prompted to create an account. After putting in my email, a suitable password and agreeing to their terms and conditions, I clicked continue. Nothing Happened. I clicked it again, nothing. I tried several variations of the password, all met the criteria, still couldn’t progress. But don’t worry, folks! They managed to take my money with no issues whatsoever. Do not waste time and/or money on this service. It simply doesn’t work.",
+   "dev_response": "Hi Elsmell212. We released an update on 1/7 (7.2.4) that addressed a sign in issue. We hope you have updated your FD Go and it has resolved your issues. If that is not the case, please reach to our Tech Support team, they are standing by Monday - Friday from 8:30 am - 5:30 pm PST via live chat at https://www.finaldraft.com/sf/chat-support.php. or by email at https://www.finaldraft.com/contact/contact-technical-support/"
+  },
+  {
+   "id": "11340306386",
+   "title": "Pay or else",
+   "rating": 1,
+   "date": "2024-06-03T22:42:19.000Z",
+   "contents": "Free version is read online. Doesn’t even allow for a trial to test it and see if you want to pay or not.",
+   "dev_response": "Hi ShotgunSwayze. That is true, you can install the app and read script files for free, but any premium feature access will require the user to agree to a subscription option. There is no plan to provide a trial period to FD Go, but we will consider it for the future."
+  }
+ ]
+}

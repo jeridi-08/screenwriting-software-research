@@ -1,0 +1,32 @@
+{
+ "url": "https://apps.apple.com/za/app/id1614876398?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "4",
+ "totalRatings": "23",
+ "reviews": [
+  {
+   "id": "14340158019",
+   "title": "My Act One",
+   "rating": 5,
+   "date": "2026-07-23T22:34:46.000Z",
+   "contents": "What a ride I’ve had. Screenwriting is my vocation and I love the app thus far. Thanks guys! Having an utter blast!",
+   "dev_response": null
+  },
+  {
+   "id": "11608020140",
+   "title": "Scrolling through pages",
+   "rating": 2,
+   "date": "2024-08-14T08:16:58.000Z",
+   "contents": "I cannot scroll through all the pages.",
+   "dev_response": "Hi Bhijukhalo. We are sorry to hear you were having issues with scrolling through your script. If you are still experiencing this issue, please contact our Tech Support team, they are standing by Monday - Friday from 8:30 am - 5:30 pm PST via live chat at https://www.finaldraft.com/sf/chat-support.php. or by email at https://www.finaldraft.com/contact/contact-technical-support/"
+  },
+  {
+   "id": "13860802186",
+   "title": "Beyond terrible",
+   "rating": 1,
+   "date": "2026-03-18T11:47:10.000Z",
+   "contents": "Cannot send a document from Mac version and open it on iPad.",
+   "dev_response": null
+  }
+ ]
+}

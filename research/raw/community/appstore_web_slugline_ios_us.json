@@ -1,0 +1,88 @@
+{
+ "url": "https://apps.apple.com/us/app/id1217359226?see-all=reviews",
+ "accessed": "2026-12-16",
+ "ratingAverage": "2.6",
+ "totalRatings": "14",
+ "reviews": [
+  {
+   "id": "11070760929",
+   "title": "File management could be better",
+   "rating": 3,
+   "date": "2024-03-22T00:31:43.000Z",
+   "contents": "I noticed the app sometimes does not sync your changes to the original file, and instead creates a separate copy of it. This then causes multiple versions of the same script to pile up in the recents section, while I really just need to maintain one version of it. \n\nOverall, the app is better than most I’ve seen for screenwriting on phone, just hope this one aspect can also be improved.",
+   "dev_response": null
+  },
+  {
+   "id": "10683547267",
+   "title": "Love it",
+   "rating": 5,
+   "date": "2023-12-11T22:45:26.000Z",
+   "contents": "I have been screenwriting on my iPad much more lately, and I've found this to be a really great app for distraction-free writing.  There's very little on the page, other than your own work.  It's also a very user-friendly, intuitive way to learn the ins and outs of writing in Fountain (which is simple on its own).  I also love that it doesn't require a subscription.",
+   "dev_response": null
+  },
+  {
+   "id": "10748048138",
+   "title": "Crashing several times an hour",
+   "rating": 2,
+   "date": "2023-12-26T19:53:22.000Z",
+   "contents": "I enjoy the app’s simplicity and functionality. What I don’t enjoy is how the app crashes four to five times every hour. It autosaves frequently, so a crash only deletes the latest piece (either one chunk of dialogue or description) but it’s still annoying.",
+   "dev_response": null
+  },
+  {
+   "id": "4151558215",
+   "title": "Crazy Jump to Top of Script Issue",
+   "rating": 2,
+   "date": "2019-05-15T02:37:55.000Z",
+   "contents": "I used to love this app, but the last update has driven me to insanity and countless hours of therapy. Now when I type blissfully on the iPad version and the genius oozes out on the page, suddenly out of nowhere the curser jumps to the top of the doc, showing only the cover page info, leaving everything else totally blank (I can still type, but will only see what I typed if I return to the doc screen and then open the file again and then after endless scrolling get to return to the place I left off). This bug has dramatically slowed down my work to the point that I gave up on my dream to use my iPad Pro as a laptop replacement. I shall therefore disappointedly return to the old trusty laptop and fire up the more stable version of Slugline there.",
+   "dev_response": "Hi Alex, thanks for the review! If Slugline is locking up for you, that’s a bug we haven’t seen before, and we’d love to fix it. We’d be grateful if you would contact us with the support link above so we can get a little more information and get this issue resolved."
+  },
+  {
+   "id": "11327762113",
+   "title": "And I thought FD Mobile was a pain",
+   "rating": 1,
+   "date": "2024-05-31T15:21:08.000Z",
+   "contents": "Read raving reviews. Tried it for $19+ and it’s terrible. Not intuitive. Trying to hit return to get into the next correctly formatted section required backtracking. Not a seamless writing experience and I’ve been writing screenplays for a long time and have used almost all the mainstream software.",
+   "dev_response": null
+  },
+  {
+   "id": "11249722135",
+   "title": "Love the app but it’s broken for me",
+   "rating": 1,
+   "date": "2024-05-09T19:27:11.000Z",
+   "contents": "For whatever reason the app crashes whenever I try to make a new file and is therefore unusable. I’ve tried uninstalling and reinstalling to no avail and switching between local/cloud storage.\nSo far nothing works, but if the issue is resolved I’ll happily change my review to 5 stars.",
+   "dev_response": null
+  },
+  {
+   "id": "13358918883",
+   "title": "App is near worthless",
+   "rating": 1,
+   "date": "2025-11-05T10:15:08.000Z",
+   "contents": "I read the negative reviews from 5 to 7 years ago and just assumed that the bugs and crashes were fixed. To my dismay, they were not. In my first script, a good chunk of my outline disappeared. Then lines of my script began to disappear. This makes the app near worthless for writing.",
+   "dev_response": null
+  },
+  {
+   "id": "11602783270",
+   "title": "Unreliable",
+   "rating": 1,
+   "date": "2024-08-12T22:02:09.000Z",
+   "contents": "The app crashes every time I try to start a new project.",
+   "dev_response": null
+  },
+  {
+   "id": "1904845010",
+   "title": "Fountain Screenwriting on iPad",
+   "rating": 5,
+   "date": "2017-11-08T00:31:34.000Z",
+   "contents": "I’ve been doing my screenwriting in Fountain for about 2 years now, and I’ve used Slugline on my Mac for a great deal of that work. However, my primary writing device is my iPad. The beauty of Fountain is that you can write in any word-processing app, so the lack of a full-fledged Fountain app for the iPad wasn’t a huge hurdle. But it always felt a bit hobbled.\n\nHaving used this app for a few hours, I can already say with certainty that this will be my most-used screenwriting app on any platform. Everything that was great about the Mac version is present here: the way the app formats as you type, the clean interface, the easy-to-use outline. And now I have those features on the devices I always have with me, my iPad and iPhone. Well worth the cost.",
+   "dev_response": null
+  },
+  {
+   "id": "2085297724",
+   "title": "Not so much",
+   "rating": 1,
+   "date": "2018-01-13T15:18:34.000Z",
+   "contents": "I write episodic television and have been wanting to find an app that works well while I’m traveling and need to write. I found this one and thought I would give it a try. Although it seemed to be a good fit at first, I have come to loathe this app. Nearly every five minutes or so, it will close down, deleting the last paragraph or two of what has been written. Not only is it frustrating because I have to go back and rewrite what I just wrote, but it absolutely destroys the flow of writing, taking me out of the moment I was creating and forcing me to push refresh on the mental process, trying to get back into that moment. Not to mention it has no memory recall, so you have to fully write out every character name every time you use it, as opposed to it recalling the name after the first character or two like most other scriptwriting programs.\n\nnot a fan.",
+   "dev_response": "Hi justinhunt, thanks for taking the time to write a review. Crashing and losing work is the very last thing we want. Frequent crashes like the ones you’re experiencing are rare, but they are happening, and we are working on a fix for our next update."
+  }
+ ]
+}
