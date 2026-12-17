@@ -207,3 +207,41 @@ Single sources presented as patterns: none found beyond M4/S5. Vendor or AI-bran
 **Overall: pass after fixes.** The Part A verdict stands. Part B: I2 survives, but only as a precisely worded *combination* (M3, M4). I1 needs reframing in light of Offscreen and ScreenWeaver (M1, M2) and may fall to "partly exists in screenwriting". I4 should be either rejected as narrow or explicitly justified (S3).
 
 **Counts:** 5 must-fix · 8 should-fix · 9 nits.
+
+---
+
+## Coordinator resolution (fixer, 2026-12-17)
+
+Applied to `output/opportunities.md` and, where the log carried the same error, `research/notes/06-novelty.md`, following the coordinator's decisions (Part B keeps only I2; I1 and I4 moved to "Ideas rejected"). Live re-checks by the fixer, 2026-12-17: Offscreen App Store listing (WebFetch; confirmed "Each scene's status, synopsis and story day", "An empty square shows where a thread goes quiet.", "No AI.", v1.1 Nov 16) and `gh api` on Scrite #14 (author_association COLLABORATOR) and #163 (OWNER; body is a link to a Scrite forum topic). No new source rows were added.
+
+**Must-fix**
+- M1 — fixed: I1 moved to "Ideas rejected"; Offscreen listed first among screenplay-app partials with its listing wording, "mechanism not stated, so a heading-seeded story day may already exist there", labelled a listing claim; Summary and novelty log (§2 I1 row, I1 Offscreen line and verdict) updated.
+- M2 — fixed: "checks found only in novel tools / 3 G3 domains" removed from the deliverable and withdrawn in the log; rejection now lists ScreenWeaver (G2, AI-branded "timeline problems"), Aeon dependency violations (G2), OpenDraft PR #461 red effect-before-cause links, StoryOS, Novelium, NovelGPT, with correct domains.
+- M3 — fixed: ScreenWeaver row added to the I2 closest-existing table (opp-355, AI, vendor claim); novelty field rewritten link by link (PDF/Word import, anchored notes with resolve, statuses across rounds, Scriptation change flag, ScreenWeaver AI "addressed" check, Airtable); NEW part stated as the deterministic ledger inside a script editor; added a paragraph on why ScreenWeaver's claim sank I6 but not I2 and that the margin is thin (a reader counting single links would reject I2 too).
+- M4 — fixed: recount to 7 independent voices (4 tracking routine: opp-127, opp-126, opp-145 [all PRO], opp-407; 3 anchoring: use-207, opp-135, the forum user behind opp-120); Scrite row relabelled (owner-filed item relaying a forum request); opp-118 and use-225/use-141/use-122 listed as not counted; Evidence strength 4 → 3; total 26 → 25/35; Method gains the maintainer-item counting rule.
+- M5 — fixed: Method, Summary, Limitations and log §1 now say 248 = the 208 task 01–05 domains (incl. every protocol competitor) + 40 first visited in task 06 (G1 1, G2 14, G3 25, fixer-recomputed from sources.csv); "214 of 222 site units checked", with the 8 unchecked units named; "all 248" removed.
+
+**Should-fix**
+- S1 — fixed: N for I2 = 213 (Notion unverifiable), stated once with the rule in Method; log counting rule gives 213 for I1/I2 and 214 for I4. No "214 sites" phrase remains in the deliverable.
+- S2 — fixed: "Check depth was uneven" paragraph in Method (combined G3 queries, results only, 14 with no on-site page) plus a Limitations bullet and a log coverage-gap bullet.
+- S3 — fixed (option 1): I4 moved to "Ideas rejected" as a narrow increment like I3/I5; Offscreen's "An empty square shows where a thread goes quiet" (listing claim) and Draftwell Pro's computed "goes dark" chapters added, in the deliverable and the log.
+- S4 — fixed: Offscreen now "claimed by its App Store listing" in the Summary, the Part A novelty row, the massive-impact note, the verdict bullets and the I7 row.
+- S5 — fixed: use-207 dropped from I1 (13 threads, 9 screenplay, 3 coordinator/supervisor voices), kept for I2.
+- S6 — fixed: Novelium contradiction surfaced with opp-430 in the I1 rejection and the I6 row.
+- S7 — fixed: ScriptNoted caveat in the Summary; the search-summary description added at I2 as [UNVERIFIED] with what it would mean if true.
+- S8 — fixed: Inkwell (opp-417) added to "Other screenwriting editors and tools"; row renamed "Prose tools" with Fictionary (opp-420), Draftwell Pro (opp-404) and Qenna (opp-433, labelled a listing claim).
+
+**Nits**
+- N1 — fixed: no "dated undated" remains (rebuilt from the CSV date field; opp-309/369/370 no longer cited).
+- N2 — fixed in the deliverable ("Community contributor via OpenDraft GitHub"); the sources.csv publisher field for opp-267 still holds the username, because the fixer may only change used flags there.
+- N3 — answered, not applied: logging the bibisco blog would need a new sources.csv row, which is outside the fixer's permissions. The unverified snippet sentence was removed from the deliverable; with I4 rejected it no longer bears on any verdict. The log keeps its existing "unverified" note.
+- N4 — fixed: Limitations now lists LivingWriter (opp-327), Filmustage (opp-367) and Cast & Crew's AI-assistants link (edge-041); log updated too.
+- N5 — answered: convention recorded in Method (search logs and blocked pages cited only as search evidence; 16 cited rows keep used=no). Flags left unchanged, since the fixer may flip only newly cited IDs; the coordinator can set them if preferred.
+- N6 — fixed: presence row now says 11 coded in task 06 (ui-245 first logged in task 05) and 3 working writers.
+- N7 — fixed: opp-125 and opp-162 (I1) and ui-233 (I4) labelled "practice context" in the rejected entries; a counting rule was added to Method.
+- N8 — fixed: both inferences now start with "Inference:".
+- N9 — fixed: the I1 rejection says the pain falls mainly on production roles. The I1 rubric was dropped along with the idea.
+
+**Other.** I2 Novelty stays at 3 (the reviewer's suggested total of 25/35), with the reasoning that the change flag exists in a screenwriting-industry tool. All coordinator decisions were applied; none conflicted with the notes. Self-check after fixes: 197 definitions = 197 uses, all IDs in sources.csv, URLs and tiers match, longest quote 18 words, 8 tables consistent, Summary 6 lines.
+
+Totals: must-fix 5/5 fixed; should-fix 8/8 fixed; nits 7 fixed, 2 answered (N3, N5).

@@ -2,22 +2,20 @@
 
 ## Summary
 
-- **Part A: build the character graph as part of something else, not as a headline feature.** Hand-drawn relationship graphs already ship in Story Architect, Scrite and OpenDraft.[^edge-131][^ui-120][^opp-258] Views derived from the script ("who shares scenes with whom") ship in OpenDraft v2.19.0, the new Offscreen editor and a Beat plugin.[^opp-259][^opp-427][^opp-234]
-- On the skill rubric a manual graph scores **17/35** and a script-derived view **22/35**. Frequency, severity and workaround cost score 2/2/2 and 3/3/3, so **neither reaches the "massive impact" bar**.
+- **Part A: build the character graph as part of something else; it is not a "massive" change.** Hand-drawn relationship graphs already ship in Story Architect, Scrite and OpenDraft.[^edge-131][^ui-120][^opp-258] Views derived from the script ("who shares scenes with whom") ship in OpenDraft v2.19.0 and a Beat plugin, and Offscreen's App Store listing (v1.1, Nov 2026) claims one.[^opp-259][^opp-234][^opp-427] A manual graph scores **17/35** and a script-derived view **22/35**; frequency, severity and workaround cost score 2/2/2 and 3/3/3, below the "massive" bar.
 - *Recommendation:* grow customapp's "Follow a character" filter into a presence-and-pairing view computed from the script, with long-absence flags and optional relationship labels the writer types in. Do not build a stand-alone relationship canvas.
-- **Part B keeps three non-AI workflows; none scores "massive".**
-  - (1) A **notes ledger that survives rewrites** (26/35, the best bet): 10 independent threads, 3 from working writers. The full workflow was not found in 214 sites / 119 pages checked as of 2026-12-17.
-  - (2) A **story clock seeded from scene headings, with same-time checks** (23/35): 14 threads. Similar checks exist only in novel-writing tools; none was found in a screenplay editor (214 sites / 139 pages).
-  - (3) A **storyline gap check** (22/35, narrow): 9 threads. It adds a "pages since last seen" metric to storyline lanes that already exist (214 sites / 116 pages).
-- **Rejected:** per-scene page budgets (merged into OpenDraft on 2026-12-15, not yet released), scene-level draft comparison (Inkwell's free Screenplay Diff already does it) and who-knows-what tracking (claimed by AI-branded ScreenWeaver; only one screenwriter hint).
-- Evidence base: 346 task-06 source rows and a novelty check across 248 domains. r/Screenwriting could not be read.
+- **Part B: one novel non-AI workflow survives, a notes ledger across drafts (25/35), and it is not "massive" either (frequency, severity and workaround cost 3/3/4).** Seven independent voices describe the need; four of them describe the manual tracking routine.[^opp-127][^opp-126][^opp-145][^opp-407] Single links exist elsewhere: Scriptation flags changed text under notes carried into a new PDF draft, ScreenWeaver claims an AI check of whether a draft addresses notes, and OpenDraft has resolve/assign plus an unreleased PDF-notes import.[^opp-364][^opp-355][^opp-261][^opp-265] The deterministic ledger itself (memo → notes → linked scenes → status with reason → changed-scene flag → notes-response export, inside the script editor) was not found in 213 sites / 119 pages checked as of 2026-12-17. One possible notes product, ScriptNoted, could not be checked.[^opp-504]
+- **Two strong-demand ideas failed the novelty test:** a story clock with same-time checks (13 threads) and a storyline gap check (9 threads). Parts of both already appear in screenplay apps: story-day fields in OpenDraft, Story Architect and Celtx; a per-scene story day and a thread grid in Offscreen's listing ("An empty square shows where a thread goes quiet"); and AI-branded "timeline problems" flags in ScreenWeaver.[^opp-262][^opp-245][^opp-213][^opp-427][^opp-351] *Recommendation:* customapp could still build them to compete with Final Draft, which offers neither, but they are not novel.[^fd-101][^opp-200]
+- **Three ideas were rejected earlier:** per-scene page budgets (merged into OpenDraft on 2026-12-15, not yet released), scene-level draft comparison (Inkwell's free Screenplay Diff already does it) and who-knows-what tracking (claimed by AI-branded ScreenWeaver; only one screenwriter hint).[^opp-266][^opp-416][^opp-351]
+- Evidence base: 346 task-06 source rows, and a novelty check over 248 domains (the 208 visited in tasks 01–05 plus 40 first visited in task 06), 214 of 222 site units checked. r/Screenwriting could not be read.
 
 ## Method
 
 **Evidence base.** Task 06 logged **346 rows** in `research/sources.csv` (task column 06): 150 T1, 64 T2, 117 T3 and 15 T4.
 - **17 rows are site-search logs.** Each records one batch of queries run against a help centre, a forum API or GitHub. They are queries, not pages.
 - **21 rows could not be read** (HTTP 403, 404, 410 or 429, or a DNS failure).
-- **308 rows are pages that were read.** 277 rows are marked as used.
+- **308 rows are pages that were read.** 278 rows are marked as used.
+- Search logs and blocked pages are cited in this file only as evidence that a search ran or that a page could not be read. In `research/sources.csv`, 16 of these cited rows keep `used_in_deliverable=no`, because they supplied no content.
 
 The task's hard minimum of 15 unique sources and its target of 50+ are both met. Sources from tasks 01–05 are re-cited by their existing IDs and are not counted in the 346.
 
@@ -42,23 +40,29 @@ Raw notes are in `research/notes/task06/`. The per-idea novelty log, with every 
 - One thread counts as one independent voice, and the same poster counts once.
 - A need qualifies when it has at least 3 distinct threads.
 - "PRO" means the writer states professional credits. The claim is recorded; identity was not verified.
+- Tracker items filed by a project's own maintainers count only when they relay a user's request, and then once, for that user.
+- Rows that describe how writers or rooms work, without a complaint, workaround or wish, are labelled "practice context".
 
-**Novelty check.** It covered every domain visited in tasks 01–05 plus the protocol's competitor list: **248 domains** in three groups.
+**Novelty check.** It covered **248 domains**: the 208 domains visited in tasks 01–05, which include every competitor on the protocol's list, plus 40 domains first visited in task 06 slices T and U. They form 222 site units in three groups:
 - **G1:** 20 screenwriting-vendor sites (40 domains).
 - **G2:** 35 sites for plotting, novel-writing, whiteboard and production tools (41 domains).
 - **G3:** 167 other domains: review sites, press, forums, educators, guilds, standards bodies, job boards and academic sites.
 
-**214 site units were checked:** 19 in G1, 33 in G2 and 162 in G3. Roughly 40 unrestricted web searches were added. The checks used four methods:
+Of the 40 domains first visited in task 06, 1 is in G1, 14 are in G2 and 25 are in G3.
+
+**214 of the 222 site units could be checked:** 19 in G1, 33 in G2 and 162 in G3. Eight could not: three Reddit hosts (skipped by rule), World Anvil (blocked), WriteSeen (renders only with JavaScript), the Writers Store product search (HTTP 429), and lifehacker.com and bbc.co.uk (refused by the search tool). Roughly 40 unrestricted web searches were added. The checks used four methods:
 - site-restricted web searches;
 - vendor help-centre search APIs, such as 17 Final Draft queries and 15 Celtx queries;[^opp-200][^opp-212]
 - manuals and change logs, searched in full;[^fd-101][^fi-101]
 - GitHub issue and pull-request searches of Beat, Trelby, KIT Scenarist, Scrite and OpenDraft.[^opp-238][^opp-239][^opp-247][^opp-251][^opp-263]
 
-Each idea's result is phrased "not found in N sites / M pages":
-- **N** counts the site units checked where the idea's new part was not found.
+**Check depth was uneven.** Each G1 and G2 site got its own searches, help-centre queries, manual reads or GitHub searches. Most of the 162 G3 domains were checked with one to three combined site-restricted searches that covered all seven ideas at once, often one query shared across two or three domains, and only the search results were read. For 14 of them no on-site page came back at all. A "not found" on a G3 domain is weak evidence.
+
+The surviving idea's result is phrased "not found in N sites / M pages":
+- **N** counts the site units checked for that idea where its new part was not found. Units that could not be verified for that idea are left out. For the notes ledger, Notion's template pages showed no feature text, so N is 214 − 1 = **213**.
 - **M** counts the readable pages cited for that idea in the novelty tables. Search logs and unreadable pages are excluded.
 
-**Scoring.** Every idea is scored 1–5 on the seven dimensions of the `unmet-needs-discovery` rubric. "Massive workflow impact" is read as a score of at least 4 on frequency, severity and workaround cost together. The scores are judgements tied to the cited evidence.
+**Scoring.** The character graph (Part A) and the surviving Part B idea are scored 1–5 on the seven dimensions of the `unmet-needs-discovery` rubric; rejected ideas are not scored. "Massive workflow impact" is read as a score of at least 4 on frequency, severity and workaround cost together. The scores are judgements tied to the cited evidence.
 
 **Non-AI rule.** Every Part B design uses only scene headings, character cues, page positions and the writer's own input. Ideas whose best solution needs a model are rejected.
 
@@ -73,7 +77,7 @@ Both kinds already exist, including inside screenplay editors.
 | Product | Manual or derived | What it does | Status | Sources |
 |---|---|---|---|---|
 | **OpenDraft** (open-source screenplay editor) | **Both** | **Derived:** a Character Presence Map (characters × scenes; square size = amount spoken). A Character Interactions grid for the top 12 speakers shows, for each pair: "Scenes together", "Exchanges" (one speaks straight after the other) and "First together", plus a "Never in a scene together" list. **Manual:** a Relationship Map with typed, colour-coded links (Allies, Rivals, Family and others) and a Stable/Tense/Complex state. | Shipping in v2.19.0 | [^opp-259] [^opp-258] [^opp-059] |
-| **Offscreen** (Fountain editor for iOS, iPadOS and macOS) | Derived | Its listing says it reads the script and works out, for each scene, who is present and who has met whom. A who-knows-whom map runs scene by scene. No AI is mentioned. | v1.1, Nov 2026; vendor listing, not verified in the app | [^opp-427] |
+| **Offscreen** (Fountain editor for iOS, iPadOS and macOS) | Derived | Its listing says it reads the script and works out, for each scene, who is present and who has met whom. A who-knows-whom map runs scene by scene. The listing says "No AI." | v1.1, Nov 2026; vendor listing, not verified in the app | [^opp-427] |
 | **Beat** (open-source, macOS) | Derived, via plugins | The official Character Connections plugin computes which characters share scenes and draws a network graph with line counts. It computes the graph once each time it is run, and its links carry no weights or types. Map Appearances by Scene plots each character's appearances in rows sized by page length; it builds on a plugin made after a 2021 user request for a character-appearance map. | Plugins dated 2024 and 2026 | [^opp-234] [^opp-237] [^opp-235] [^use-137] |
 | **Scrite** | Manual graph plus derived matrix | The writer types relationships in free text, and a force-directed graph displays them. Its Scene tab shows only the characters present in a scene. Since v0.7 the graphs have their own tab. Derived: a Scene-Character Matrix (PDF/CSV) and presence charts. Presence is tagged automatically from dialogue; silent characters are added by hand or by a scan. | Graph documented at v0.5.0 beta (2020) | [^ui-120] [^opp-030] [^opp-249] [^opp-250] |
 | **Story Architect (Starc)** | Manual, plus a derived report | A relations editor with hand-arranged characters, Alt-drag to connect, a viewpoint for each side, line styles, a focus mode and image export. It has no link to scenes. A separate derived Characters Activity report exists. | Current help pages | [^edge-131] [^ui-139] |
@@ -81,9 +85,9 @@ Both kinds already exist, including inside screenplay editors.
 | **ScreenWeaver** (AI-first screenplay app) | Claimed | A comparison table lists "relationship maps" without detail. The timeline shows each character's screen time and can report that a character has not spoken in 15 pages. | Vendor blog, 2026; vendor claim | [^opp-353] |
 | **Final Draft 13** | Neither (tables only) | The Navigator shows presence columns and counts for each scene. An official video says it shows "how often characters interact". The knowledge base suggests a workaround: tag characters ENEMY/FRIEND/NEUTRAL to see relationships scene by scene. There is no graph. | FD13 | [^fd-101] [^fd-264] [^fd-145] |
 | **Fade In** | Neither | A character report (speaking and non-speaking appearances) and a dialogue report only. | Change log to 4.2.0 | [^fi-101] |
-| Other screenwriting editors | Derived lists and charts | WriterDuet: an Any/All character filter with text output. Trelby: a static PDF dialogue chart. Highland: an Overview that highlights one character across the script. Arc Studio: a Cast report. Celtx: Characters by Scene. Movie Magic Screenwriter 6.8: scene character lists, including non-speaking characters. | Various | [^ui-134] [^ui-137] [^opp-224] [^opp-210] [^opp-215] [^opp-254] |
+| Other screenwriting editors and tools | Derived lists and charts | WriterDuet: an Any/All character filter with text output. Trelby: a static PDF dialogue chart. Highland: an Overview that highlights one character across the script. Arc Studio: a Cast report. Celtx: Characters by Scene. Movie Magic Screenwriter 6.8: scene character lists, including non-speaking characters. Inkwell's free web tools: a Dialogue & cast balance check and a Pacing map of cast arrivals. | Various | [^ui-134] [^ui-137] [^opp-224] [^opp-210] [^opp-215] [^opp-254] [^opp-417] |
 | Novel-writing, worldbuilding and canvas tools | Manual | Campfire's relationship web; Aeon Timeline's mind map and events × characters grid; Kanka's relations web (manual links plus automatic @mention links); a Milanote template; Plottr's Family Tree (2025); WriteO's map drawn from character profiles. | Various | [^ui-111] [^ui-123] [^opp-022] [^opp-023] [^opp-029] [^opp-316] [^opp-057] |
-| Plugins for prose writers | Derived from the text | Obsidian StoryLine links scenes to characters using tags, wikilinks and plain-text name mentions. Character Relation Helper derives relationship *types* from a rule-based word list (61 downloads). | Various | [^opp-028] [^opp-027] |
+| Prose tools | Derived from the text | Obsidian StoryLine links scenes to characters using tags, wikilinks and plain-text name mentions. Character Relation Helper derives relationship *types* from a rule-based word list (61 downloads). Fictionary's StoryTeller links characters to scenes when a manuscript is imported (method not stated). Draftwell Pro, a non-AI novel app, shows which scenes mention each character and the chapters where a character goes dark. A third-party listing says Qenna Writer tracks which characters appear across scenes automatically. | Various; Qenna is a listing claim | [^opp-028] [^opp-027] [^opp-420] [^opp-404] [^opp-433] |
 | Research and earlier products | Derived | Moviegalaxies parses 857 titles scene by scene into networks of who speaks with whom. A Stanford project parsed 580 movie scripts with regular expressions. ScripThreads draws co-presence and absence graphs. Sophocles, discontinued around 2008, had a social graph. | Research / discontinued | [^opp-019] [^opp-021] [^opp-015] [^opp-419] [^opp-446] |
 
 **Deriving the graph is cheap and deterministic.**
@@ -103,7 +107,7 @@ So the type of each relationship must come from the writer, as it does in Starc,
 | Relationship map or character web, any form | **14**: 7 on Writers Stack Exchange, 5 on the Literature & Latte forum, 1 on Stage 32, 1 in Story Architect's GitHub | 2013–2023 | Mostly novelists, web-novel writers and worldbuilders | **2** | [^opp-005] [^opp-006] [^opp-008] [^opp-031] [^opp-034] [^opp-045] [^opp-040] |
 | A map derived from the script of who talks to whom | **1** | 2017 | A writer of "fledgling scripts" | 1 | [^opp-034] |
 | Relationship lists or family trees in app reviews (task 03) | 3 reviews, all of one novel planner (Story Planner) | — | Novel-planner users | 0 | [^use-047] [^use-048] |
-| Character presence and absence, kept in sync with rewrites | **17**: 11 found in task 06 plus 6 from task 03 | 2008–2025 | 8 of the 11 new threads are about screenplays; 2 are from working writers | Most | [^opp-105] [^opp-123] [^opp-138] [^opp-151] [^ui-245] [^use-237] [^use-137] |
+| Character presence and absence, kept in sync with rewrites | **17**: 11 coded in task 06 (one of them, ui-245, first logged in task 05) plus 6 from task 03 | 2008–2025 | 8 of the 11 are about screenplays; 3 are from working writers (the *Fido* co-writer, John August, Jeffrey Scott) | Most | [^opp-105] [^opp-123] [^opp-138] [^opp-151] [^ui-245] [^use-237] [^use-137] |
 | Craft and vendor advice telling screenwriters to chart relationships or check presence | 8 sources | 2010–2026 | Educators, vendors, a screenwriters' association | n/a | [^opp-037] [^opp-061] [^opp-048] [^opp-060] [^opp-041] [^ui-233] [^opp-044] [^ui-236] |
 
 **Presence and absence carry most of the screenwriter demand, as they did in task 03.** Task 03's coding found character-tooling threads asking about appearances and auto-updating maps, not relationship graphs.[^use-137][^use-237][^use-158] The task 06 evidence:
@@ -117,7 +121,7 @@ So the type of each relationship must come from the writer, as it does in Starc,
 **Relationship mapping is a recognised craft idea, but mostly a one-off development exercise.**
 - Truby's character web is a way of thinking, in which characters define one another. He does not recommend drawing a diagram.[^opp-002]
 - Art Holcomb's relationship chart is a character × character grid recording how A sees B (+, − or =).[^opp-044]
-- The International Screenwriters' Association lists a TV room whiteboard of main relationships and the incidents that change them.[^ui-233]
+- The International Screenwriters' Association lists a TV room "Character Arcs" whiteboard holding the main relationships and the critical incidents that define the main characters.[^ui-233]
 - Final Draft's blog tells TV-ensemble writers to chart the relationships, but names no tool.[^opp-037]
 - StudioBinder says such maps are drawn while outlining, in writers' rooms and by script analysts.[^opp-041]
 
@@ -135,7 +139,7 @@ So the type of each relationship must come from the writer, as it does in Starc,
 - Script Reader Pro warns that character bios lead into a "wormhole of backstory" and recommends one sentence per character.[^opp-050]
 - On a British Comedy Guide thread, about 4 of 11 posters (some of them screen and pilot writers) called bios a waste. They noted that characters change as the story develops, so early documents go stale.[^opp-051]
 
-Bios are not maps, but the same objection applies to a manual relationship map: busywork that drifts out of date.
+Inference: bios are not maps, but the same objection applies to a manual relationship map: busywork that drifts out of date.
 
 **Manual maps are fiddly, and they drift.**
 - A Campfire reviewer needed a YouTube tutorial to set up connections and could not mark two characters as a couple.[^opp-052]
@@ -161,7 +165,7 @@ Bios are not maps, but the same objection applies to a manual relationship map: 
 | Job | Frequency | What writers use today | Which version helps | Sources |
 |---|---|---|---|---|
 | Breaking story / development | Once per project, rarely revisited | Truby's web (in the head), Holcomb's grid, Milanote or Scapple maps | Manual graph with typed links | [^opp-002] [^opp-044] [^opp-029] [^opp-031] |
-| TV room / series bible | Once per season, updated as episodes are broken | A "Character Arcs" whiteboard; relationship charts | Manual typed links, pinned to the episode or scene where they change | [^ui-233] [^opp-037] [^opp-041] |
+| TV room / series bible | Once per season or series (judgement; the sources describe the boards, not how often they change) | A "Character Arcs" whiteboard; relationship charts | Manual typed links, pinned to the episode or scene where they change | [^ui-233] [^opp-037] [^opp-041] |
 | Ensemble balance and pairing variety | Every draft and every notes round | Screen-time grid; character × scene spreadsheet; cards coloured by character | Derived pair matrix plus presence | [^opp-060] [^use-237] [^ui-245] [^opp-045] |
 | Protagonist and character presence check | Every draft; also script readers writing coverage | Counting pages; Navigator columns; letter codes on cards | Derived presence with gap flags | [^opp-048] [^opp-061] [^ui-236] [^use-137] |
 | Rewriting after notes | Every notes round | A second outline written by hand to see ripple effects | A derived view that recomputes (manual maps drift) | [^ui-246] [^opp-035] |
@@ -176,12 +180,12 @@ The jobs that recur every draft are served by derived data. The jobs that need r
 | Pain severity | 2 | 3 | No draft error was traced to a missing relationship map; the only complaints are clutter, from novelists with big casts. Presence problems are real: writers overestimate presence, and ensembles drift into imbalance. | [^opp-006] [^opp-008] [^opp-048] [^opp-060] |
 | Workaround cost | 2 | 3 | A pencil sketch or a free template takes minutes to redraw. Presence spreadsheets and card codes must be rebuilt after every rewrite. | [^opp-007] [^opp-029] [^use-237] [^ui-236] [^ui-245] [^opp-035] |
 | Evidence strength | 2 | 3 | 14 relationship-map threads, but only 2 from screenwriters. 17 presence threads from 2008–2025, including working writers, but only 1 explicit ask for a derived who-talks-to-whom map. | [^opp-034] [^opp-045] [^opp-105] [^ui-245] |
-| Novelty | 1 | **1** (slice T scored 4; lowered after the novelty check) | Manual graphs ship in Starc, Scrite and OpenDraft. Derived interaction views ship in OpenDraft v2.19.0, Offscreen v1.1 and a Beat plugin. Only a single live view combining them was not found. | [^edge-131] [^ui-120] [^opp-258] [^opp-259] [^opp-427] [^opp-234] |
+| Novelty | 1 | **1** (slice T scored 4; lowered after the novelty check) | Manual graphs ship in Starc, Scrite and OpenDraft. Derived interaction views ship in OpenDraft v2.19.0 and a Beat plugin, and Offscreen's v1.1 listing claims one. Only a single live view combining them was not found. | [^edge-131] [^ui-120] [^opp-258] [^opp-259] [^opp-427] [^opp-234] |
 | Fit with screenwriting conventions | 3 | 5 | A sits outside the script and drifts. B is computed from scene headings and character cues, the format's own structure. | [^opp-035] [^opp-021] [^opp-054] |
 | Build feasibility (non-AI) | 5 | 4 | A is a simple node-and-link editor. B is a short deterministic parse that needs guards for long scenes, silent presence, per-episode slicing and relationship types entered by the writer. | [^opp-054] [^opp-015] [^opp-059] [^opp-047] [^opp-062] |
 | **Total /35** | **17** | **22** | | |
 
-**Massive-impact test:** A scores 2/2/2 and B scores 3/3/3 on frequency, severity and workaround cost. **Neither reaches the bar**, and the evidence does not support calling a character-relationship graph a massive change to screenwriters' workflows. Slice T's draft score for B (25/35) came before the novelty check found OpenDraft's pair grid, Offscreen and Beat's plugin. Lowering novelty from 4 to 1 brings B to 22/35.
+**Massive-impact test:** A scores 2/2/2 and B scores 3/3/3 on frequency, severity and workaround cost. **Neither reaches the bar**, and the evidence does not support calling a character-relationship graph a massive change to screenwriters' workflows. Slice T's draft score for B (25/35) came before the novelty check found OpenDraft's pair grid, Offscreen's listing and Beat's plugin. Lowering novelty from 4 to 1 brings B to 22/35.
 
 ### Verdict: build / build as part of something else / don't build
 
@@ -189,7 +193,7 @@ The jobs that recur every draft are served by derived data. The jobs that need r
 
 *Recommendation:* do not build a stand-alone relationship graph as a headline feature.
 - The manual version is commonplace: three screenplay editors already ship one.
-- A derived version already ships in two editors and as a plugin.
+- A derived version already ships in OpenDraft and as a Beat plugin, and Offscreen's App Store listing claims one.
 - Screenwriters show little demand for either as a "graph".[^edge-131][^ui-120][^opp-258][^opp-259][^opp-427][^opp-234]
 
 Instead, build the derived presence-and-pairing data into the Story Board. The recurring jobs (presence checks, ensemble balance, ripple effects of a rewrite) happen every draft. Derived data serves them and stays in sync; manual maps do not.[^opp-048][^opp-060][^opp-035] Market it as an ensemble and presence check, not as a "relationship web".
@@ -200,7 +204,7 @@ This agrees with two earlier recommendations: task 05's Rec 3 (grow "Follow a ch
 
 *Recommendation:* ship these seven parts, in this order:
 
-1. **Put it inside the Story Board, not on a separate canvas.** Extend "Follow a character" to select several characters with Any/All logic, and dim the other scenes rather than hiding them. WriterDuet's Any/All filter shows the query is useful, but it only returns text.[^ui-134]
+1. **Put it inside the Story Board, not on a separate canvas.** Extend "Follow a character" to select several characters with Any/All logic, and dim the other scenes rather than hiding them. Inference: WriterDuet's Any/All filter suggests the query is useful, but it only returns text.[^ui-134]
 2. **Presence lanes.** One row per character, across scenes sized by page length, marking speaking versus present-but-silent. Compute it from character cues. Add silent presence from names found in action lines, plus the writer's own additions. OpenDraft lists names "Referred in Script"; Scrite scans for silent characters; Beat's plugin sizes cells by page length.[^opp-059][^opp-249][^opp-235]
 3. **Absence flags with thresholds the writer sets.** Craft sources suggest two defaults:
    - flag a lead missing for more than two consecutive scenes or five pages;[^opp-048]
@@ -217,40 +221,58 @@ Effort is about M (medium) by task 04's estimate. The view is deterministic from
 
 ## Part B — Unmet non-AI workflows
 
-Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 independent threads. Each was checked against all 248 domains; the full log is `research/notes/06-novelty.md`. **Three survive**, each cut down to the part that was not found anywhere. Four are rejected (see "Ideas rejected"). The survivors are ranked by rubric total. None reaches the "massive" bar.
+Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 independent threads, and each was checked across the site units described in Method. The full log is `research/notes/06-novelty.md`.
 
-### 1. Notes ledger that survives rewrites (I2)
+**How the novelty test was applied.** The task requires a kept idea not to appear on any website looked at. Here an idea is rejected when a screenwriting app already offers part of the idea's deterministic core: shipping, merged but unreleased, or only claimed on a vendor page or store listing. Single links that exist only in crew PDF tools, prose tools or AI-branded claims are listed as partial matches and stated precisely.
 
-- **The hint: what users say (≥3 independent threads, cited).** Slice U found **10 distinct threads (2015–2025), 3 of them from working writers**. The novelty check added an eleventh. Four sources describe the whole manual routine:
+**One idea survives: the notes ledger across drafts (I2). It does not reach the "massive" bar.** Two ideas with strong demand, the story clock (I1) and the storyline gap check (I4), were kept in the draft. After review they failed the test above, because Offscreen's listing, ScreenWeaver's claims and existing story-day and plotline features already cover parts of them. They are now under "Ideas rejected" with the other four.
 
-  | Year | Who | What they do today | Sources |
-  |---|---|---|---|
-  | 2025 | Writer of commissioned TV movies (PRO) | Keeps Final Draft on the left half of the screen and a Word notes document on the right. Greys out each note once it is addressed, and copies rejected notes into an email with her reasons. Turns on scene numbers so notes point to scenes rather than shifting pages. | [^opp-127] |
-  | 2025 | Writer in a series writers' room (PRO) | Sorts notes into Definitely / Maybe / No Way, then writes a "Work Order" document to cross items off. | [^opp-126] |
-  | 2022 | Guild column (WGA West member; PRO) | A "Rewrite Map": numbers every scene with its purpose and marks which scenes answer which note (keep, plan, struck through when done). Saves the map each draft and relabels it before the next round of notes. | [^opp-145] |
-  | 2024 | Writer described in a Scriptation review | Turns a manager's PDF notes into a checklist by hand. | [^opp-407] |
-  | 2025 | Script coordinator on a large TV series (podcast letter) | Script-supervisor software ties notes to locked pages, so pages have to stay locked. | [^use-207] |
-  | 2015–16 | Ex-Celtx screenwriter and others, Scrivener forum | Adds placeholder scene numbers so readers' comments can cite scenes; another keeps scene numbers by hand in a metadata column. | [^opp-135] |
-  | 2020 | Scrite users (2 GitHub issues) | Asked to attach notes to each scene and to see which scenes carry notes; both requests were shipped. | [^opp-118] [^opp-120] |
-  | 2020–21 | Task 03 seeds (3 threads) | Extra notes to track shifting timelines in a remote room; notes printed with the script; outline notes linked to the script. | [^use-225] [^use-141] [^use-122] |
+### 1. Notes ledger across drafts (I2)
+
+- **The hint: what users say (≥3 independent threads, cited).** After the review's recount, **7 independent voices (2015–2025)** express the need. Four describe the manual routine of tracking which notes were addressed; three of those four are working writers (PRO). Three more ask for notes anchored to scenes rather than shifting pages.
+
+  | Year | Who | What they do today | Kind of hint | Sources |
+  |---|---|---|---|---|
+  | 2025 | Writer of commissioned TV movies (PRO) | Keeps Final Draft on the left half of the screen and a Word notes document on the right. Greys out each note once it is addressed, and copies rejected notes into an email with her reasons. Turns on scene numbers so notes point to scenes rather than shifting pages. | Tracking routine | [^opp-127] |
+  | 2025 | Writer in a series writers' room (PRO) | Sorts notes into Definitely / Maybe / No Way, then writes a "Work Order" document to cross items off. | Tracking routine | [^opp-126] |
+  | 2022 | Guild column (WGA West member; PRO) | A "Rewrite Map": numbers every scene with its purpose and marks which scenes answer which note (keep, plan, struck through when done). Saves the map each draft and relabels it before the next round of notes. | Tracking routine | [^opp-145] |
+  | 2024 | Writer described in a Scriptation review | Turns a manager's PDF notes into a checklist by hand. | Tracking routine | [^opp-407] |
+  | 2025 | Script coordinator on a large TV series (podcast letter) | Script-supervisor software ties notes to locked pages, so pages have to stay locked. A host replies that vendors should key notes by scene. | Anchoring | [^use-207] |
+  | 2015–16 | Scrivener forum users | One adds placeholder scene numbers so readers' comments can cite scenes; another keeps scene numbers by hand in a metadata column. | Anchoring | [^opp-135] |
+  | 2020 | One Scrite user, through the Scrite forum | Asked to see which scenes carry notes. The project owner filed the request in the tracker as a link to the forum post, and it shipped. | Anchoring | [^opp-120] |
+
+  Not counted: Scrite issue #14, a to-do item filed by a project collaborator,[^opp-118] and three task-03 seeds that concern shifting timelines, printing notes and linking outline notes rather than tracking notes across drafts.[^use-225][^use-141][^use-122]
 
   The vendor side confirms the practice:
   - Final Draft's own blog prescribes the manual routine: gather notes in one Word document and cross them off, or tick a box for each note.[^opp-201][^opp-202]
   - In 2018 Plot Devices published a free Airtable template that organises screenplay readers' notes by draft and by reader.[^opp-345]
 - **The underlying need.** For every note on every draft, the writer needs to know three things: whether it was addressed, where, and if not, why not. The writer also needs to show this to whoever gave the note, without retyping the notes each round and without losing their anchors when pages shift.
-- **Novelty check.** Queries included "notes tracker", "track studio/producer/network notes", "note status", "rewrite map", "work order", "resolve comments" and "notes memo". They ran on all 214 site units:
+- **Novelty check.** Queries included "notes tracker", "track studio/producer/network notes", "note status", "rewrite map", "work order", "resolve comments" and "notes memo". They ran on the 213 site units checkable for this idea:
   - help-centre APIs and manuals of the screenwriting vendors;[^opp-200][^opp-204][^opp-205][^opp-212][^opp-252][^fd-101]
   - GitHub issue searches of the open-source editors;[^opp-238][^opp-251][^opp-263]
-  - the G2 tool sites and the G3 domains;
+  - the G2 tool sites and the G3 domains (most G3 domains through one to three combined searches; see Method);
   - 5 broad web searches.
 
-  **The full workflow was not found in 214 sites / 119 pages checked as of 2026-12-17.** That workflow runs: memo split into notes → notes linked to scenes → a status that requires a reason when a note is declined → a flag on each note showing whether its linked scenes changed in the next draft → a notes-response document. No screenplay editor checked offers the declined-with-reason status, the change flag or the response document. One possible notes product, ScriptNoted, could not be reached and remains unassessed.[^opp-504]
+  **What already exists, link by link** (each on a site that was checked):
+  - *Reviewers' notes imported as separate items:* OpenDraft turns a marked-up PDF's comments into notes on the matched words (merged 2026-12-13, not yet released).[^opp-265] Editorialist imports an editor's Word comments, for prose in Obsidian.[^opp-406]
+  - *Notes anchored to text, with resolve:* OpenDraft records who resolved a note and when, and can reopen or assign it.[^opp-261] Beat's Review Manager plugin anchors reviews to text and tags them with hashtags.[^opp-236]
+  - *Statuses across rounds, with replies:* Editorialist has accept, reject, rewrite, defer and archive, tracks rounds across drafts and writes responses back as comment replies, but only for prose.[^opp-406]
+  - *A flag where noted text changed in the next draft:* Scriptation flags changed text under notes carried into a new PDF draft. It is an annotation tool for cast, crew and executives, with no note status and no memo or scene ledger.[^opp-364]
+  - *A check of whether a draft addresses notes:* ScreenWeaver says writers can mark map sequences with notes and that its AI then tests whether the draft addresses them. This is an AI feature and a marketing claim.[^opp-355]
+  - *Notes organised by draft and reader:* the 2018 Airtable template, outside any editor.[^opp-345]
+
+  **Not found in 213 sites / 119 pages checked as of 2026-12-17:** the deterministic ledger inside a script editor, running memo → individual notes → linked scenes → a status that needs a reason when a note is declined → a flag when the linked scenes change in the next draft → a notes-response export. No screenplay editor checked offers a declined-with-reason status, a changed-scene flag on notes or a response document.
+
+  **Why this idea survives when the story clock and the gap check did not.** Those two were rejected because non-AI screenplay editors (OpenDraft, Story Architect, Celtx, and Offscreen's listing) already offer pieces of their deterministic core. Here the pieces nearest the core sit in a crew PDF tool (Scriptation's change flag) and in an AI claim (ScreenWeaver), not in a writer's screenplay editor. The margin is thin: a reader who counts any single link on any screenwriting-industry site would reject this idea too. ScreenWeaver's AI claim weighs less here than in the who-knows-what rejection, where its claim covered that idea's whole new part and only one screenwriter had asked for it.[^opp-351][^opp-153]
+
+  One possible notes product, ScriptNoted, could not be reached. A search summary described it as feedback on script versions with page-by-page notes [UNVERIFIED]; if that is accurate, it would be a partial match (feedback per version), not a status ledger.[^opp-504]
 - **Closest existing thing and why it falls short.**
 
   | Product | What it does | What is missing | Sources |
   |---|---|---|---|
   | Editorialist (Obsidian plugin for prose, v3.7.0, non-AI) | Imports an editor's Word comments and tracked changes as separate items anchored to scenes. Statuses are accept, reject, rewrite, defer and archive. Tracks rounds across drafts and writes responses back as comment replies. | Prose only. Memos need AI pre-formatting. No flag for whether the linked scenes changed. | [^opp-406] |
-  | Scriptation (PDF annotation app for cast, crew and executives) | Carries notes into the new draft "in the right places". Shows yellow alerts where annotated text changed, and lists notes on deleted material. | Works on PDFs. No status, no links to scenes, no response document. | [^opp-364] |
+  | Scriptation (PDF annotation app for cast, crew and executives) | Carries notes into the new draft "in the right places". Shows yellow alerts where annotated text changed, and lists notes on deleted material. | Works on PDFs. No note status, no links to scenes, no memo import, no response document. | [^opp-364] |
+  | ScreenWeaver (AI-first screenplay app; vendor page) | Notes mark sequences on the story map; AI then suggests fixes and tests whether the draft addresses them. | AI check and a marketing claim. No memo import, no status with reasons and no response export described. | [^opp-355] |
   | OpenDraft | Anchored note threads with Resolve (who and when), Reopen and Assign, plus a list of unresolved notes. Import of notes from a marked-up PDF was merged on 2026-12-13 but is not yet released. | No import of memo text, no declined-with-reason status, no change check across drafts, no response document. | [^opp-261] [^opp-265] |
   | Final Draft 13 | ScriptNotes: typed and colour-coded, with a report by type. Track Changes accept/reject. | No status across drafts; its own blog prescribes Word lists. | [^fd-212] [^fd-101] [^opp-201] |
   | Beat Review Manager plugin | Reviews anchored to text, with hashtags and CSV import/export. | No status model and no check across drafts. | [^opp-236] |
@@ -274,169 +296,65 @@ Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 i
   | Frequency | 3 | Every notes round, so once per draft; not daily. | [^opp-145] [^opp-127] |
   | Severity | 3 | Missed or forgotten notes cost credibility. No source puts hours on it, but the vendor writes posts about untangling the notes process. | [^opp-201] [^opp-202] |
   | Workaround cost | 4 | A parallel Word file, greying out, an email of declined notes, a Work Order, and a rewrite map relabelled every draft. | [^opp-127] [^opp-126] [^opp-145] [^opp-345] |
-  | Evidence strength | 4 | 10 threads from 2015–2025: working writers, forum users and GitHub users. The vendor's blog confirms the practice. | [^opp-127] [^opp-145] [^opp-135] [^opp-201] |
-  | Novelty | 3 | Every link exists somewhere on its own (Editorialist, Scriptation, OpenDraft); the chain inside a screenplay editor was not found. | [^opp-406] [^opp-364] [^opp-265] |
+  | Evidence strength | 3 | 7 independent voices from 2015–2025: three working writers, a writer described in a review, a script coordinator and forum users. Only 4 describe the tracking routine itself, and most date from 2022–2025. The vendor's blog confirms the practice. | [^opp-127] [^opp-126] [^opp-145] [^opp-407] [^use-207] [^opp-135] [^opp-201] |
+  | Novelty | 3 | Single links exist: Scriptation's change flag on PDF notes, ScreenWeaver's AI "addressed" claim, Editorialist for prose, OpenDraft's resolve and unreleased PDF import. The deterministic ledger inside a screenplay editor was not found. Not higher, because the change flag already exists in a screenwriting-industry tool. | [^opp-364] [^opp-355] [^opp-406] [^opp-265] |
   | Fit with conventions | 5 | Scene numbers are the industry's anchor for notes, and rounds of notes are standard. | [^opp-127] [^use-207] [^fd-212] |
   | Feasibility (non-AI) | 4 | Deterministic, and PDF-notes import has a precedent. Splitting a memo by rule will be imperfect. | [^opp-265] |
-  | **Total** | **26/35** | Frequency, severity and workaround cost score 3/3/4: below the "massive" bar. | |
+  | **Total** | **25/35** | Frequency, severity and workaround cost score 3/3/4: below the "massive" bar. | |
 
   Risks:
   - Memos are free prose, so splitting by rule will need hand clean-up.
   - Many notes are global (tone, pace) and cannot be anchored to scenes.
-  - OpenDraft already has half the chain (resolve, assign and an unreleased PDF import), so customapp's lead could be short.[^opp-265]
+  - OpenDraft already has part of the chain (resolve, assign and an unreleased PDF import), so customapp's lead could be short.[^opp-265]
+  - ScreenWeaver's claimed AI check targets the same job; if it works as marketed, some writers may prefer it to a manual ledger.[^opp-355]
   - Notes must survive an FDX ScriptNotes round trip, or they are trapped in customapp.[^fd-212]
   - ScriptNoted could not be assessed.[^opp-504]
 
-### 2. Story clock seeded from scene headings, with same-time checks (I1)
-
-**Label: partly exists elsewhere (novel-writing tools); not found in any screenplay editor.**
-
-- **The hint: what users say (≥3 independent threads, cited).** There are **14 distinct threads (2003–2025): 10 about screenplays, 4 of them from script coordinators or supervisors, plus 4 from novelists**.
-
-  | Year | Who | What they do today | Sources |
-  |---|---|---|---|
-  | c.2022 | Stage 32 writer: 84 scenes across three overlapping timelines | Keeps a spreadsheet with the timeline next to each scene, plus a tab per timeline. | [^opp-124] |
-  | 2021–22 | Script coordinator on *Lost*, *Grimm* and *The Event* (PRO TV; one voice in two articles) | Keeps an Excel timeline of the years and days the show has used. Checks whether a character could have been somewhere on a date in a flashback. Spends 2–3 hours on a continuity read of each script. | [^opp-166] [^opp-128] |
-  | 2017 | Script supervisor and script coordinator (PRO TV) | Builds the story timeline from time cues in the dialogue and tracks how injuries heal across episodes. The coordinator tracks the show's timeline. | [^opp-129] |
-  | 2019 | Script supervisor (PRO production) | Makes a day/night chronological breakdown because films are shot out of order; flashbacks are a common mismatch. | [^opp-168] |
-  | 2003/2007 | John August | Writes in screen order but keeps a second outline of events in real time to check the logic. | [^opp-161] |
-  | 2022–23 | KIT Scenarist / Story Architect user (2 issues, one voice) | Wants to view scenes in each character's chronological order as well as in audience order. | [^opp-150] [^opp-152] |
-  | c.2024 | Stage 32 thread on nonlinear scripts | Writes a chronological outline first and uses index cards. | [^opp-162] |
-  | c.2025 | Stage 32 rewriter | Is simplifying flashbacks into chronological order. | [^opp-125] |
-  | 2025, 2020 | Task 03 seeds | Puzzle-box TV storytelling; a remote room that lost its whiteboard for mapping shifting timelines. | [^use-207] [^use-225] |
-  | 2011–2025 | Novelists (4 threads) | Spreadsheets by year, month and day; character timelines kept in event order; chronological folders plus a reading-order collection; a wish for a timeline in Scrivener. | [^opp-102] [^opp-104] [^opp-134] [^opp-141] |
-
-- **The underlying need.** Writers draft in screen order but must keep the story's own chronology straight. They want to catch impossible timing (a character in two places at once, time running backwards) before a coordinator or script supervisor finds it.
-- **Novelty check.** Queries included "story timeline", "chronological order", "story day", "screen order vs story order", "flashback tracker", "continuity check" and "fabula/syuzhet". They ran across all 214 site units and 6 broad searches. Help-centre search APIs found 0 hits for "timeline" at Final Draft and Fade In, and 0 for "chronological" at Final Draft,[^opp-200][^opp-204] and the Final Draft 13 manual has no story-day or chronology feature.[^fd-101]
-
-  **Partial matches exist:**
-  - **Novel-writing tools:**
-    - StoryOS, an offline novel studio, flags "a character in two places at once".[^opp-436]
-    - Aeon Timeline separates narrative order from chronological order and highlights violations of dependencies the writer sets.[^opp-301] A sponsored 2014 post says its conflict checks prevent characters being in two places at once,[^opp-403] but Aeon's current feature page describes per-character timelines as a manual check.[^opp-302] The two Aeon sources disagree, and the conflict is unresolved.
-    - NovelGPT (AI) flags characters who appear after they left.[^opp-435]
-    - Novelium's listing claims conflict detection for impossible sequences.[^opp-401]
-  - **Screenwriting:**
-    - OpenDraft v2.19.0 has a Story Day field and flags costume changes within one story day.[^opp-262][^opp-259] A story-order toggle sits in an open pull request.[^opp-264]
-    - Story Architect has a story-day field.[^opp-243][^opp-245]
-    - Celtx has Dramatic Days, and a production option that toggles scenes whose heading says "(FLASHBACK)".[^opp-213][^opp-214]
-    - Offscreen works out a story day for each scene.[^opp-427]
-    - ScreenWeaver claims to flag "timeline problems" (AI-branded, mechanism unstated).[^opp-351]
-    - Sophocles, discontinued around 2008, kept presentation order and chronological order.[^opp-446]
-
-  **Result:**
-  - A story clock pre-filled from the time markers in scene headings was **not found in 214 sites / 139 pages checked as of 2026-12-17**.
-  - Same-time and time-backwards checks were found only in novel-writing tools (3 G3 domains), not in any screenplay editor checked.
-- **Closest existing thing and why it falls short.**
-  - **OpenDraft:** the writer types each story day or uses "Same as before"/"Next". It flags only costume changes within a day, and its chronological view is still an unmerged pull request.[^opp-262][^opp-264]
-  - **Aeon Timeline:** its integrations are Scrivener and Ulysses only, so there is no screenplay import.[^opp-302][^ui-124] Its staff call a combined story-date and page-order setup "more complex than we would typically recommend".[^opp-306]
-- **How it would work (non-AI).**
-  1. **Seed from scene headings.** Parse the time element of each scene heading:
-     - DAY, NIGHT, MORNING, DUSK and similar set the time of day.
-     - CONTINUOUS and SAME keep the previous scene's story time; LATER and MOMENTS LATER advance it a step.
-     - Explicit markers jump the story day: "DAY 3", "THREE WEEKS LATER", or a dated super.
-     - FLASHBACK, FLASH FORWARD, DREAM and PRESENT DAY mark a jump out of the main line and back.
-     - Anything unrecognised inherits the previous value and is marked "unconfirmed".
-  2. **The writer confirms.** Each scene gets a story day and, optionally, a date and time. Shortcuts offer "same as previous" and "next day"; OpenDraft's buttons are the precedent.[^opp-262] Values the writer confirms are never overwritten by the parser.
-  3. **Two orders side by side.** The Story Board timeline in screen order sits next to a lane in story order, and selecting a scene highlights it in both. The story days can be exported as a list in the day-1, day-2 and X-day shape production uses for script days.[^opp-369][^opp-370]
-  4. **Checks**, shown as warnings the writer can dismiss:
-     - **Same time, two places:** the same character in two scenes with overlapping story time at different locations. This uses presence from cues plus the writer's silent-presence marks (the Part A engine).
-     - **Time running backwards:** story time goes back between consecutive scenes with no flashback marker.
-     - **Continuity items:** items the writer tags (costume, injury) that change within one story day. This matches OpenDraft's costume flag; it is parity, not new.[^opp-262]
-
-  This is text parsing of headings plus arithmetic on values the writer has confirmed. Nothing is inferred by a model.
-- **Rubric score and risks.**
-
-  | Dimension | Score | Reasoning | Sources |
-  |---|---|---|---|
-  | Frequency | 2 | The hints come from nonlinear, multi-timeline or flashback-heavy work; linear features need little of it. | [^opp-124] [^opp-161] [^opp-162] [^opp-166] |
-  | Severity | 4 | Errors reach production: coordinators spend hours on continuity reads, and flashbacks are a common day/night mismatch. | [^opp-166] [^opp-168] [^opp-129] |
-  | Workaround cost | 4 | Excel timelines, a second real-time outline, and a timeline rebuilt from dialogue cues. | [^opp-166] [^opp-124] [^opp-161] [^opp-129] |
-  | Evidence strength | 4 | 14 threads from 2003–2025, from writers, coordinators, supervisors and novelists. | [^opp-128] [^opp-161] [^opp-102] |
-  | Novelty | 2 | Chronology views and same-time checks exist in novel-writing tools; story days exist in four screenplay editors; a story-order toggle is in an open pull request. | [^opp-436] [^opp-301] [^opp-262] [^opp-264] [^opp-427] |
-  | Fit with conventions | 4 | Scene headings carry a time of day that scheduling software already reads; story days are an established production concept; Celtx already detects "(FLASHBACK)" in headings. | [^opp-369] [^opp-370] [^opp-214] |
-  | Feasibility (non-AI) | 3 | Headings give only relative cues and are written inconsistently, so the writer must confirm values. The checks are simple once they do. | [^opp-262] [^opp-369] |
-  | **Total** | **23/35** | Frequency, severity and workaround cost score 2/4/4: below the "massive" bar, because frequency is low. | |
-
-  Risks:
-  - Scene headings are inconsistent, and CONTINUOUS is ambiguous.
-  - Production assigns script days, with the director, as "an important interpretive step".[^opp-369] customapp should keep the writer's story days separate from production's.
-  - The checks depend on reliable presence data, including silent characters.
-  - OpenDraft's pull request may ship a story-order view soon.[^opp-264]
-  - Writers of linear features will rarely open it.
-
-### 3. Storyline gap check (I4) — a narrow extension of existing storyline lanes
-
-- **The hint: what users say (≥3 independent threads, cited).** There are **9 distinct threads (2008–2023): 7 found by slice U, plus 2 found elsewhere in the project**. Six are about screenplays or TV.
-
-  | Year | Who | What they do today | Sources |
-  |---|---|---|---|
-  | 2008 | TV writer working on index cards | Colour-marks each card by storyline to see whether one storyline is running too long. | [^ui-235] |
-  | 2013 | TV and film writer (PRO; Excel outline) | Colours rows by lead character to spot neglected characters and threads that move too slowly. | [^ui-245] |
-  | 2015 | Ex-Celtx screenwriter, Scrivener forum | Wants cards grouped in one row per storyline; uses colour columns and Excel meanwhile. | [^opp-135] |
-  | 2011–2023 | Writers Stack Exchange (7 answers) | Whiteboard cards with a thread per storyline; a month × character grid; a colour per storyline in a 2023 teen-TV treatment. | [^opp-103] |
-  | 2022 | TV writers' rooms (screenwriters' association) | Separate boards for A/B/C episode beats and for season arcs. | [^ui-233] |
-  | 2022 | TV writers' assistant (Miro) | A grid of characters × episodes in sticky notes, used to "see where the gaps are". | [^opp-339] |
-  | c.2023 | Stage 32 screenwriter | Wants a colour-coded landscape of plot strands on one screen. Replies suggest Excel (strands × scenes), Milanote and Airtable. | [^opp-045] |
-  | 2011/2023, 2021 | Novelists, Scrivener forum (2 threads) | Corkboard lanes by label; keyword lines for subplots. | [^opp-141] [^opp-164] |
-
-- **The underlying need.** Writers want to see at a glance whether a storyline has dropped out for too long or is taking too many pages, act by act and episode by episode, and to keep seeing it after each rewrite.
-- **Novelty check.** Queries included "storyline(s)", "plotline(s)", "A-story/B-story", "subplot tracker", "plot threads" and "weave". They ran across all 214 site units and 4 broad searches. Storyline lanes are everywhere, and **screen time per plotline already exists**:
-  - **Screenplay editors:**
-    - OpenDraft's Story Timeline gives each plotline a row and shows its scene count, screen time and beats.[^opp-257]
-    - Beat has storyline tags, and a plugin totals page-eighths for each hashtag.[^opp-228][^opp-235]
-    - Scrite has Story Tracks.[^opp-249]
-    - Final Draft has a STORYLINE tag column.[^fd-101]
-    - Offscreen has a Threads grid the writer fills in.[^opp-427]
-    - ScreenWeaver claims a per-*character* "hasn't spoken in 15 pages" signal.[^opp-353]
-  - **Other tools:**
-    - bibisco draws a narrative chart that is dotted where a storyline is absent; its features page says interpretation stays with the writer.[^opp-330][^opp-331]
-    - Aeon Timeline has a Subway view.[^opp-309]
-    - Scrivener can arrange cards by label.[^opp-312]
-    - Plottr's plotlines carry no statistics.[^opp-319]
-    - Storyflow, an AI workspace, has subplot lanes including TV A/B/C stories and runners, but gaps are found by eye.[^opp-410]
-
-  **A computed "pages since last seen" for each storyline, with a threshold flag, per act and per episode, was not found in 214 sites / 116 pages checked as of 2026-12-17.** A search snippet for a bibisco marketing page (not opened) suggests it flags storylines that vanish. The features page that was opened leaves interpretation to the writer, so the snippet is treated as unverified.[^opp-331]
-- **Closest existing thing and why it falls short.**
-  - **OpenDraft's Story Timeline** gives screen time per plotline but no gap metric and no season view.[^opp-257]
-  - **bibisco** marks absence visually for prose chapters but leaves the judgement to the writer.[^opp-331]
-- **How it would work (non-AI).**
-  - The writer tags scenes with one or more storylines (A, B, C, runner or named).
-  - For each storyline, customapp computes:
-    - total pages (in eighths) and share per act and per episode;
-    - "pages since last seen" at every scene;
-    - the longest gap;
-    - a flag when a gap exceeds a threshold the writer sets.
-  - For TV, a season grid of storylines × episodes shows page share. This is the writers' assistant's Miro board, computed.[^opp-339]
-  - It reuses Part A's absence engine with a storyline in place of a character. It is arithmetic on tags and page positions.
-- **Rubric score and risks.**
-
-  | Dimension | Score | Reasoning | Sources |
-  |---|---|---|---|
-  | Frequency | 3 | Every outline and draft pass for TV episodes and ensemble features. | [^ui-235] [^ui-233] |
-  | Severity | 2 | No draft errors reported; writers judge balance by eye. | [^ui-235] [^opp-045] |
-  | Workaround cost | 3 | Coloured cards, Excel grids and Miro boards, redone after each rewrite. | [^ui-235] [^ui-245] [^opp-339] |
-  | Evidence strength | 3 | 9 threads from 2008–2023, 6 about screenplays or TV. | [^opp-135] [^opp-103] [^opp-045] |
-  | Novelty | 2 | Lanes and per-plotline screen time exist; only the computed gap and the season balance view are unfound. | [^opp-257] [^opp-235] [^opp-331] |
-  | Fit with conventions | 4 | A/B/C storylines are a TV convention, but tagging needs the writer's input. | [^ui-233] [^opp-103] |
-  | Feasibility (non-AI) | 5 | Tags plus arithmetic, with a precedent in OpenDraft. | [^opp-257] |
-  | **Total** | **22/35** | Frequency, severity and workaround cost score 3/2/3: below the "massive" bar. | |
-
-  Risks:
-  - It depends on manual tagging, which a Stage 32 writer called micromanaging.[^opp-045]
-  - It is a metric, not a workflow.
-  - OpenDraft or Beat could add it on top of their existing lanes within days.
-
 ## Ideas rejected
+
+### Story clock seeded from scene headings, with same-time checks (I1): parts already in screenplay apps
+
+- **Demand remains strong.** There are 13 distinct threads (2003–2025): 9 about screenplays, including 3 from script coordinators or supervisors, plus 4 from novelists. Two of the 13 are practice context rather than complaints or wishes: a rewriter simplifying flashbacks, and a writer who outlines chronologically first.[^opp-124][^opp-166][^opp-128][^opp-129][^opp-168][^opp-161][^opp-150][^opp-152][^opp-162][^opp-125][^use-225][^opp-102][^opp-104][^opp-134][^opp-141] The pain falls mainly on production roles: one coordinator spends 2–3 hours on a continuity read of each script.[^opp-166] The Scriptnotes letter counted here in the draft was dropped, because it concerns notes keyed to scenes, not chronology.[^use-207]
+- **Parts already appear in screenplay apps** (vendor claims labelled):
+  - Offscreen, a non-AI Fountain editor, says in its App Store listing (v1.1, Nov 2026) that it reads the script and works out the state of the story at every scene, including "Each scene's status, synopsis and story day". The listing does not say whether story day is read from headings or typed, so a heading-seeded story day may already exist there. Not verified in the app.[^opp-427]
+  - ScreenWeaver, an AI-first screenplay app, claims writer-defined states that include "what day it is", tags for time jumps, and flags for "timeline problems" that link both scenes. The page is AI-branded and the mechanism is not stated.[^opp-351]
+  - OpenDraft v2.19.0 has a per-scene Story Day field with "Same as before"/"Next" buttons, reads the time of day from the scene heading, and flags costume changes within one story day.[^opp-262][^opp-259] An open pull request adds a Script order / Story order toggle and draws an effect placed before its cause in red.[^opp-264]
+  - Story Architect has a story-day field.[^opp-243][^opp-245] Celtx has Dramatic Days, and on the production side it toggles scenes whose heading says "(FLASHBACK)".[^opp-213][^opp-214]
+  - Sophocles, discontinued around 2008, kept presentation order and chronological order.[^opp-446]
+- **The checks also exist in novel-writing tools:**
+  - StoryOS flags "a character in two places at once".[^opp-436]
+  - Aeon Timeline highlights violations of dependencies the writer sets.[^opp-301] A sponsored 2014 post says Aeon's conflict checks prevent characters being in two places at once, but Aeon's current feature page describes per-character timelines as a manual check. The two sources disagree.[^opp-403][^opp-302]
+  - A third-party AlternativeTo listing says Novelium detects impossible sequences; the vendor's own App Store listing does not repeat that claim.[^opp-401][^opp-430]
+  - NovelGPT (AI) flags characters who appear after they left.[^opp-435]
+- **What was not found:** a non-AI screenplay editor that documents seeding story time from heading markers and then running same-time and time-backwards checks. Only that combination remains unclaimed. Its parts already sit in screenplay apps, and Offscreen's listing may already cover the seeding, so under the strict test the idea is rejected.
+- *Recommendation:* Final Draft has no story-time field or chronology view: its help centre returns no hits for "timeline" or "chronological", and the FD13 manual has no story-day feature.[^opp-200][^fd-101] Demand from nonlinear and TV writers is strong, so customapp could still build a story clock to compete with Final Draft, but it would not be a novel feature.
+
+### Storyline gap check (I4): parts already in screenplay apps
+
+- **Demand remains strong.** There are 9 distinct threads (2008–2023), 6 about screenplays or TV. One of them, a screenwriters' association's list of writers'-room whiteboards, is practice context rather than a complaint or wish.[^ui-235][^ui-245][^opp-135][^opp-103][^ui-233][^opp-339][^opp-045][^opp-141][^opp-164] A TV writers' assistant built a characters × episodes grid in Miro to "see where the gaps are".[^opp-339]
+- **Parts already appear in screenplay apps** (vendor claims labelled):
+  - OpenDraft's Story Timeline gives each plotline a row and shows its scene count, screen time and beats.[^opp-257]
+  - Offscreen's App Store listing describes a Threads grid, with threads across the top and scenes down the side: "An empty square shows where a thread goes quiet." The writer fills the grid in. Not verified in the app.[^opp-427]
+  - Beat has storyline tags, and a plugin totals page-eighths for each hashtag.[^opp-228][^opp-235] Scrite has Story Tracks.[^opp-249] Final Draft has a STORYLINE tag column.[^fd-101]
+  - ScreenWeaver claims a per-character "hasn't spoken in 15 pages" signal (vendor claim).[^opp-353]
+- **Computed gaps exist in prose tools:**
+  - Draftwell Pro, a non-AI novel app, shows the chapters where a character goes dark.[^opp-404]
+  - bibisco draws a narrative chart that is dotted where a storyline is absent, and leaves interpretation to the writer.[^opp-330][^opp-331]
+  - Storyflow, an AI workspace, has subplot lanes including TV A/B/C stories and runners, with gaps found by eye.[^opp-410]
+- **What was not found:** a computed "pages since last seen" for each writer-tagged storyline, with a threshold flag, per act and per episode. That is a narrow increment on lanes, screen-time totals and a quiet-thread display that screenplay apps already offer or claim. It is the same kind of sliver that sank the page budget and scene-level comparison below, so the idea is rejected.
+- *Recommendation:* Final Draft offers only a STORYLINE tag column, with no gap check.[^fd-101] customapp could still add a gap check to its storyline lanes to compete with Final Draft, reusing Part A's absence engine, but it would not be novel.
+
+### Other rejected ideas
 
 | Idea | Verdict | Evidence | Sources |
 |---|---|---|---|
-| **I3 Page budget: planned vs actual** | **Exists (merged, unreleased) or imminent** | OpenDraft merged per-scene page targets on 2026-12-15. Each scene gets a target in pages (to the nearest eighth); written pages show against it with a bar that turns amber when the scene runs over; acts and sections total their scenes' targets. A whole-draft target already shipped in v2.19.0. Scrivener sets word targets per document and per folder, with live progress and overrun, in words rather than pages. Final Draft's Outline Goals are a plan only; Final Draft 10/11's Story Map showed overruns in red. What remains unclaimed (act-level drift, and beat targets set before scenes exist) is too narrow. Hints: 5 threads. | [^opp-267] [^opp-266] [^opp-259] [^opp-313] [^opp-310] [^fd-101] [^ui-029] |
-| **I5 Scene-level draft comparison** | **Exists** | Inkwell's free Screenplay Diff compares two Fountain or FDX drafts scene by scene. It reports added, removed, moved and changed scenes, with scene-number shifts, the change in words per scene, speaking characters, locations and day/night. ScreenWeaver's free Script Draft Compare splits drafts at scene headings and keeps a moved scene as one scene. OpenDraft's compare summary lists the scenes and characters affected. Crew tools (Filmustage, Scriptation) report scene changes. Only the per-scene page change, act-break movement and merge/split detection are unclaimed. Only 2–3 hints asked for scene-level comparison at all. | [^opp-416] [^opp-354] [^opp-260] [^opp-367] [^opp-363] [^opp-136] [^opp-165] [^opp-129] |
-| **I6 Who-knows-what / reveal tracker** | **Claimed elsewhere, and the evidence is weak** | ScreenWeaver's AI-branded page (mechanism unstated) claims to track "who knows which secret": "Move a reveal earlier and three scenes still assume the characters do not know yet". Jenova's AI agent remembers what each character knows. Offscreen tracks what has been revealed so far. The novel-writing tools Novelium, Storello and NovelGPT (AI) claim it. OpenDraft's unreleased grid has a free-text "knows" note for each scene × character. Only 3 hint threads exist, and only 1 is from a screenwriter. | [^opp-351] [^opp-505] [^opp-427] [^opp-401] [^opp-437] [^opp-435] [^opp-268] [^opp-153] [^opp-163] [^opp-164] |
-| **I7 Script-derived interaction view, as a stand-alone idea** | **Exists** | Ships in OpenDraft, Offscreen and a Beat plugin; see Part A. | [^opp-259] [^opp-427] [^opp-234] |
+| **I3 Page budget: planned vs actual** | **Exists (merged, unreleased) or imminent** | OpenDraft merged per-scene page targets on 2026-12-15. Each scene gets a target in pages (to the nearest eighth); written pages show against it with a bar that turns amber when the scene runs over; acts and sections total their scenes' targets. A whole-draft target already shipped in v2.19.0. Scrivener sets word targets per document and per folder, with live progress and overrun, in words rather than pages. Final Draft's Outline Goals are a plan only. Its Story Map, introduced in Final Draft 10, turned page numbers red when the whole script ran past its target length (FD11-era tip and 2018 tutorial), not per scene or beat. What remains unclaimed (act-level drift, and beat targets set before scenes exist) is too narrow. Hints: 5 threads. | [^opp-267] [^opp-266] [^opp-259] [^opp-313] [^opp-310] [^fd-101] [^fd-204] [^fd-277] [^ui-029] |
+| **I5 Scene-level draft comparison** | **Exists** | Inkwell's free Screenplay Diff compares two Fountain or FDX drafts scene by scene. It reports added, removed, moved and changed scenes, with scene-number shifts, the change in words per scene, speaking characters, locations and day/night. ScreenWeaver's free Script Draft Compare, a web tool on its site, splits drafts at scene headings and keeps a moved scene as one scene. OpenDraft's compare summary lists the scenes and characters affected. Crew tools (Filmustage, Scriptation) report scene changes. Only the per-scene page change, act-break movement and merge/split detection are unclaimed. Only 2–3 hints asked for scene-level comparison at all. | [^opp-416] [^opp-354] [^opp-260] [^opp-367] [^opp-363] [^opp-136] [^opp-165] [^opp-129] |
+| **I6 Who-knows-what / reveal tracker** | **Claimed elsewhere, and the evidence is weak** | ScreenWeaver's AI-branded page (mechanism unstated) claims to track "who knows which secret": "Move a reveal earlier and three scenes still assume the characters do not know yet". Jenova's AI agent remembers what each character knows. Offscreen's listing says it tracks what has been revealed so far. Novel-writing tools claim it too: Storello, NovelGPT (AI), and Novelium according to a third-party listing (the vendor's App Store listing does not repeat the claim). OpenDraft's unreleased grid has a free-text "knows" note for each scene × character. Only 3 hint threads exist, and only 1 is from a screenwriter. | [^opp-351] [^opp-505] [^opp-427] [^opp-437] [^opp-435] [^opp-401] [^opp-430] [^opp-268] [^opp-153] [^opp-163] [^opp-164] |
+| **I7 Script-derived interaction view, as a stand-alone idea** | **Exists** | Ships in OpenDraft and a Beat plugin, and is claimed by Offscreen's listing; see Part A. | [^opp-259] [^opp-234] [^opp-427] |
 | **Plan and script as one live object** (cluster B, 17 threads, mostly from task 03) | **Not formed into an idea: it exists** | Arc Studio's Plot Board syncs with its Outline view. Story Architect's corkboard is synced with the script text. Causality's whiteboard updates the script. | [^edge-108] [^edge-130] [^ui-122] |
-| **Continuity of props, wardrobe and injuries** (cluster G, 5 threads, mostly production roles) | **Partly exists; folded into idea 2** | OpenDraft flags costume changes within a story day. ScreenWeaver claims states for props and injuries (AI-branded). The hints come from coordinators and supervisors, who work downstream of the writer. | [^opp-262] [^opp-351] [^opp-129] [^opp-166] [^opp-168] |
-| **Below the 3-thread bar** | **Not enough evidence** | Listing one character's dialogue, or two side by side, to keep a voice consistent (1 thread). A story bible linked to the script (2). A series/episode hierarchy (2 or fewer). Alternate versions of one scene (1). | [^opp-140] [^opp-144] [^opp-167] [^opp-119] |
+| **Continuity of props, wardrobe and injuries** (cluster G, 5 threads, mostly production roles) | **Partly exists; folded into the story clock (I1), itself rejected** | OpenDraft flags costume changes within a story day. ScreenWeaver claims states for props and injuries (AI-branded). The hints come from coordinators and supervisors, who work downstream of the writer. | [^opp-262] [^opp-351] [^opp-129] [^opp-166] [^opp-168] |
+| **Below the 3-thread bar** | **Not enough evidence** | Listing one character's dialogue, or two side by side, to keep a voice consistent (1 thread). A story bible linked to the script (2). A series/episode hierarchy (2 or fewer). A scene reused at two points in the timeline with instance-specific changes (1). | [^opp-140] [^opp-144] [^opp-167] [^opp-119] |
 | **Needs AI** | **Out of scope** | Resolving prose pronouns ("she", "the girl") to characters needs language processing. In screenplays, character cues make presence deterministic, so Part A does not need it. | [^opp-139] |
 
 ## Limitations
@@ -457,6 +375,9 @@ Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 i
   - Stage 32 dates are approximate (pages show "3 years ago").
   - The professional voices on chronology and continuity are coordinators and supervisors, who work downstream of the writer.[^opp-128][^opp-129][^opp-168]
 - **Gaps in the novelty check.**
+  - 40 of the 248 domains were first visited in task 06 (slices T and U), not in tasks 01–05. The check covers all 208 domains from tasks 01–05 plus these 40.
+  - 8 of the 222 site units could not be checked (listed in Method), and for the notes ledger one more (Notion) could not be verified.
+  - Check depth was uneven: most of the 162 G3 domains got one to three combined site-restricted searches covering all seven ideas, and only the search results were read.
   - The shared web-search budget ran out twice. From Scripto onward in G1, and for the last seven G2 sites, sites were checked through their own feature pages, manuals, help indexes and GitHub only.
   - Some sites could not be read:
     - Writers Store's product search returned HTTP 429.[^opp-276]
@@ -467,13 +388,16 @@ Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 i
     - Notion, Airtable and Squibler template pages showed no feature text.
   - For 14 low-relevance G3 sites the search tool returned only pages from other domains, so "no match" there is weak.
   - Two leads remain unassessed:
-    - **ScriptNoted**, a possible notes-tracking product that matters for idea 1, was unreachable.[^opp-504]
+    - **ScriptNoted**, a possible notes-tracking product that matters for the notes ledger, was unreachable.[^opp-504]
     - PlotWeaver was blocked.[^opp-503]
-- **Vendor claims were not verified in the apps.** The project's read-only rule (no sign-ups, trials or downloads) means the Offscreen, ScreenWeaver, Laper, Novelium, StoryOS, NovelGPT and Storello findings are store-listing or marketing claims.
+- **Vendor claims were not verified in the apps.** The project's read-only rule (no sign-ups, trials or downloads) means the Offscreen, ScreenWeaver, Laper, Novelium, StoryOS, NovelGPT and Storello findings are store-listing or marketing claims. The rejections of the story clock and the storyline gap check rest partly on Offscreen's listing (re-read on 2026-12-17); if the app does less than the listing says, those two ideas would need a fresh check.[^opp-427]
 - **The market is moving fast.** OpenDraft merged PDF-notes import, per-scene page targets and a character-arc grid after its latest release, and has a story-order pull request open.[^opp-269][^opp-264] All novelty verdicts are dated 2026-12-17.
 - **Date range.** Hints span 2003–2025; craft sources span 2008–2026; the novelty check reflects 2026-12-17.
 - **No usage data** was found for any relationship, presence or notes feature. All impact scores are judgements tied to the cited evidence.
-- **Instruction-like web content.** LivingWriter's version-history guide contains a block addressed to AI agents.[^opp-327] It was ignored.
+- **Instruction-like web content.** Three pages contained text addressed to AI agents, and none of it was acted on:
+  - LivingWriter's version-history guide has an "Agent Instructions" block.[^opp-327]
+  - A Filmustage help article has a header block telling agents to use the site's search API.[^opp-367]
+  - Cast & Crew's home page links to a page "for AI assistants", which was not opened.[^edge-041]
 
 ## Footnotes
 
@@ -593,47 +517,47 @@ Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 i
 [^opp-264]: Proteus Technologies (OpenDraft GitHub) — "Story Timeline: cause and effect, story order, its own window and a guide (OpenDraft PR #461)" (other). https://github.com/Proteus-Technologies-Private-Limited/OpenDraft/pull/461 · Tier T1 · accessed 2026-12-17 · applies to: OpenDraft PR #461, open and not merged as of 2026-12-17
 [^opp-265]: Proteus Technologies (OpenDraft GitHub) — "Import notes from a marked-up PDF (OpenDraft PR #429)" (other). https://github.com/Proteus-Technologies-Private-Limited/OpenDraft/pull/429 · Tier T1 · accessed 2026-12-17 · applies to: OpenDraft PR #429, merged 2026-12-13, not in a release as of 2026-12-17
 [^opp-266]: Proteus Technologies (OpenDraft GitHub) — "Focus Mode extras, Bechdel test report and per-scene page targets (OpenDraft PR #440)" (other). https://github.com/Proteus-Technologies-Private-Limited/OpenDraft/pull/440 · Tier T1 · accessed 2026-12-17 · applies to: OpenDraft PR #440, merged 2026-12-15, not in a release as of 2026-12-17
-[^opp-267]: softwaregames1 via OpenDraft GitHub — "Focus Mode extras, Bechdel test report and per-scene page targets (OpenDraft PR #400)" (other). https://github.com/Proteus-Technologies-Private-Limited/OpenDraft/pull/400 · Tier T2 · accessed 2026-12-17 · applies to: OpenDraft PR #400 (carried by #440), merged 2026-12-15, not in a release as of 2026-12-17
+[^opp-267]: Community contributor via OpenDraft GitHub — "Focus Mode extras, Bechdel test report and per-scene page targets (OpenDraft PR #400)" (other). https://github.com/Proteus-Technologies-Private-Limited/OpenDraft/pull/400 · Tier T2 · accessed 2026-12-17 · applies to: OpenDraft PR #400 (carried by #440), merged 2026-12-15, not in a release as of 2026-12-17
 [^opp-268]: Proteus Technologies (OpenDraft GitHub) — "Add character arc tracker and story bible (OpenDraft PR #401)" (other). https://github.com/Proteus-Technologies-Private-Limited/OpenDraft/pull/401 · Tier T1 · accessed 2026-12-17 · applies to: OpenDraft PR #401, merged 2026-12-15, not in a release as of 2026-12-17
 [^opp-269]: Proteus Technologies (OpenDraft GitHub) — "OpenDraft releases + PR merge status (GitHub API)" (other). https://api.github.com/repos/Proteus-Technologies-Private-Limited/OpenDraft/releases · Tier T1 · accessed 2026-12-17 · applies to: OpenDraft releases to v2.19.0 (2026-12-11) and PR merge status as of 2026-12-17
 [^opp-276]: The Writers Store — "Writers Store product search (4 queries) — blocked" (other). https://www.writersstore.com/search?q=timeline&type=product · Tier T1 · accessed 2026-12-17 · applies to: undated
-[^opp-301]: Aeon Timeline — "Work Out Dates, Ages, and 'Story Math' (guide)" (support-article). https://www.aeontimeline.com/guides/story/work-out-dates-ages-and-story-math · Tier T1 · accessed 2026-12-17 · applies to: dated undated (footer 2026)
-[^opp-302]: Aeon Timeline — "Storytelling with Narrative View (feature page)" (product-page). https://www.aeontimeline.com/features/narrative-storytelling · Tier T1 · accessed 2026-12-17 · applies to: dated undated
-[^opp-306]: Aeon Timeline forum — "Multiple Timelines: Story Date, Historical Date, Page Number (Feature Requests)" (forum-thread). https://forum.aeontimeline.com/t/multiple-timelines-story-date-historical-date-page-number-for-novels-screenplays-etc/3707 · Tier T3 · accessed 2026-12-17 · applies to: dated 2026-07-06 to 2026-07-23
-[^opp-309]: Aeon Timeline — "Track Story Arcs or Plotlines (guide)" (support-article). https://www.aeontimeline.com/guides/story/track-story-arcs-or-plotlines · Tier T1 · accessed 2026-12-17 · applies to: dated undated
+[^opp-301]: Aeon Timeline — "Work Out Dates, Ages, and 'Story Math' (guide)" (support-article). https://www.aeontimeline.com/guides/story/work-out-dates-ages-and-story-math · Tier T1 · accessed 2026-12-17 · applies to: undated (footer 2026)
+[^opp-302]: Aeon Timeline — "Storytelling with Narrative View (feature page)" (product-page). https://www.aeontimeline.com/features/narrative-storytelling · Tier T1 · accessed 2026-12-17 · applies to: undated
 [^opp-310]: Literature & Latte (blog) — "7 Ways to View Word Counts in Scrivener Projects" (blog). https://www.literatureandlatte.com/blog/7-ways-to-view-word-counts-in-scrivener-projects · Tier T1 · accessed 2026-12-17 · applies to: dated 2025-08-13
-[^opp-312]: Literature & Latte (blog; Kirk McElhearn) — "Keep Track of Point-of-View Characters and Timelines in Scrivener's Corkboard" (blog). https://www.literatureandlatte.com/blog/keep-track-of-point-of-view-characters-and-timelines-in-scriveners-corkboard · Tier T1 · accessed 2026-12-17 · applies to: dated 2025-10-29
 [^opp-313]: Literature & Latte Forums — "Target goal and overrun on folders? (forum)" (forum-thread). https://forum.literatureandlatte.com/t/target-goal-and-overrun-on-folders/122996 · Tier T3 · accessed 2026-12-17 · applies to: dated 2021-09-24 to 2021-11-28
 [^opp-316]: Plottr — "Changelog" (release-notes). https://plottr.com/changelog/ · Tier T1 · accessed 2026-12-17 · applies to: Plottr changelog to v2026-10-08
-[^opp-319]: Plottr — "Timeline - Plotlines (Knowledge Base)" (support-article). https://docs.plottr.com/article/56-timeline-plotlines · Tier T1 · accessed 2026-12-17 · applies to: dated 2024-07-03 (updated)
-[^opp-327]: LivingWriter — "Version History (LivingWriter guides)" (support-article). https://guides.livingwriter.com/desktop-app-+-web-version/version-history-1 · Tier T1 · accessed 2026-12-17 · applies to: dated undated
-[^opp-328]: Dabble — "What's new in Dabble 3.0" (release-notes). https://www.dabblewriter.com/docs/reference/whats-new-in-3 · Tier T1 · accessed 2026-12-17 · applies to: dated undated (3.0)
+[^opp-327]: LivingWriter — "Version History (LivingWriter guides)" (support-article). https://guides.livingwriter.com/desktop-app-+-web-version/version-history-1 · Tier T1 · accessed 2026-12-17 · applies to: undated
+[^opp-328]: Dabble — "What's new in Dabble 3.0" (release-notes). https://www.dabblewriter.com/docs/reference/whats-new-in-3 · Tier T1 · accessed 2026-12-17 · applies to: undated (3.0)
 [^opp-329]: Dabble — "Release notes" (release-notes). https://www.dabblewriter.com/docs/reference/release-notes · Tier T1 · accessed 2026-12-17 · applies to: Dabble release notes to 3.0.189 (2026-12-16)
-[^opp-330]: bibisco — "bibisco Writing Software 6 (what's new)" (blog). https://bibisco.com/blog/bibisco-6-whats-new/ · Tier T1 · accessed 2026-12-17 · applies to: dated undated (bibisco 6)
-[^opp-331]: bibisco — "bibisco Features" (product-page). https://bibisco.com/writer-software-bibisco-features/ · Tier T1 · accessed 2026-12-17 · applies to: dated undated
+[^opp-330]: bibisco — "bibisco Writing Software 6 (what's new)" (blog). https://bibisco.com/blog/bibisco-6-whats-new/ · Tier T1 · accessed 2026-12-17 · applies to: undated (bibisco 6)
+[^opp-331]: bibisco — "bibisco Features" (product-page). https://bibisco.com/writer-software-bibisco-features/ · Tier T1 · accessed 2026-12-17 · applies to: undated
 [^opp-336]: World Anvil — "Visually Interconnect your World throughout Time and Space (Chronicles feature page)" (product-page). https://www.worldanvil.com/features/chronicles · Tier T1 · accessed 2026-12-17 · applies to: undated
 [^opp-339]: Miro Community — "Creator Spotlight: Amy Hartman on what teams can learn from TV writers" (blog). https://community.miro.com/inspiration-and-connection-67/creator-spotlight-amy-hartman-on-what-teams-can-learn-from-tv-writers-7878 · Tier T3 · accessed 2026-12-17 · applies to: dated 2022-03-25
 [^opp-345]: Plot Devices (Seth Worley; archived) — "Story Notes Manager: a free tool for organizing script notes" (blog). https://plotdevices.co/story-notes-manager-for-airtable/ · Tier T3 · accessed 2026-12-17 · applies to: dated 2018-04-05
 [^opp-351]: ScreenWeaver (Outerframe Studio) — "Screenplay Continuity AI Tool" (product-page). https://www.screenweaver.ai/screenplay-continuity-ai-tool · Tier T1 · accessed 2026-12-17 · applies to: undated vendor page (footer 2026); AI-branded; vendor claim
 [^opp-353]: ScreenWeaver (blog) — "ScreenWeaver vs. Final Draft (2026)" (blog). https://www.screenweaver.ai/blog/screenweaver-vs-final-draft · Tier T1 · accessed 2026-12-17 · applies to: dated 2026-01-28 (updated 2026-10-11)
-[^opp-354]: ScreenWeaver (Outerframe Studio) — "Script Draft Compare (free tool)" (product-page). https://www.screenweaver.ai/tools/script-draft-compare · Tier T1 · accessed 2026-12-17 · applies to: dated undated (footer 2026)
+[^opp-354]: ScreenWeaver (Outerframe Studio) — "Script Draft Compare (free tool)" (product-page). https://www.screenweaver.ai/tools/script-draft-compare · Tier T1 · accessed 2026-12-17 · applies to: undated (footer 2026)
+[^opp-355]: ScreenWeaver — "Fix a Screenplay With AI" (product-page). https://www.screenweaver.ai/fix-screenplay-with-ai · Tier T1 · accessed 2026-12-17 · applies to: undated vendor page; AI-branded; vendor claim
 [^opp-358]: Laper — "Characters, Casting, and Relationship Mapping" (product-page). https://laper.ai/features/characters-casting-relationships/ · Tier T1 · accessed 2026-12-17 · applies to: vendor feature page dated 2026-07-09
 [^opp-360]: Laper (comparison page) — "Laper vs Fade In (2026)" (competitor-page). https://laper.ai/alternatives/fade-in/ · Tier T1 · accessed 2026-12-17 · applies to: vendor comparison page dated 2026-07-05; vendor claim
 [^opp-363]: Scriptation — "How do I use Compare Scripts?" (support-article). https://help.scriptation.com/en/article/how-do-i-use-compare-scripts-c6e3pc/ · Tier T1 · accessed 2026-12-17 · applies to: dated 2026-10-16 (updated)
 [^opp-364]: Scriptation — "How do I transfer my notes?" (support-article). https://help.scriptation.com/en/article/how-do-i-transfer-my-notes-1khpcd8/ · Tier T1 · accessed 2026-12-17 · applies to: dated 2026-10-15 (updated)
 [^opp-367]: Filmustage — "Compare script versions" (support-article). https://help.filmustage.com/en/articles/15330085-compare-script-versions · Tier T1 · accessed 2026-12-17 · applies to: dated 2026-12-09 (updated)
-[^opp-369]: Yamdu (glossary) — "Script Days and Scene Days" (other). https://yamdu.com/en/learn/preproduction/script-days-and-scene-days/ · Tier T1 · accessed 2026-12-17 · applies to: dated undated (footer 2026)
-[^opp-370]: Entertainment Partners — "Scene Header Information (Movie Magic Scheduling Manual)" (manual). https://mms-docs.ep.com/Breakdown/SceneHeaderInformation.html · Tier T1 · accessed 2026-12-17 · applies to: dated undated
 [^opp-376]: WriteSeen — "WriteSeen (home)" (product-page). https://writeseen.com/ · Tier T3 · accessed 2026-12-17 · applies to: undated
 [^opp-401]: AlternativeTo — "Novelium - AlternativeTo listing" (competitor-page). https://alternativeto.net/software/novelium/about · Tier T3 · accessed 2026-12-17 · applies to: dated 2025-10-01
 [^opp-403]: Goodreads (Chris Baty blog; guest post) — "Completing Your Writing Toolkit with Aeon Timeline" (blog). https://www.goodreads.com/author_blog_posts/5941847-completing-your-writing-toolkit-with-aeon-timeline · Tier T3 · accessed 2026-12-17 · applies to: dated 2014-03-19
+[^opp-404]: Draftwell Pro (independent) — "Draftwell Pro" (competitor-page). https://draftwellpro.github.io/Draftwell-Pro/ · Tier T2 · accessed 2026-12-17 · applies to: dated 2025
 [^opp-406]: Obsidian Stats (plugin by Eric R Taylor) — "Editorialist (Obsidian plugin) - Obsidian Stats" (competitor-page). https://www.obsidianstats.com/plugins/editorialist · Tier T3 · accessed 2026-12-17 · applies to: Editorialist v3.7.0 (Obsidian plugin, 2026)
 [^opp-407]: No Film School — "Unpack Scriptation 5.0's New Features For All Facets of Filmmaking" (review). https://nofilmschool.com/scriptation-5 · Tier T2 · accessed 2026-12-17 · applies to: dated 2024-11-12
 [^opp-410]: Storyflow — "Subplot tracker" (competitor-page). https://storyflow.so/subplot-tracker · Tier T2 · accessed 2026-12-17 · applies to: undated
 [^opp-416]: Inkwell — "Compare screenplay drafts — free script diff" (competitor-page). https://www.inkwell.software/tools/screenplay-diff · Tier T2 · accessed 2026-12-17 · applies to: undated
+[^opp-417]: Inkwell — "Free Screenwriting & Storytelling Tools" (competitor-page). https://www.inkwell.software/tools · Tier T2 · accessed 2026-12-17 · applies to: undated
 [^opp-419]: Digital Humanities Quarterly — "Visualizing and Analyzing the Hollywood Screenplay with ScripThreads" (other). https://dhq.digitalhumanities.org/vol/8/4/000190/000190.html · Tier T2 · accessed 2026-12-17 · applies to: dated 2014
+[^opp-420]: Fictionary — "Characters Per Scene Are Important" (blog). https://fictionary.co/journal/characters-per-scene-are-important · Tier T1 · accessed 2026-12-17 · applies to: dated 2020-05-17
 [^opp-427]: Apple App Store (developer Ben Howdle) — "Offscreen (App Store)" (app-store). https://apps.apple.com/us/app/offscreen/id6831071714 · Tier T3 · accessed 2026-12-17 · applies to: Offscreen v1.1 (listing dated 2026-11-16); vendor listing, not verified in app
 [^opp-428]: Apple App Store (developer Intelligence Limited) — "Script Analysis (App Store)" (app-store). https://apps.apple.com/bz/app/script-analysis/id6795462107 · Tier T3 · accessed 2026-12-17 · applies to: dated 2026-11-25
+[^opp-430]: Apple App Store (developer Bradley Jay Tenenholtz) — "Novelium (App Store)" (app-store). https://apps.apple.com/us/app/novelium/id6755751284 · Tier T3 · accessed 2026-12-17 · applies to: Novelium v3.6.1 (listing dated 2026-12)
+[^opp-433]: AlternativeTo — "Qenna Writer - AlternativeTo listing" (competitor-page). https://alternativeto.net/software/qenna-writer/about/ · Tier T3 · accessed 2026-12-17 · applies to: dated 2026-08-10; third-party listing
 [^opp-435]: Google Play (developer New Version Limited) — "NovelGPT: AI Novel Book Writer (Google Play)" (app-store). https://play.google.com/store/apps/details?id=com.newversion.novelgpt&hl=en_AU · Tier T3 · accessed 2026-12-17 · applies to: dated 2026-12-14
 [^opp-436]: Google Play (developer Irfanhabeeb.com) — "StoryOS - Writing Studio (Google Play)" (app-store). https://play.google.com/store/apps/details?id=com.storyos.studio&hl=en_GB · Tier T3 · accessed 2026-12-17 · applies to: dated 2026-12-02
 [^opp-437]: Google Play (developer Super Mind) — "Storello: Book Writing App (Google Play)" (app-store). https://play.google.com/store/apps/details?id=ru.storello.app · Tier T3 · accessed 2026-12-17 · applies to: dated 2026-12-16
@@ -652,9 +576,12 @@ Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 i
 [^use-237]: johnaugust.com (Scriptnotes podcast) — "Transcript of Scriptnotes, Ep. 3 (Kids, cards, whiteboards and outlines)" (blog). https://johnaugust.com/2011/scriptnotes-ep-3-kids-cards-whiteboards-and-outlines-transcript · Tier T2 · accessed 2026-12-16 · applies to: dated 2011-09-21
 [^fd-101]: Final Draft (Cast & Crew) — "Final Draft 13 User Guide (Mac)" (manual). https://www.finaldraft.com/downloads/manuals/fd13-user-guide-mac-exported.pdf · Tier T1 · accessed 2026-12-16 · applies to: Final Draft 13 (Mac user guide; server date 2026-07-10)
 [^fd-145]: Final Draft — "How do I use the Tags Navigator?" (support-article). https://kb.finaldraft.com/api/v2/help_center/en-us/articles/27792465771156.json · Tier T1 · accessed 2026-12-16 · applies to: dated 2025-02-19
+[^fd-204]: Final Draft (Cast & Crew) / Animation World Network — "Final Draft Releases Final Draft 10 (repost of AWN)" (blog). https://www.finaldraft.com/blog/final-draft-releases-final-draft-10 · Tier T1 · accessed 2026-12-16 · applies to: Final Draft 10 (release post 2016-09-26; displayed 2025-09-05)
 [^fd-212]: Final Draft (Cast & Crew) — "Tech Tip: ScriptNotes in the Navigator" (blog). https://www.finaldraft.com/blog/tech-tip-script-notes-in-the-navigator · Tier T1 · accessed 2026-12-16 · applies to: dated 2025-09-05 (displayed); FD11-era content
 [^fd-264]: Final Draft (official YouTube channel UCYXcOXLvr3X_ZdA1wbs-vyg) — "Navigator 2.0 (Characters) - Final Draft 13" (video). https://www.youtube.com/watch?v=TUIs7PsAudU · Tier T1 · accessed 2026-12-16 · applies to: dated 2024-01-09
+[^fd-277]: Final Draft (Cast & Crew) — "Tech Tip: Breakdown your Script with the Story Map and Beat Board" (blog). https://www.finaldraft.com/blog/breakdown-your-script-with-story-maps-and-beatboard · Tier T1 · accessed 2026-12-16 · applies to: Final Draft 11 (displayed 2025-09-05)
 [^fi-101]: GCC Productions Inc. (Fade In) — "Older Changes" (release-notes). https://www.fadeinpro.com/page.pl?content=changelog_old · Tier T1 · accessed 2026-12-16 · applies to: Fade In change log 1.1.294 to 4.2.0 (to 2025-04-08)
+[^edge-041]: Cast & Crew — "Cast & Crew homepage (Talent & Creative Services)" (product-page). https://castandcrew.com/ · Tier T1 · accessed 2026-12-16 · applies to: undated (2026)
 [^edge-108]: Arc Studio Labs — "The Plot Board (outlining)" (support-article). https://help.arcstudiopro.com/guides/the-plot-board-outlining/ · Tier T1 · accessed 2026-12-16 · applies to: undated
 [^edge-130]: Story Apps (STARC) — "Story Architect (STARC) home" (product-page). https://starc.app/ · Tier T1 · accessed 2026-12-16 · applies to: undated
 [^edge-131]: Story Apps (STARC) — "Characters relations (help)" (support-article). https://starc.app/help/characters-relations · Tier T1 · accessed 2026-12-16 · applies to: undated
@@ -663,7 +590,6 @@ Seven candidate ideas (I1–I7) were formed from need clusters with at least 3 i
 [^ui-120]: Scrite — "Capturing Relationships Between Characters" (blog). https://www.scrite.io/capturing-relationships-between-characters/ · Tier T1 · accessed 2026-12-16 · applies to: Scrite v0.5.0 beta (post dated 2020-10-10)
 [^ui-122]: Hollywood Camera Work — "Causality Story Sequencer" (product-page). https://www.hollywoodcamerawork.com/causality.html · Tier T1 · accessed 2026-12-16 · applies to: undated
 [^ui-123]: Aeon Timeline — "Story Timelines: Track characters" (support-article). https://www.aeontimeline.com/guides/story/track-characters · Tier T1 · accessed 2026-12-16 · applies to: undated
-[^ui-124]: Aeon Timeline — "Sync with Scrivener" (support-article). https://www.aeontimeline.com/guides/sync-with-scrivener · Tier T1 · accessed 2026-12-16 · applies to: undated
 [^ui-134]: WriterDuet — "Character Scenes Filter - Pro Feature" (support-article). https://www.writerduet.com/article/96-character-scenes-report · Tier T1 · accessed 2026-12-16 · applies to: dated 2025-03-27
 [^ui-137]: Trelby — "Trelby Manual (v2.2)" (manual). https://www.trelby.org/assets/manual.html · Tier T1 · accessed 2026-12-16 · applies to: undated
 [^ui-139]: Story Architect — "Text statistics" (support-article). https://starc.app/help/text-statistics · Tier T1 · accessed 2026-12-16 · applies to: undated

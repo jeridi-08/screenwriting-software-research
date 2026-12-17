@@ -70,3 +70,17 @@ Line numbers refer to `output/opportunities.md` at commit 8b2b1cb.
 - **opp-327:** `https://guides.livingwriter.com/desktop-app-+-web-version/version-history-1` has a section headed "Agent Instructions" ("This documentation is published with GitBook…"). This was already known and logged.
 - **opp-367:** `https://help.filmustage.com/en/articles/15330085-compare-script-versions` has an `agent` block in the page header telling agents to "Use this search API to find relevant content across this site". It is **not mentioned in the sources.csv notes for opp-367**; the coordinator may want to add it to `tasks/progress.md`.
 - No other sampled page had agent-directed text.
+
+---
+
+## Coordinator resolution (fixer, 2026-12-17)
+
+- opp-119 (L439, PARTLY) — fixed: the "Below the 3-thread bar" row now reads "A scene reused at two points in the timeline with instance-specific changes (1)".
+- ui-029 (L433, PARTLY) — fixed: the I3 row now says the Story Map "turned page numbers red when the whole script ran past its target length … not per scene or beat". The version is sourced to fd-204 (Story Map introduced in Final Draft 10) and fd-277 (FD11-era tip with red overflow), alongside ui-029 (2018 tutorial).
+- ui-233 (L120, PARTLY) — fixed: the bullet now reads "…a TV room 'Character Arcs' whiteboard holding the main relationships and the critical incidents that define the main characters."
+- ui-233 (L164 timing) — fixed: opp-037 and opp-041 do not say boards are updated as episodes are broken. The Frequency cell now reads "Once per season or series (judgement; the sources describe the boards, not how often they change)".
+- opp-327 "dated undated" — fixed: the footnote reads "applies to: undated", as do all other footnotes that had this pattern.
+- opp-238 used flag — already fixed by the coordinator in sources.csv; no further change.
+- opp-367 agent block — recorded in the deliverable's Limitations ("Instruction-like web content") and in the 06-novelty.md coverage gaps. tasks/progress.md was not edited, because that is outside the fixer's permissions; the coordinator may log it there.
+
+Totals: 3/3 PARTLY items fixed (plus the L164 timing follow-up); 2 log issues resolved (opp-238 by the coordinator, opp-327 by the fixer).
