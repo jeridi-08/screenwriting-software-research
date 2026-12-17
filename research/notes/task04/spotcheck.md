@@ -54,3 +54,28 @@
   - use-169 at L192.
 - **What the problems have in common:** each over-states a single detail. No cited source contradicts the deliverable.
 - **Exact quotes:** all were re-checked and match the live pages: SetHero, WGA "all file formats will be accepted", Slugline "perfect pagination", and the Jarvis/FDX wording.
+
+## Coordinator resolution (fixer, 2026-12-17)
+
+All 4 PARTLY items fixed in `output/standout_features.md`. Method now records the spot-check result: 24/225 (≈10.7%), 20 supported, 4 partly, 0 unsupported, partial-support rate 16.7%, all 4 fixed.
+
+1. **edge-110 (L7): fixed.** The Summary now reads: "Colour revisions and locked pages ship in WriterDuet, Arc Studio and Scripto; A-pages are documented by WriterDuet and claimed by OpenDraft (vendor page only)."
+   - Arc's colour revisions are now cited to edge-105.
+   - OpenDraft is worded as a vendor claim rather than "documented".
+   - Scripto is not credited with A-pages.
+2. **edge-118 (L61): fixed.** Standout row 9 now says: "Celtx offers collaboration and review, but its pricing page does not say real-time."
+3. **edge-215 (L183, L85, date): fixed.**
+   - **Opportunity row 4:** now reads "A podcast host worried about reaching his script offline, and WriterDuet's creator (T4) stressed offline mode with automatic re-sync."
+   - **Hiring row:** "current" is dropped. The row notes that the page is dated 2026-04-09 but mentions WriterDuet 3.0 launching the next day, so the recording is probably much older.
+   - **Footnote:** the applies-to field carries the same caveat.
+   - **Limitations:** the date range notes it.
+   - **Stay/leave counts:** the source is kept in slice P's per-source counts but flagged ("probably an older recording"). The table makes no 2023–26 window claim.
+4. **use-169 (L192): fixed.** Opportunity row 13 now reads: "In a 2019 forum thread, one writer needs 14–16pt fonts to read, and another says FD shows (or used to show) a warning that such fonts are not Hollywood-acceptable."
+
+Optional suggestions also applied:
+- edge-006: the older snippet is marked "not re-checkable".
+- edge-007: Shot Lister revisions arrive only via Scriptation.
+- edge-129: Starc's 2026 items are "still listed as planned on 2026-12-17".
+- fi-141: "(KB, 2020)".
+- use-299: the KB advice is dated to the FD Mobile era (2023).
+- edge-043: "a driving force".

@@ -166,3 +166,104 @@ Found **wrong, over-claimed or mis-contextualised**: items 1–7 and several sho
 | Markdown renders cleanly | Pass. Column counts consistent; footnotes at the end. |
 | Saved as output/standout_features.md | Pass. |
 | Fresh reviewer for tasks 04–06 | Done (this file). Findings still to be fixed or answered in tasks/progress.md. |
+
+## Coordinator resolution (fixer, 2026-12-17)
+
+Applied to `output/standout_features.md` (the edited file was committed as WIP in ecca93a; final self-check below). Result: **36 of 36 items fixed, 0 answered without a text change.** Two side-corrections the reviewer asked for sit outside the files this pass may edit, so they are flagged for the coordinator: N-ecosystem.md l.45 (item 7) and the csv `used_in_deliverable` flags (item 25).
+
+**Recommendation numbering changed** (item 15). Old Rec 4 (trust) is now Rec 2. Old Rec 2 (planning views) is now Rec 4. Recs 1, 3 and 5 keep their numbers. Update any task 05/06 text that cites "task 04 Rec N".
+
+### Must-fix (7/7 fixed)
+
+1. **Fixed.**
+   - The Summary now reads: colour revisions and locked pages ship in WriterDuet, Arc and Scripto; A-pages are documented by WriterDuet and claimed by OpenDraft (vendor page only).
+   - Arc's colour revisions are cited to edge-105, WriterDuet's to edge-100.
+2. **Fixed.**
+   - Rec 4 (formerly Rec 2) and row 8 state that FD's board ↔ outline sync is two-way but outline → script is one-way, citing a single review.
+   - They list the rivals that link a board or outline to the script: Starc, Slugline and Scrivener; OpenDraft and Causality as vendor claims; Arc per one user review.
+   - The gap between Arc's T1 help page and the user review is stated in row 8 and in the Limitations contradictions.
+3. **Fixed.**
+   - Row 10's "Who already tries it" adds Beat's "Map Character Appearances" plugin, built in response to use-137 (coding.md l.984). It also adds Trelby's character-appearance graph, per the requester, noting it is not on Trelby's home page (edge-132).
+   - Row 10's impact and Rec 4 say the edge is integration with the planning views and across drafts, not the map itself.
+   - The conflict with O l.226 is surfaced as a contradiction.
+4. **Fixed.** These now read as "not found / not documented":
+   - Android (l.143), the plugin API (l.147), the FD13/Cloud/Go VPAT (l.149) and row 13.
+   - Rec 5 now reads "a gap FD has not been shown to close (its only conformance report found is FD12's)".
+   - The same treatment was applied to the stripboard/call sheet, Fountain import, character profiles, WriterDuet's changelog and the Fade In comparison row.
+5. **Fixed.** The Trust row now says FD dropped Customer Numbers *because* authentication caused writers the most confusion and stress.
+6. **Fixed.** Summary, dominance intro and "What does not hold": no registration, contest or submission rule requires FD, but postings list it as essential (edge-020) or required (use-220).
+7. **Fixed** in the deliverable (hiring row and Limitations): 7 more URLs could not be read, about 5 distinct jobs. N l.45 still says "8" and was not edited, because it is outside this pass's files.
+
+### Should-fix (18/18 fixed)
+
+8. **Fixed.**
+   - Method states 152 rows and 149 unique pages, with tiers counted by unique page (T1 69, T2 31, T3 40, T4 9).
+   - It lists three duplicates: edge-201=152, edge-211=039, edge-227=046. edge-227 is replaced by edge-046 at every citation.
+   - fi-232 and use-228 (the same page) are cited once, as use-228, with the founders' statements labelled as vendor claims; this is disclosed in Method.
+   - The cited count is now 87 distinct edge- pages.
+9. **Fixed.**
+   - R is marked single-source in rows 1–2; row 3 has two R sources.
+   - Row 5 is now **Marginal**: the user review counts as U, X is partial (Highland and Fade In), and Inclusivity Analysis is dated to FD 11.0.2 (2019).
+   - Row 7 splits R (fd-300) from U (edge-200).
+   - Row 2's U is rebased on edge-220, edge-234 and use-200. Production vendors move to an "Ecosystem (not a criterion)" note.
+   - Method now defines R vs U.
+10. **Fixed.** Single-source labels added to:
+    - "overkill" (row 7, Rec 3);
+    - the two-way sync wish (row 8, Planning-tool friction, Rec 4);
+    - the appearance-map request (row 10, Rec 4).
+11. **Fixed.**
+    - Locked pages and colour revisions are flagged as contested in standout row 1 and opportunity row 1 (use-200/207/208/209).
+    - Rows 2 and 3 label the founder's pagination view a vendor claim about a rival and add Mazin's view.
+    - Both disputes are added to the contradictions list.
+12. **Fixed.** The Summary is now 6 lines, with "(a small sample; see Limitations)" on the job-posting claim.
+13. **Fixed.** fd-254 is cited for the Cloud date in standout row 9 and in the rival-claims table. fd-255 is kept as a co-cite, as in features_fd.md.
+14. **Fixed.** "No format lock-in, but a fidelity barrier", with round-trip drift evidence (use-105/113/312/339, edge-001).
+15. **Fixed.**
+    - The "buy on compliance" claim is dropped. Row 13's impact now cites Emerson choosing FD for ubiquity.
+    - The ranking criterion is stated (impact × evidence ÷ difficulty; row 1 first as gating), and the recs are reordered to match.
+    - Rec 3 sets the build order: row 4 in release one, row 5 next, rows 6–7 later.
+    - Rec 5 is labelled as having the thinnest evidence.
+16. **Fixed.**
+    - Rec 4 is labelled a product bet.
+    - Row 8 lists the counter-evidence: pros outline outside the app (8 sources), timeline views are least-useful #10, and missing features rarely drive switching (1/3).
+    - Row 8's impact is "High if it works, but a bet". It rests on the two-app pipeline, and the task 05 reference is removed.
+17. **Fixed.**
+    - Method's quote audit adds Slugline "perfect pagination", Hooligan "essential" and Cast & Crew "a driving force", all re-checked live by the spot-check.
+    - OpenDraft's "which characters share scenes" is now paraphrased.
+18. **Fixed.** Method has a new "Absence claims and the searches behind them" list, pointing to N l.29 and l.48, P l.24 and l.181, O l.132, l.136–165, l.207 and l.226, N l.91, and features_fd.md.
+19. **Fixed.** Limitations: new sources 2012–2026-12-15; reused sources back to 2007 (use-170); a note on the edge-215 recording date.
+20. **Fixed.** Limitations discloses that 4 of 5 readable postings come from animation or children's-content companies. The posting-search queries were not recorded in N; only the rival-app query was (N l.48), so a selection effect is possible.
+21. **Fixed.** In the stay/leave table:
+    - edge-208 is flagged as a second competitor concession;
+    - edge-232 is labelled as a blurbs-only search listing, in both rows;
+    - edge-203 is labelled as a magazine verdict.
+    Method explains that edge-215 is logged T2 but treated as T4 for claims about FD.
+22. **Fixed.**
+    - "86 of 108" now cites use-002, use-004 and use-006 in the Summary, opportunity row 5 and Rec 3.
+    - The Support row cites use-058, use-006, use-222 and use-228, adding the historical paid-support note.
+23. **Fixed.** Row 1 names Scripto (no A-pages or omitted scenes) and notes that WriterDuet's articles do not mention omitted scenes. The TTS row moves Movie Magic Screenwriter to "Partly", with per-character voices not specified.
+24. **Fixed.** "Vendor claim" is redefined: shown only on a very new or small rival's pages (OpenDraft, Causality) or in marketing superlatives (MMS), with no corroboration. The note adds that other rival pages are T1 for the rival's own features but unverified.
+25. **Fixed by rewording**, the reviewer's second option. Method now says "100 rows marked used in the slice notes (99 unique pages); 87 edge- cited", and discloses fd-329 and fd-400 as rows marked unused that are cited here. The csv flags were not changed (outside this pass).
+
+### Nits (11/11 fixed)
+
+26. **Fixed.** Method points to tasks/progress.md (re-test at 19:12, entry 2026-12-16 19:20).
+27. **Fixed.** Limitations explains that AppleVis was blocked for slice P's fetch tool but read by slice O in the browser (edge-152).
+28. **Fixed.** Now "59% of the 2016–18 ScreenCraft contest scripts whose software could be identified".
+29. **Fixed.** Now "was 'a driving force' in the acquisition".
+30. **Fixed (verified).** 3.3.6 is dated 2026-07-28 (research/notes/task03/M-bugs-official.md l.202; use-339 date). Rec 3 now says "came in 3.3.6 (2026-07-28) and the later 3.4.0", without "only".
+31. **Fixed.** fd-018's "used by Netflix" vendor claim is added to the Netflix bullet.
+32. **Fixed.** Now "simultaneous Cloud co-editing is not documented", in the rival-claims table and standout row 9.
+33. **Fixed.** Row 2's X states the finding: rivals treat FDX as an import/export target, and none claims to be the reference.
+34. **Fixed.** Rows 8 and 10 point to docs/project-brief.md l.30–33 and l.33.
+35. **Fixed.** Now "what one Arc user review calls a character-arc timeline (Arc's Story Arcs are per storyline, heights set by hand)".
+36. **Fixed.** The TV Academy session is dated 2012, and the Big Break figure is attributed "per a 2022 awards report".
+
+### Self-check after fixes (2026-12-17)
+
+- **Footnotes:** 226 distinct IDs, 226 definitions. No duplicates, no undefined or unused footnotes.
+- **Sources:** every ID is in sources.csv, and definition URLs and tiers match the csv.
+- **Quotes:** 293 quoted strings, none over 25 words.
+- **Tables:** column counts are consistent (5/4/4/3/3/7).
+- **Summary:** 6 lines.
+- **Cited:** 87 edge-, 51 fd-, 16 fi-, 72 use-. edge-227 and fi-232 are no longer cited.
