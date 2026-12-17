@@ -19,7 +19,7 @@
 - **Source counts.** Task 04 logged **152 source rows covering 149 unique pages** in `research/sources.csv` (task column 04). Three rows repeat a page logged under another ID: edge-201 = edge-152 (AppleVis), edge-211 = edge-039 (TechCrunch) and edge-227 = edge-046 (Humanitas; `www.` vs bare host). Each of these pages is cited here under one ID only (edge-152, edge-039, edge-046).
   - **By tier (unique pages):** T1 69, T2 31, T3 40, T4 9.
   - **Status:** 100 rows are marked used in the slice notes (99 unique pages, since duplicate edge-227 is among them); the other 52 rows (50 unique pages) were dead ends, blocked pages or absence checks.
-  - **Cited here:** 87 distinct edge- pages, plus 51 fd-, 16 fi- and 72 use- sources from tasks 01–03. Two cited task-01 rows are marked unused in the csv: fd-329, and fd-400, which is cited as the record of the Reddit block.
+  - **Cited here:** 87 distinct edge- pages, plus 51 fd-, 16 fi- and 72 use- sources from tasks 01–03. fd-400 is cited only as the record of the Reddit block.
   - **Cross-task duplicate:** the Scriptnotes ep. 129 transcript is logged twice, as fi-232 (task 02, T4, for the Final Draft founders' claims about Fade In) and use-228 (task 03, T2). It is cited here once, as use-228, and the founders' statements in it are labelled as vendor claims.
   - The task's hard minimum (10 new sources) and its target (25+) are both met.
 - **Standout test.** This follows the `screenwriting-feature-inventory` skill. A feature stands out only when at least two of these hold, each with evidence:
