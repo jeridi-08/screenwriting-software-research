@@ -10,14 +10,14 @@ Update after every ~10 sources and at the end of each work session. A fresh sess
 | 02 features_fi | **complete** | 166 (T1 124, T2 21, T3 15, T4 6) | 0 (Reddit blocked) | ✓ | 141 feature rows, 183 footnotes, 11 parity rows |
 | 03 features_use | **complete (with logged gap)** | 264 (T3 153, T1 74, T2 37) | 0 Reddit (blocked); 98 non-Reddit threads/sources + 465 reviews | ✓ except Reddit minimum (unmet, site blocked) | 24 useful / 14 useless / 22 bugs; 161 footnotes |
 | 04 standout_features | **complete** | 152 rows / 149 unique URLs (T1 69, T2 33, T3 41, T4 9) | 0 (blocked) | ✓ | 11 standout rows, 15 opportunities, top-5 recs; 226 footnotes (87 edge-); review 36/36 fixed; spot-check 24/225: 20 ✓, 4 partly → fixed |
-| 05 screenshot_comparison | research started early (overlaps 04) | 0 | – | – | own screenshot notes done: research/notes/05-screens.md |
+| 05 screenshot_comparison | **complete** | 144 rows; 119 new unique pages (T1 85, T2 29, T3 5) + 14 KB search rows; 11 rows duplicate task-04 pages | 0 (blocked) | ✓ | 10 criteria scored, 12 problems, 11 recs, feature + TV scale tests; 134 footnotes; review 4/19/11 all resolved; spot-check 14/130: 10 ✓, 4 partly → fixed |
 | 06 opportunities | wave 1 done (T 62, U 69); novelty check running | 131 so far (fragments) | 0 (blocked) | – | ideas: research/notes/task06/ideas.md |
 
 ## Next step
 
 **Paused at the 5-hour usage limit (2026-12-17 ~09:45 GMT; resets 14:10 Europe/London).** (Times in the 2026-12-17 log entries marked ~10:10/~10:30 were estimates; real time was ~09:30–09:45.) All five running agents stopped mid-work; their partial output is on disk:
 1. ~~**Task 04 fixer**~~ (done 10:40) — had applied part of the review fixes to output/standout_features.md (uncommitted diff ~214 lines, committed as WIP on research/04-standout-and-edge). Resume it (or a new fixer) with research/notes/task04/review.md + spotcheck.md; then re-run the mechanical check, write the 'Coordinator resolution' sections, mark 04 done, merge to main.
-2. **Task 05 writer** — output/screenshot_comparison.md (46 KB) was being written; may be incomplete. Resume, then self-check, merge ui- fragments (research/notes/task05/sources_{Q,R,S}.csv; R has 7 rows marked ALSO LOGGED as edge-) into sources.csv on branch research/05-screenshot-comparison, fresh reviewer + ≥10% spot-check, fix, merge.
+2. ~~**Task 05 writer**~~ (done 20:10) — output/screenshot_comparison.md (46 KB) was being written; may be incomplete. Resume, then self-check, merge ui- fragments (research/notes/task05/sources_{Q,R,S}.csv; R has 7 rows marked ALSO LOGGED as edge-) into sources.csv on branch research/05-screenshot-comparison, fresh reviewer + ≥10% spot-check, fix, merge.
 3. **Task 06 novelty check** — V1 (G1 vendors, opp-200..), V2 (G2 tools, opp-300..; only a stub novelty_V2.md saved), V3 (G3 + broad web, opp-400..) barely started. Resume all three with their original prompts (ideas in research/notes/task06/ideas.md, domains in _domains_G*.txt). Then writer → output/opportunities.md, reviewer + spot-check, merge.
 4. Final: executive summary to the user.
 
@@ -61,12 +61,15 @@ Repo initialised 2026-12-16. `main` = original scaffold (commit 8de701e). One br
 
 (url · what it said · ignored)
 
-- None with AI-directed instructions so far. Spam/scraper domains copying FD content seen in search results (old.fbpe.org, irc.pcper.com, backup.hollywoodcamerawork.com, web.kartcsainz.com) — not opened or cited (slice C).
+- 2026-12-17 · opp-327 (LivingWriter help page) contains an "Agent Instructions" block addressed to AI agents — ignored by the V2 novelty checker, not acted on. castandcrew.com home page links to a page "for AI assistants" — not opened.
+- None with AI-directed instructions before 2026-12-17. Spam/scraper domains copying FD content seen in search results (old.fbpe.org, irc.pcper.com, backup.hollywoodcamerawork.com, web.kartcsainz.com) — not opened or cited (slice C).
 
 ## Log
 
 (newest first: date/time · task · what was done · counts · next)
 
+- 2026-12-17 ~20:10 · 05 · **Task 05 complete. Checklist passed: 05 ✓.** Fixer resolved review items (4/4 must, 18 fixed + 1 answered should, 11/11 nits) and 4/4 spot-check partials + ui-029 caveat; resolutions appended to research/notes/task05/review.md and spotcheck.md. Coordinator re-check: 134 defs = 134 uses, IDs in CSV, URLs match; all five tabs, the filter, day/night track and structure markers addressed. Verdict: not yet suitable as main planning view; FD leads 6 criteria, customapp 1 (character insight). Merged research/05-screenshot-comparison → main.
+- 2026-12-17 19:55 · 05/06 · Usage reset (limit hit ~15:15). Novelty V2 (opp-300..382, 83 rows; 35 G2 sites) and V3 (opp-400..448, 49 rows; 113 relevant G3 sites + ~40 broad searches; 28 low-relevance G3 sites unchecked after the search budget ran out) complete. Key novelty hits: Offscreen screenplay editor derives who's-in-scene / who-has-met-whom (opp-427) → I7 not novel; Inkwell Screenplay Diff + ScreenWeaver compare (opp-416, opp-354) → I5 largely exists; ScreenWeaver claims secret/reveal tracking (opp-351, AI-branded, marketing only) → I6 claimed; StoryOS/Aeon flag same-time conflicts (novel tools, opp-436/opp-403) → I1 exists elsewhere, not in current screenplay editors; Sophocles (2008, discontinued) kept presentation vs chronological order (opp-446). Resumed task 05 fixer, V1 and V4 (28 remaining sites).
 - 2026-12-17 ~15:10 · 05 · Verification: fresh reviewer (research/notes/task05/review.md) 4 must / 19 should / 11 nits, verdict pass-after-fixes (M1: summary claimed customapp better for rewriting, contradicting its own scores); live spot-check seeded random 14/130 (≈10.8%): 10 supported, 4 partly, 0 unsupported (research/notes/task05/spotcheck.md). Coordinator corrected sources.csv notes for ui-210/ui-213 (readable, not dead). Fixer launched.
 - 2026-12-17 14:52 · git · Found commit deceea5 (2026-12-17 11:01, 'docs: save task 06 character graph research and novelty checks') made outside the agent on research/05-screenshot-comparison, which was also pushed to origin. Left as is (pushed history not rewritten); task 06 notes therefore ride on the task 05 branch until it merges.
 - 2026-12-17 14:50 · 05/06 · Usage reset again (limit hit ~10:45 with the task 05 reviewer/spot-checker and novelty checkers V1/V2/V3 mid-run; partial V1 1 row, V2 16 rows, V3 10 rows saved). Task 05 on branch research/05-screenshot-comparison: ui- rows merged into sources.csv (144; 4 more same-page duplicates marked: ui-100=edge-108, ui-101=edge-109, ui-146=edge-149, ui-125=edge-130 → 119 new unique pages + 14 KB search rows), draft committed (b90edeb). All five agents resumed.

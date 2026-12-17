@@ -214,3 +214,42 @@ Fresh reviewer (did not see the drafting). Reviewed 2026-12-17 against `tasks/05
 | Form: file in output/ with the exact name | **Pass.** |
 
 **Overall: pass after fixes.** Apply M1–M4. S1–S17 and S19 are quick text edits; S18 is log hygiene. Then mark Task 05 done in `tasks/progress.md`, with the spot-check result.
+
+## Coordinator resolution (fixer, 2026-12-17)
+
+Applied to `output/screenshot_comparison.md`. Totals: must-fix 4/4 fixed; should-fix 18 fixed + 1 answered (S18); nits 11/11 applied. Self-check after edits: 134 distinct footnote IDs used = 134 defined (0 undefined, 0 unused, 0 duplicate), all in sources.csv, every definition URL and tier equal to the CSV row, longest quote 19 words, all tables consistent, Summary verdict 5 lines.
+
+- **M1** fixed: Summary rewritten to match the scores (FD 6, customapp 1, 2 even, 1 split; 4 customapp scores provisional); "better than Final Draft" claim removed; FD's script-derived views (Index Cards, Scene View, Navigator, Script lane) acknowledged in "Where customapp is already strong"; "most" → "much" (ui-239).
+- **M2** fixed: time of day now described as a filterable Navigator Time column plus the Scene Report (fd-101), hand-colouring only in the visual planning views; Rec 7 aligned.
+- **M3** fixed: Beat's "Map Character Appearances" plugin added to the "already strong" bullet, Rec 3 precedents (plugin, form unverified) and the qualified absence line; "How it beats FD" now says the edge is integration, citing task 04's Rec 4.
+- **M4** fixed: Method "Verification" records the review counts and the spot-check (14/130 ≈ 10.8%: 10 supported, 4 partly, 0 unsupported; all fixed). progress.md left to the coordinator (fixer may not edit it).
+- **S1** fixed: L8, L91, L92, L94, L161, L213, L343 rephrased as "not found in the sources checked as of 2026-12-16"; rival placement claim scoped to tools whose docs describe placement, with STC Story Suite, Causality and MMS named as "not stated" (edge-140, edge-137, ui-143).
+- **S2** fixed: L34, L98, L308 now say a Goal appears once a beat has an Outline Editor marker (created there or dragged into a lane).
+- **S3** fixed: "body text cut off by the bottom of the window"; resizable/scrolling beats noted (fd-101).
+- **S4** fixed: Method uses 144 rows → 14 search + 11 duplicates → 119 new unique pages (85/29/5; Q 32, R 37, S 50), 104 usable by used flags (75/24/5, after ui-210/ui-213 re-flag); conservative-count sentence dropped; ui-100 → edge-108 and ui-146 → edge-149 throughout.
+- **S5** fixed: "Movie Magic Scheduling and ScriptE both import it (alongside PDF or Movie Magic files)".
+- **S6** fixed: D/N claim scoped to writing/structure timelines; StudioBinder and OpenDraft stripboards after handoff added (ui-220, edge-119, edge-155); opportunity framed as D/N in the writer's own view.
+- **S7** fixed: tab table and Rec 6 now cite the 2020 STC review (use-042, single source) and say Causality is known only from a tutorial title; "differentiator" → "under-served".
+- **S8** fixed: Arc praise (one review, both places), D/N outlines (one writer), "whole episode at a glance" (one TV writer), VoiceOver thread dated 2018–2020, Wu-Tang named as one example, Beat Board praise stated as task 03's 4 threads/7 reviews, font-warning line reworded as single hedged source.
+- **S9** fixed: "ranges or percentages, not fixed pages ... one, Truby, rejects act breaks outright".
+- **S10** fixed: Arc syncs "beats and act names between its season outline and each episode's beat board" (Rec 5, Scale test).
+- **S11** fixed: all three hold unplaced beats; only Scrite turns a dropped card into a scene.
+- **S12** fixed in Summary: Setups & Payoffs served by tags only; Audit's nearest FD equivalent is the Format Assistant.
+- **S13** fixed: Character insight marked provisional; "clear names for three tabs; Style Report and Audit ambiguous"; amber block has no label; tally split into visible-evidence vs provisional criteria (also in Summary).
+- **S14** fixed: new Rec 11 (deterministic production-readiness Audit linked to Timeline scenes; descriptive opt-in Style Report), citing use-233, use-234, fd-057, fd-222, use-169, ui-247.
+- **S15** fixed: Limitations now cover Reddit (fd-400), sample biases, date range 1996–2026 (user evidence 2011–2026), and Scrite's 2021 v0.2.15 beta docs.
+- **S16** fixed: Rec 8 retitled "a quick win to ship first" with an explanation; priority table (rank · effort · workflow · evidence strength · sources) added above the recommendations.
+- **S17** fixed: "Gulino's eight-sequence count fits only 6 of the 11 films".
+- **S18** answered: rule allows only setting yes on newly cited ui- IDs, so the 49 uncited "yes" rows were not re-flagged; instead Method defines the flag (yes = usable content that fed the task 05 notes; this file cites a subset; blocked pages cited in Limitations stay no). ui-210 and ui-213 set to yes (now cited as content).
+- **S19** fixed: Problem 2 label "Unverified; design risk (no TV markers are visible, but this is a film sample)", severity conditional.
+- **N1** applied: blue dot 6.6:1.
+- **N2** applied: reviewer's re-measurement (29/64/85%, 5:3 gap ratio) added as support for explanation 2, not proof.
+- **N3** applied: "stacked lines".
+- **N4** applied: "a 2013 review criticised Fade In".
+- **N5** applied: "six acts, or a teaser plus five".
+- **N6** applied: "writers may find the act break first"; use-225 (missing whiteboard) and use-226 (studio-supplied emulator) now stated separately.
+- **N7** applied: ACT II row notes ~12–13 pt at 1×, fails at either threshold.
+- **N8** applied: "rounded-rectangle tabs"; sparkle/wand icon noted, with a judgement-labelled icon suggestion in Rec 11.
+- **N9** applied: Summary trimmed to 5 lines, ~167 words.
+- **N10** applied: three pink markers have pointer lines; grey ACT II label has none (description and Problems).
+- **N11** applied: Scrite cited as "documented in a 2021 beta" at both precedent sites.

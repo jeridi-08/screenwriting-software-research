@@ -33,3 +33,14 @@ Method: grep every `[^id]` use in the deliverable; URL from footnote / sources C
 ## Text on pages addressed to AI agents
 
 None found on any of the 14 pages. The raw HTML of open-draft.com/about/ was grepped for agent-directed text. It mentions an optional "AI Assistant" product add-on, which is product copy, not an instruction.
+
+## Coordinator resolution (fixer, 2026-12-17)
+
+All 4 PARTLY items and the ui-029 caveat fixed in `output/screenshot_comparison.md`; optional suggestions applied where cheap. Result recorded in the deliverable's Method ("Verification").
+
+- **ui-015** fixed: Rec 5 now says no FD article describes a cross-episode season board linked to episode scripts (re-checked 2026-12-17), and FD's Beat Board article only says one board can hold "the arc of a show season" (ui-004 added); Scale test season row reworded the same way.
+- **ui-143** fixed: dropped from Problem 5's "two-way" list; Rec 4 now says Movie Magic Screenwriter moves sections by dragging in its Outline tab and has an editable Index Card view, sync with script text not stated.
+- **ui-210** fixed: moved out of "Blocked or dead"; cited as read (re-opened 2026-12-17) for overview-plus-detail in Problem 3 and Rec 2; footnote updated; used flag set to yes.
+- **ui-213** fixed: moved out of "Blocked or dead"; cited for "official 2010 beat sheet lists the 15 beats with no page numbers" (structure-marker verdict, Rec 1, Limitations); footnote updated; used flag set to yes.
+- **ui-029** caveat fixed: "(FD11 Story Map, since removed)" added inline where it is listed with FD13 mechanics.
+- Optional: ui-013 "Cloud editor (Final Draft Writer)" applied in Rec 10; edge-155 "sized by pages or screen time" applied in Rec 2; ui-016 not re-cited, so no change; ui-203 footnote date left as the CSV row has it (no date).
